@@ -60,6 +60,8 @@ civ.one's 3D map draws each type from one set.
   carried by his chest as its sling does, and his canopy, carried by his hips, its risers' ends by his chest), and how
   a hand's fingers curl (`fingers`: the Fanatics' right hand a fist, which holds the torch across its palm, its
   fingers closed on the shaft, and their left curled, its fingers drawn together; the Paratroopers' both closed).
+  A box or line held whole may instead give its bone a `share` of its points' weights, so boxes nested within each
+  other ease a piece from one bone to another (models-realistic-cc0's Knights' caparison uses it; nothing here does).
   Blender weights each point to the bones near it, and the file's points and normals are moved; nothing else in it
   changes but a mark on the mesh (`extras.posed`).
 - **Rigged and animated:** the Fanatics and Paratroopers, besides the Diplomat's own skeleton and clips above.
