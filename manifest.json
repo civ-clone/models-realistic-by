@@ -793,7 +793,7 @@
    "made": "simplified; standing as its idle clip begins",
    "rigged": {
     "file": "models/rigged/elephant.glb",
-    "sha256": "5c11024760a09dca216fde1091b3a0461938654bf84fd7b9388d8bfd13787d32",
+    "sha256": "5a6f12f09a26678e7d9ff8581ea46ce470f5a492e24319d13f14c8ad20fc3b4e",
     "clips": {
      "idle": "idle"
     }
@@ -801,7 +801,7 @@
   },
   "elk": {
    "file": "models/elk.glb",
-   "sha256": "49e177bf3d9fe7262f3c386f8b1038689f29ca0e852506199f0b453c4a219269",
+   "sha256": "679a581f865e94b7e112a169c9072020f8132cbcda2d3c1998974b3a41f40014",
    "extent": {
     "across": [
      -0.686,
@@ -811,16 +811,16 @@
      -1.15,
      1.15
     ],
-    "height": 2.404
+    "height": 2.441
    },
    "triangles": 996,
    "from": [
     "https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7"
    ],
-   "made": "rewrapped",
+   "made": "rewrapped; standing as its grazing begins",
    "rigged": {
     "file": "models/rigged/elk.glb",
-    "sha256": "79c5f85c7a4fb7bf00b2e32ff20b18e856fea2dcb505dd7117e829a0e4652623",
+    "sha256": "d9493ee0ee221ab92a9fe65ebca514f6ca74434a113aa95af45ea411b1d7a385",
     "clips": {
      "idle": "idle"
     }
@@ -867,7 +867,7 @@
    "made": "simplified; standing as its walk begins",
    "rigged": {
     "file": "models/rigged/pheasant.glb",
-    "sha256": "724398602b059817681da4625d685710b5207806b8e41e86e777908f7cea4850",
+    "sha256": "4c21b6c79fcf094c6b24f77e7976eb0451fc5480b8d00afc449fddf95c5dce45",
     "clips": {
      "idle": "idle"
     }

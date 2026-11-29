@@ -4196,7 +4196,11 @@
       "stage": {
         "measure": "along",
         "size": 2.3,
-        "turn": 0
+        "turn": 0,
+        "pose": [
+          "Stand_Eating_01",
+          0
+        ]
       },
       "clips": {
         "idle": [
@@ -4206,7 +4210,7 @@
         ]
       },
       "budget": 1000,
-      "made": "rewrapped"
+      "made": "rewrapped; standing as its grazing begins"
     },
     "seal": {
       "units": [],
@@ -4244,14 +4248,14 @@
         "turn": -90,
         "pose": [
           "Take 001",
-          0
+          1
         ]
       },
       "clips": {
         "idle": [
           "Take 001",
-          0,
-          72
+          1,
+          73
         ]
       },
       "budget": 600,

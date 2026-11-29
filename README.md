@@ -108,8 +108,10 @@ civ.one's 3D map draws each type from one set.
   `tools/blender/clips.py` makes them, as a model's `clips` in `roster.json` says: each a clip of its source, by role,
   from one frame to another. The model's own file (its mesh, materials and texture) is bound to its source's skeleton
   where the model stands, as its stage posed it (`pose`, a clip and a frame), each of its points taking the weights
-  of the source's points nearest it, posed so. The blue whale stands as its swim begins (its skin binds it about 3 m
-  from where its swim puts it), its draught 6.02 m to keep its back 0.48 m above the water.
+  of the source's points nearest it, posed so. So each model stands as its idle begins, and the idle starts there.
+  The blue whale stands as its swim begins (its skin binds it about 3 m from where its swim puts it), its draught
+  6.02 m to keep its back 0.48 m above the water. The elk, wrapped in a new surface, is wrapped from its source as its
+  grazing begins (`cut.py` poses it first, as the stage's `pose` says), and stands so.
 - **Not yet:** the Fighter's markings are taken off, but some ships still carry painted names and numbers.
 - **`manifest.json`:** the set, as civ.one's library describes a set of models:
   - its licence, with the credit to show wherever it's used (`licence.attribution`), and its credits;
