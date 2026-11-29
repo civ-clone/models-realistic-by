@@ -867,7 +867,7 @@
    "made": "simplified; standing as its walk begins",
    "rigged": {
     "file": "models/rigged/pheasant.glb",
-    "sha256": "004e6e2c4cfe1e5f5dcdcca4fc47d3eb1c1eb2119a8cbc64eb3de880387ffcbe",
+    "sha256": "05756042962b8f6ea9bdb001d0839ea0757b0adc068c73b138d55d32b71d94a2",
     "clips": {
      "idle": "idle"
     }
