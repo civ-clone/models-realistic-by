@@ -28,7 +28,8 @@ civ.one's 3D map draws each type from one set.
   canopies cut through each other. With the canopy they're 5.9 m tall, so they have a scale of their own, 0.045, which
   draws them 0.26 squares tall, about as tall as a rider; their soldier is drawn smaller than other people.
 - **Animated:** the Fighter keeps its propeller's animation and the Helicopter its rotors' and wheels', each with its
-  parts as their nodes place them. The rest are one mesh each, standing still (but for the rigged figures below).
+  parts as their nodes place them. The rest are one mesh each, standing still (but for the rigged figures and the
+  animals with clips below).
 - **Standing and floating:** a model stands on its origin, centred across and along, at its real size in metres. A
   ship floats with its origin at the waterline, its draught under it (`extent.draught`), and so does the blue whale,
   its back above it. Aircraft rest on the ground; the 3D map lifts them.
@@ -92,6 +93,23 @@ civ.one's 3D map draws each type from one set.
   chest's joint at the barrel's end (on the gun his chest carries). In `die` (1.5 s) he's hit and goes limp in the
   harness, his head falling forward, his arms dropping off the gun and riser and his knees giving, as his canopy tips
   over to his left.
+- **The animals' own clips:** the elephant, the elk, the pheasant and the blue whale keep their authors' skeletons
+  and an `idle` of their own, in `models/rigged/<model>.glb`, which the manifest names (`rigged`), as it does the
+  rigged figures'. The elephant's is its author's idle (10 s: it shifts its weight and swings its trunk and ears); the
+  elk grazes (10.7 s: its head goes down to the grass and back up); the pheasant looks about (3 s, from the start of
+  its author's take, where it stands before it walks); and the whale swims (4.1 s: its tail beats and its flippers
+  turn). Each loops in place, as its author's nodes above the skeleton are left out (the pheasant's take walks it
+  about, and the whale's pitches it a little), and seamlessly: where a clip doesn't quite come back to where it
+  started, the gap is spread across it. Each keeps no more than 40 joints, as civ.one's map asks: the elephant's 107
+  and the pheasant's 59 are folded into the joints above them, those that move their points least first, so the
+  elephant's trunk keeps six of its sixteen along its length. The seal's clip moves its mesh's points (morph targets),
+  which civ.one's map doesn't play, so it stands still.
+
+  `tools/blender/clips.py` makes them, as a model's `clips` in `roster.json` says: each a clip of its source, by role,
+  from one frame to another. The model's own file (its mesh, materials and texture) is bound to its source's skeleton
+  where the model stands, as its stage posed it (`pose`, a clip and a frame), each of its points taking the weights
+  of the source's points nearest it, posed so. The blue whale stands as its swim begins (its skin binds it about 3 m
+  from where its swim puts it), its draught 6.02 m to keep its back 0.48 m above the water.
 - **Not yet:** the Fighter's markings are taken off, but some ships still carry painted names and numbers.
 - **`manifest.json`:** the set, as civ.one's library describes a set of models:
   - its licence, with the credit to show wherever it's used (`licence.attribution`), and its credits;
@@ -100,7 +118,7 @@ civ.one's 3D map draws each type from one set.
     it's from and what was done to it;
   - a rigged model's rigged file, its SHA-256, its clips by role, where its shots leave from (the prop, or a `muzzle`
     node), by clip, and when a blow lands, for a fight with no shots, such as the Fanatics' (`strikes`, by clip)
-    (`rigged`);
+    (`rigged`), or an animal's file with its own clips;
   - which unit types each model draws (`names.unit`, by the engine's names for them), and which specials
     (`names.special`, by the engine's names for them, or as a special on a terrain of its own, `Tundra:Game`): one
     model, or a herd's models, drawn in turn (as models-realistic-cc0's three horses are).
@@ -113,7 +131,8 @@ civ.one's 3D map draws each type from one set.
     box, `keep`; none here yet), how it's cut (part by part, or wrapped in one new surface, which can be closed over a
     split piece's slits), how it's turned and sized, how deep a ship floats, the prop put in and how (a piece split off
     can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is posed, how it's
-    rigged and its clips, its budget, and its scale where it isn't the set's;
+    rigged and its clips (or the clips of its source's own that it keeps, `clips`), its budget, and its scale where it
+    isn't the set's;
   - a group (none here yet): its members, each as a model is, and where each is placed (`members`, `place`).
 
   The set's scale draws a 1.8 m person as tall as the other sets' people, 0.168 squares. The 3D map draws units

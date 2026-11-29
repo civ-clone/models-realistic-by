@@ -4171,6 +4171,13 @@
           0
         ]
       },
+      "clips": {
+        "idle": [
+          "01_Idle",
+          0,
+          240
+        ]
+      },
       "budget": 1500,
       "made": "simplified; standing as its idle clip begins"
     },
@@ -4190,6 +4197,13 @@
         "measure": "along",
         "size": 2.3,
         "turn": 0
+      },
+      "clips": {
+        "idle": [
+          "Stand_Eating_01",
+          0,
+          256
+        ]
       },
       "budget": 1000,
       "made": "rewrapped"
@@ -4233,6 +4247,13 @@
           0
         ]
       },
+      "clips": {
+        "idle": [
+          "Take 001",
+          0,
+          72
+        ]
+      },
       "budget": 600,
       "made": "simplified; standing as its walk begins"
     },
@@ -4251,10 +4272,21 @@
         "measure": "along",
         "size": 25,
         "turn": 0,
-        "draught": 5.1
+        "draught": 6.02,
+        "pose": [
+          "Swimming",
+          1
+        ]
+      },
+      "clips": {
+        "idle": [
+          "Swimming",
+          1,
+          99
+        ]
       },
       "budget": 1500,
-      "made": "simplified"
+      "made": "simplified; swimming as its swim begins"
     }
   },
   "extras": {

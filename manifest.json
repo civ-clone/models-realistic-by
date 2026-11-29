@@ -790,7 +790,14 @@
    "from": [
     "https://sketchfab.com/3d-models/african-elephant-bull-rigged-animated-436483857ce84c77bd0f6c76fb3d4d2d"
    ],
-   "made": "simplified; standing as its idle clip begins"
+   "made": "simplified; standing as its idle clip begins",
+   "rigged": {
+    "file": "models/rigged/elephant.glb",
+    "sha256": "5c11024760a09dca216fde1091b3a0461938654bf84fd7b9388d8bfd13787d32",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   },
   "elk": {
    "file": "models/elk.glb",
@@ -810,7 +817,14 @@
    "from": [
     "https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7"
    ],
-   "made": "rewrapped"
+   "made": "rewrapped",
+   "rigged": {
+    "file": "models/rigged/elk.glb",
+    "sha256": "79c5f85c7a4fb7bf00b2e32ff20b18e856fea2dcb505dd7117e829a0e4652623",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   },
   "seal": {
    "file": "models/seal.glb",
@@ -850,28 +864,42 @@
    "from": [
     "https://sketchfab.com/3d-models/ring-necked-pheasant-f6d8887011314469b55f03a5807705db"
    ],
-   "made": "simplified; standing as its walk begins"
+   "made": "simplified; standing as its walk begins",
+   "rigged": {
+    "file": "models/rigged/pheasant.glb",
+    "sha256": "724398602b059817681da4625d685710b5207806b8e41e86e777908f7cea4850",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   },
   "blue-whale": {
    "file": "models/blue-whale.glb",
-   "sha256": "6a47d0374a7ef93b72f069acb6c7d1611851db9b8f2b1c886b5b77876d19e43f",
+   "sha256": "56d2b9f0514774d4bebcda8e10cbbe19dbd61be4f0fde96aeea63d225b43885c",
    "extent": {
     "across": [
-     -5.738,
-     5.738
+     -5.436,
+     5.436
     ],
     "along": [
      -12.5,
      12.5
     ],
-    "height": 0.48,
-    "draught": 5.1
+    "height": 0.485,
+    "draught": 6.02
    },
    "triangles": 1498,
    "from": [
     "https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f"
    ],
-   "made": "simplified"
+   "made": "simplified; swimming as its swim begins",
+   "rigged": {
+    "file": "models/rigged/blue-whale.glb",
+    "sha256": "de8561af76d047a0fce6011052c92230b903540719ac3de209b0fc636a118fbf",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   }
  },
  "names": {
