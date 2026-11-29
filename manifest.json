@@ -793,7 +793,7 @@
    "made": "simplified; standing as its idle clip begins",
    "rigged": {
     "file": "models/rigged/elephant.glb",
-    "sha256": "000e4fc6bab61994f50fb0901bb777fc7ecc604fb533af63f9d5f8ae214282cb",
+    "sha256": "5a6f12f09a26678e7d9ff8581ea46ce470f5a492e24319d13f14c8ad20fc3b4e",
     "clips": {
      "idle": "idle"
     }
@@ -867,7 +867,7 @@
    "made": "simplified; standing as its walk begins",
    "rigged": {
     "file": "models/rigged/pheasant.glb",
-    "sha256": "05756042962b8f6ea9bdb001d0839ea0757b0adc068c73b138d55d32b71d94a2",
+    "sha256": "004e6e2c4cfe1e5f5dcdcca4fc47d3eb1c1eb2119a8cbc64eb3de880387ffcbe",
     "clips": {
      "idle": "idle"
     }
