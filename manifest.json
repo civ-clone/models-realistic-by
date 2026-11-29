@@ -225,6 +225,51 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "African Elephant Bull - Rigged & Animated",
+   "author": "Animal Animator (https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/)",
+   "url": "https://sketchfab.com/3d-models/african-elephant-bull-rigged-animated-436483857ce84c77bd0f6c76fb3d4d2d",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Realistic Animated Elk 3D Model",
+   "author": "WildMesh 3D",
+   "url": "https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Aniamted Seal",
+   "author": "igor-lir",
+   "url": "https://sketchfab.com/3d-models/aniamted-seal-28d9c15e455b4bbca3843ca1a3629b76",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Ring Necked Pheasant",
+   "author": "warrenblyth",
+   "url": "https://sketchfab.com/3d-models/ring-necked-pheasant-f6d8887011314469b55f03a5807705db",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Blue Whale - Textured",
+   "author": "Bohdan Lvov",
+   "url": "https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -726,6 +771,107 @@
     "https://sketchfab.com/3d-models/gerald-ford-aircraft-carrier-324120997379466caad30917911bcd8b"
    ],
    "made": "rebaked; the owner's colour on a band along the hull, and the island"
+  },
+  "elephant": {
+   "file": "models/elephant.glb",
+   "sha256": "77f1ee4b18194bb836d0b3c792723ebeab8e456affcdf94dce48b16248374f7d",
+   "extent": {
+    "across": [
+     -0.942,
+     0.942
+    ],
+    "along": [
+     -2.39,
+     2.39
+    ],
+    "height": 3.3
+   },
+   "triangles": 1496,
+   "from": [
+    "https://sketchfab.com/3d-models/african-elephant-bull-rigged-animated-436483857ce84c77bd0f6c76fb3d4d2d"
+   ],
+   "made": "simplified; standing as its idle clip begins"
+  },
+  "elk": {
+   "file": "models/elk.glb",
+   "sha256": "49e177bf3d9fe7262f3c386f8b1038689f29ca0e852506199f0b453c4a219269",
+   "extent": {
+    "across": [
+     -0.686,
+     0.686
+    ],
+    "along": [
+     -1.15,
+     1.15
+    ],
+    "height": 2.404
+   },
+   "triangles": 996,
+   "from": [
+    "https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7"
+   ],
+   "made": "rewrapped"
+  },
+  "seal": {
+   "file": "models/seal.glb",
+   "sha256": "1a651604153baa02f645f4000a302886ce71fe0f4796cc997d23653ee48ee15c",
+   "extent": {
+    "across": [
+     -0.15,
+     0.15
+    ],
+    "along": [
+     -0.85,
+     0.85
+    ],
+    "height": 0.485
+   },
+   "triangles": 800,
+   "from": [
+    "https://sketchfab.com/3d-models/aniamted-seal-28d9c15e455b4bbca3843ca1a3629b76"
+   ],
+   "made": "simplified"
+  },
+  "pheasant": {
+   "file": "models/pheasant.glb",
+   "sha256": "9b1343d7dfaa816c243301ff556a3a29531e609476cc72ecb760ccab542a3063",
+   "extent": {
+    "across": [
+     -0.121,
+     0.121
+    ],
+    "along": [
+     -0.425,
+     0.425
+    ],
+    "height": 0.569
+   },
+   "triangles": 582,
+   "from": [
+    "https://sketchfab.com/3d-models/ring-necked-pheasant-f6d8887011314469b55f03a5807705db"
+   ],
+   "made": "simplified; standing as its walk begins"
+  },
+  "blue-whale": {
+   "file": "models/blue-whale.glb",
+   "sha256": "6a47d0374a7ef93b72f069acb6c7d1611851db9b8f2b1c886b5b77876d19e43f",
+   "extent": {
+    "across": [
+     -5.738,
+     5.738
+    ],
+    "along": [
+     -12.5,
+     12.5
+    ],
+    "height": 0.48,
+    "draught": 5.1
+   },
+   "triangles": 1498,
+   "from": [
+    "https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f"
+   ],
+   "made": "simplified"
   }
  },
  "names": {
@@ -751,6 +897,13 @@
    "Battleship": "battleship",
    "Submarine": "submarine",
    "Carrier": "carrier"
+  },
+  "special": {
+   "Ivory": "elephant",
+   "Game": "elk",
+   "Seal": "seal",
+   "Pheasant": "pheasant",
+   "Whales": "blue-whale"
   }
  }
 }

@@ -13,11 +13,11 @@ I made these changes, which are under the same licence:
 - **Fewer triangles:** each is cut down, part by part or wrapped in one new surface, to no more than `roster.json`
   says, and its colour baked into one texture. Parts the roster names are left out first (the Fighter's markings, the
   Artillery's second gun).
-- **Placing:** each is turned to face `+z`, sized in metres, and stood on the ground or floated at its waterline. The
-  Diplomat stands as his idle animation's first frame has him.
+- **Placing:** each is turned to face `+z`, sized in metres, and stood on the ground or floated at its waterline (the
+  ships and the blue whale). The Diplomat stands as his idle animation's first frame has him.
 - **Assembly:** the Diplomat's top hat, the Paratroopers' parachute and the Fanatics' torch are each put with the
   model they go with.
-- **The owner's colour:** on each model in the manifest, the faces that take their owner's colour, as `roster.json`
+- **The owner's colour:** on each unit in the manifest, the faces that take their owner's colour, as `roster.json`
   says, are a primitive of their own, with a PNG of their own whose alpha is 0 where the colour goes.
 - **Poses:** the Fanatics are posed holding their torch upright, not with their arms held out as they were made.
 - **Format:** each is a glTF binary with JPEG textures (and that PNG), carrying its credits in `asset.copyright` and
@@ -27,6 +27,9 @@ The Paratroopers' soldier I generated for civ.one in [Meshy](https://www.meshy.a
 Meshy made an image with Google's Nano Banana, then a model from the image (made with AI). Meshy's terms make it mine,
 and I dedicate it to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); the file
 is CC BY because of its parachute.
+
+The elephant is made with AI, as its Sketchfab page says, and its author asks that a credit link animalanimator.com
+and https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/, as CREDITS.md does.
 
 You may use, change and share them, for any purpose, if you credit each author as CREDITS.md does, with a link to the
 licence, and say that they were changed. A credit you can copy for the whole set:

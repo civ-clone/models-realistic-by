@@ -6,7 +6,8 @@ Realistic units for [civ.one](https://civ.one)'s 3D map, adapted from models on 
 
 The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
-AEGIS Cruiser, Battleship, Submarine and Carrier.
+AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
+elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
 
 [models-realistic-cc0](https://github.com/civ-clone/models-realistic-cc0) draws the rest of the realistic units, under
 CC0. Some of these types are drawn by [models-cimpletoon](https://github.com/civ-clone/models-cimpletoon) too.
@@ -15,11 +16,11 @@ civ.one's 3D map draws each type from one set.
 ## What's here
 
 - **`models/*.glb`:** one glTF binary for each model, facing `+z`, with one baked colour texture (JPEG, 512 px for
-  people and 1024 px for the rest), a second for a prop, and a PNG at half the size of the one it goes with for its
-  owner's colour. Each was cut down to its budget where it was over (2,000 triangles for a
-  person, 2,500 for the Paratroopers with their parachute, 3,000 for a vehicle or gun, 2,500 for an aircraft or
-  missile, 3,500 for a ship), and its colour baked into the texture. Each carries its credits in `asset.copyright`,
-  and its credits, licence and what was done to it in `asset.extras`.
+  people and animals and 1024 px for the rest), a second for a prop, and, for a unit, a PNG at half the size of the one
+  it goes with for its owner's colour. Each was cut down to its budget where it was over (2,000 triangles for a person,
+  2,500 for the Paratroopers with their parachute, 3,000 for a vehicle or gun, 2,500 for an aircraft or missile, 3,500
+  for a ship, 600 to 1,500 for an animal), and its colour baked into the texture. Each carries its credits in
+  `asset.copyright`, and its credits, licence and what was done to it in `asset.extras`.
 - **Put together:** the Diplomat wears a top hat, the Paratroopers stand under a parachute and the Fanatics carry a
   torch, each from a model of its own. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image
   from a text prompt with Google's Nano Banana, then a model from the image); the file is CC BY because of its
@@ -29,8 +30,8 @@ civ.one's 3D map draws each type from one set.
 - **Animated:** the Fighter keeps its propeller's animation and the Helicopter its rotors' and wheels', each with its
   parts as their nodes place them. The rest are one mesh each, standing still (but for the rigged figures below).
 - **Standing and floating:** a model stands on its origin, centred across and along, at its real size in metres. A
-  ship floats with its origin at the waterline, its draught under it (`extent.draught`). Aircraft rest on the ground;
-  the 3D map lifts them.
+  ship floats with its origin at the waterline, its draught under it (`extent.draught`), and so does the blue whale,
+  its back above it. Aircraft rest on the ground; the 3D map lifts them.
 - **`models/rigged/diplomat.glb`:** not in the manifest. The Diplomat with its own 72-bone skeleton and its author's 25
   animations (idle, walking, running, talking, sitting, turning, a jump, blinks and mouth shapes), the hat on its head
   bone. Play an animation: at rest it lies flat.
@@ -100,15 +101,18 @@ civ.one's 3D map draws each type from one set.
   - a rigged model's rigged file, its SHA-256, its clips by role, where its shots leave from (the prop, or a `muzzle`
     node), by clip, and when a blow lands, for a fight with no shots, such as the Fanatics' (`strikes`, by clip)
     (`rigged`);
-  - which unit types each model draws (`names.unit`, by the engine's names for them).
+  - which unit types each model draws (`names.unit`, by the engine's names for them), and which specials
+    (`names.special`, by the engine's names for them, or as a special on a terrain of its own, `Tundra:Game`): one
+    model, or a herd's models, drawn in turn (as models-realistic-cc0's three horses are).
 - **`roster.json`:** what's built, and how:
-  - each source: its page, author and licence, where its file came from and that file's SHA-256;
-  - each model: the unit types it draws, its source, any parts left out, a piece its original fuses to the figure and
-    how it's split off (`split`, which can also keep only the original's pieces in a box, `keep`; none here yet), how
-    it's cut (part by part, or wrapped in one new surface, which can be closed over a split piece's slits), how it's
-    turned and sized, how deep a ship floats, the prop put in and how (a piece split off can be turned to stand as the
-    figure is posed), where its owner's colour goes, how a figure is posed, how it's rigged and its clips, its budget,
-    and its scale where it isn't the set's;
+  - each source: its page, author and licence, where its file came from and that file's SHA-256 (and, for a zip of
+    its author's files, the GLB in it, `member`);
+  - each model: the unit types it draws, or the specials (`specials`), its source, any parts left out, a piece its
+    original fuses to the figure and how it's split off (`split`, which can also keep only the original's pieces in a
+    box, `keep`; none here yet), how it's cut (part by part, or wrapped in one new surface, which can be closed over a
+    split piece's slits), how it's turned and sized, how deep a ship floats, the prop put in and how (a piece split off
+    can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is posed, how it's
+    rigged and its clips, its budget, and its scale where it isn't the set's;
   - a group (none here yet): its members, each as a model is, and where each is placed (`members`, `place`).
 
   The set's scale draws a 1.8 m person as tall as the other sets' people, 0.168 squares. The 3D map draws units
@@ -143,7 +147,8 @@ model is built again from its original. `check.py` checks each rule's form, not 
 The originals:
 - **Most:** the copies in [Objaverse](https://huggingface.co/datasets/allenai/objaverse), whose links the roster
   gives.
-- **The rest:** each model's GLB download on Sketchfab (1K textures), which needs a Sketchfab account.
+- **The rest:** each model's GLB download on Sketchfab (1K textures; the pheasant's and the blue whale's 2K), which
+  needs a Sketchfab account; for the elephant and the seal, the zip of their authors' own files.
 - **The Paratroopers' soldier:** generated in my Meshy account, and too big to keep here. I've kept it.
 
 With Blender 4.5 on the Mac they were made on, a model built again comes out the same file. Another version of
