@@ -106,7 +106,8 @@ civ.one's 3D map draws each type from one set.
     model, or a herd's models, drawn in turn (as models-realistic-cc0's three horses are).
 - **`roster.json`:** what's built, and how:
   - each source: its page, author and licence, where its file came from and that file's SHA-256 (and, for a zip of
-    its author's files, the GLB in it, `member`);
+    its author's files, the GLB in it, `member`), and whether it's made with AI (`ai`), and with what where it isn't
+    Meshy (`ai_with`: the elephant's page doesn't say);
   - each model: the unit types it draws, or the specials (`specials`), its source, any parts left out, a piece its
     original fuses to the figure and how it's split off (`split`, which can also keep only the original's pieces in a
     box, `keep`; none here yet), how it's cut (part by part, or wrapped in one new surface, which can be closed over a
