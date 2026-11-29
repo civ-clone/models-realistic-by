@@ -228,7 +228,7 @@
   },
   {
    "work": "African Elephant Bull - Rigged & Animated",
-   "author": "Animal Animator (https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/)",
+   "author": "Animal Animator (https://animalanimator.com, https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/)",
    "url": "https://sketchfab.com/3d-models/african-elephant-bull-rigged-animated-436483857ce84c77bd0f6c76fb3d4d2d",
    "licence": {
     "name": "CC BY 4.0",
@@ -774,7 +774,7 @@
   },
   "elephant": {
    "file": "models/elephant.glb",
-   "sha256": "77f1ee4b18194bb836d0b3c792723ebeab8e456affcdf94dce48b16248374f7d",
+   "sha256": "6b58c83a63582af55f2058120aa5375a80653e07038f06c92345520f77349d6c",
    "extent": {
     "across": [
      -0.942,

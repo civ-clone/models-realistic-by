@@ -292,17 +292,18 @@
     },
     "animalanimator-elephant": {
       "work": "African Elephant Bull - Rigged & Animated",
-      "author": "Animal Animator (https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/)",
+      "author": "Animal Animator (https://animalanimator.com, https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/)",
       "url": "https://sketchfab.com/3d-models/african-elephant-bull-rigged-animated-436483857ce84c77bd0f6c76fb3d4d2d",
       "licence": {
         "name": "CC BY 4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "note": "Its page says it was generated with AI. Its author asks that a credit link animalanimator.com and the page named with them.",
+      "note": "Its page says it was generated with AI, and doesn't say with what. Its author asks that a credit link animalanimator.com and the page on it named with them.",
       "ai": true,
       "file": "Sketchfab's download of its own files (a zip)",
       "member": "source/African_Elephant_Male_Rigged_Animated_v3.glb",
-      "sha256": "8a12478c4557f4753524cdd4bf077c919f4ffbd7bd801c9a85c105860027835d"
+      "sha256": "8a12478c4557f4753524cdd4bf077c919f4ffbd7bd801c9a85c105860027835d",
+      "ai_with": ""
     },
     "wildmesh-elk": {
       "work": "Realistic Animated Elk 3D Model",

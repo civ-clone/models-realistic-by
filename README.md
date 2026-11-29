@@ -1,8 +1,8 @@
 # models-realistic-by
 
-Realistic units for [civ.one](https://civ.one)'s 3D map, adapted from models on Sketchfab by their authors, under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wherever they're used, credit the authors as
-[CREDITS.md](CREDITS.md) does.
+Realistic units, and animals for its specials, for [civ.one](https://civ.one)'s 3D map, adapted from models on Sketchfab
+by their authors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wherever they're used, credit the
+authors as [CREDITS.md](CREDITS.md) does.
 
 The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,

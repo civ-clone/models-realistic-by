@@ -28,8 +28,9 @@ Meshy made an image with Google's Nano Banana, then a model from the image (made
 and I dedicate it to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); the file
 is CC BY because of its parachute.
 
-The elephant is made with AI, as its Sketchfab page says, and its author asks that a credit link animalanimator.com
-and https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/, as CREDITS.md does.
+The elephant is made with AI, as its Sketchfab page says (it doesn't say with what), and its author asks that a credit
+link https://animalanimator.com and https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/, as
+CREDITS.md and the elephant's file do.
 
 You may use, change and share them, for any purpose, if you credit each author as CREDITS.md does, with a link to the
 licence, and say that they were changed. A credit you can copy for the whole set:
