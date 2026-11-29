@@ -68,7 +68,13 @@ civ.one's 3D map draws each type from one set.
   `tools/blender/rig.py` rigs a posed figure with its clips, as models-realistic-cc0's Partisans and riflemen are (a
   held weapon can be brought to the shoulder in both hands, and fire from its muzzle): as its `rig` in `roster.json`
   says, into `models/rigged/<model>.glb`, which the manifest then names (`rigged`). That's where the Diplomat's extra
-  is, so it would move before the Diplomat were rigged; `build.py` and `check.py` refuse the two in one place.
+  is, so it would move before the Diplomat were rigged; `build.py` and `check.py` refuse the two in one place. A prop
+  can be shown only in some looping clips (`only`: models-realistic-cc0's Settlers' shovel, in `work`; nothing here
+  uses it).
+
+  A model can also be a group of members, each built as a model is and placed by `tools/blender/join.py`, as
+  models-realistic-cc0's Settlers are (several people, each rigged on their own, and the cart they pull, its wheels
+  turning); nothing here is one yet.
 
   The Fanatics have models-realistic-cc0's Partisans' `idle` (3 s) and `move` (1 s), which loop, and `die` (1.5 s),
   their torch held up as they stand, and a `fight` of their own (1.5 s, played once): the torch drawn back by the
@@ -98,10 +104,12 @@ civ.one's 3D map draws each type from one set.
 - **`roster.json`:** what's built, and how:
   - each source: its page, author and licence, where its file came from and that file's SHA-256;
   - each model: the unit types it draws, its source, any parts left out, a piece its original fuses to the figure and
-    how it's split off (`split`; none here yet), how it's cut (part by part, or wrapped in one new surface, which can
-    be closed over a split piece's slits), how it's turned and sized, how deep a ship floats, the prop put in and how
-    (a piece split off can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is
-    posed, how it's rigged and its clips, its budget, and its scale where it isn't the set's.
+    how it's split off (`split`, which can also keep only the original's pieces in a box, `keep`; none here yet), how
+    it's cut (part by part, or wrapped in one new surface, which can be closed over a split piece's slits), how it's
+    turned and sized, how deep a ship floats, the prop put in and how (a piece split off can be turned to stand as the
+    figure is posed), where its owner's colour goes, how a figure is posed, how it's rigged and its clips, its budget,
+    and its scale where it isn't the set's;
+  - a group (none here yet): its members, each as a model is, and where each is placed (`members`, `place`).
 
   The set's scale draws a 1.8 m person as tall as the other sets' people, 0.168 squares. The 3D map draws units
   bigger than life, so the rest have scales of their own, close to models-cimpletoon's sizes: vehicles and guns
