@@ -289,6 +289,66 @@
       },
       "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-113/324120997379466caad30917911bcd8b.glb",
       "sha256": "9baf4026165456af56eea3fd50fa52da356dde0266fe6d7249ef7f6d675ed503"
+    },
+    "animalanimator-elephant": {
+      "work": "African Elephant Bull - Rigged & Animated",
+      "author": "Animal Animator (https://animalanimator.com, https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/)",
+      "url": "https://sketchfab.com/3d-models/african-elephant-bull-rigged-animated-436483857ce84c77bd0f6c76fb3d4d2d",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Its page says it was generated with AI, and doesn't say with what. Its author asks that a credit link animalanimator.com and the page on it named with them.",
+      "ai": true,
+      "file": "Sketchfab's download of its own files (a zip)",
+      "member": "source/African_Elephant_Male_Rigged_Animated_v3.glb",
+      "sha256": "8a12478c4557f4753524cdd4bf077c919f4ffbd7bd801c9a85c105860027835d",
+      "ai_with": ""
+    },
+    "wildmesh-elk": {
+      "work": "Realistic Animated Elk 3D Model",
+      "author": "WildMesh 3D",
+      "url": "https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's GLB download (1k textures)",
+      "sha256": "2f0578c4eab6ec379838c00e96310197d5dd0536b921ea72ddd162979b05889e"
+    },
+    "igor-lir-seal": {
+      "work": "Aniamted Seal",
+      "author": "igor-lir",
+      "url": "https://sketchfab.com/3d-models/aniamted-seal-28d9c15e455b4bbca3843ca1a3629b76",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of its own files (a zip)",
+      "member": "source/seal.glb",
+      "sha256": "1c8a49e9f002aa50a29f4b7b17799a2d1087edf6c6461606825fc5e4ee22ccf8"
+    },
+    "warrenblyth-pheasant": {
+      "work": "Ring Necked Pheasant",
+      "author": "warrenblyth",
+      "url": "https://sketchfab.com/3d-models/ring-necked-pheasant-f6d8887011314469b55f03a5807705db",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's GLB download (2k textures)",
+      "sha256": "3297523dea3b2f88b77c15021a3fb7374f7989a1007bb7c122d00fc864379bab"
+    },
+    "lvov-blue-whale": {
+      "work": "Blue Whale - Textured",
+      "author": "Bohdan Lvov",
+      "url": "https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's GLB download (2k textures)",
+      "sha256": "94d5c9d0ff66cecd4ea9da200345b40b7654fae013cf039ece7b20ab2fa13a9c"
     }
   },
   "models": {
@@ -4090,6 +4150,111 @@
       },
       "budget": 3500,
       "made": "rebaked; the owner's colour on a band along the hull, and the island"
+    },
+    "elephant": {
+      "units": [],
+      "specials": [
+        "Ivory"
+      ],
+      "source": "animalanimator-elephant",
+      "cut": {
+        "mode": "parts",
+        "tris": 1500,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "height",
+        "size": 3.3,
+        "turn": 0,
+        "pose": [
+          "01_Idle",
+          0
+        ]
+      },
+      "budget": 1500,
+      "made": "simplified; standing as its idle clip begins"
+    },
+    "elk": {
+      "units": [],
+      "specials": [
+        "Game"
+      ],
+      "source": "wildmesh-elk",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 1000,
+        "texture": 512,
+        "depth": 8
+      },
+      "stage": {
+        "measure": "along",
+        "size": 2.3,
+        "turn": 0
+      },
+      "budget": 1000,
+      "made": "rewrapped"
+    },
+    "seal": {
+      "units": [],
+      "specials": [
+        "Seal"
+      ],
+      "source": "igor-lir-seal",
+      "cut": {
+        "mode": "parts",
+        "tris": 800,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "along",
+        "size": 1.7,
+        "turn": -90
+      },
+      "budget": 800,
+      "made": "simplified"
+    },
+    "pheasant": {
+      "units": [],
+      "specials": [
+        "Pheasant"
+      ],
+      "source": "warrenblyth-pheasant",
+      "cut": {
+        "mode": "parts",
+        "tris": 580,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "along",
+        "size": 0.85,
+        "turn": -90,
+        "pose": [
+          "Take 001",
+          0
+        ]
+      },
+      "budget": 600,
+      "made": "simplified; standing as its walk begins"
+    },
+    "blue-whale": {
+      "units": [],
+      "specials": [
+        "Whales"
+      ],
+      "source": "lvov-blue-whale",
+      "cut": {
+        "mode": "parts",
+        "tris": 1500,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "along",
+        "size": 25,
+        "turn": 0,
+        "draught": 5.1
+      },
+      "budget": 1500,
+      "made": "simplified"
     }
   },
   "extras": {
