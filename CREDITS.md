@@ -31,5 +31,6 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Aniamted Seal" by igor-lir (https://sketchfab.com/3d-models/aniamted-seal-28d9c15e455b4bbca3843ca1a3629b76), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Ring Necked Pheasant" by warrenblyth (https://sketchfab.com/3d-models/ring-necked-pheasant-f6d8887011314469b55f03a5807705db), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Blue Whale - Textured" by Bohdan Lvov (https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "The Great Pyramid of Giza Egypt" by Chenzoss (https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Each model's own credit is also in its file's `asset.extras`.
