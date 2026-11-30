@@ -18,10 +18,11 @@ civ.one's 3D map draws each type from one set.
 ## What's here
 
 - **`models/*.glb`:** one glTF binary for each model, facing `+z`, with one baked colour texture (JPEG, 512 px for
-  people and animals and 1024 px for the rest), a second for a prop, and, for a unit, a PNG at half the size of the one
-  it goes with for its owner's colour. Each was cut down to its budget where it was over (2,000 triangles for a person,
-  2,500 for the Paratroopers with their parachute, 3,000 for a vehicle or gun, 2,500 for an aircraft or missile, 3,500
-  for a ship, 600 to 1,500 for an animal), and its colour baked into the texture. Each carries its credits in
+  people, animals and the Pyramids and 1024 px for the rest), a second for a prop, and, for a unit, a PNG at half the
+  size of the one it goes with for its owner's colour. Each was cut down to its budget where it was over (2,000
+  triangles for a person, 2,500 for the Paratroopers with their parachute, 3,000 for a vehicle or gun, 2,500 for an
+  aircraft or missile, 3,500 for a ship, 600 to 1,500 for an animal, 1,500 for the Pyramids), and its colour baked into
+  the texture. Each carries its credits in
   `asset.copyright`, and its credits, licence and what was done to it in `asset.extras`.
 - **Put together:** the Diplomat wears a top hat, the Paratroopers stand under a parachute and the Fanatics carry a
   torch, each from a model of its own. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image
@@ -31,14 +32,15 @@ civ.one's 3D map draws each type from one set.
   draws them 0.26 squares tall, about as tall as a rider; their soldier is drawn smaller than other people.
 - **Animated:** the Fighter keeps its propeller's animation and the Helicopter its rotors' and wheels', each with its
   parts as their nodes place them. The rest are one mesh each, standing still (but for the rigged figures and the
-  animals with clips below).
+  animals with clips below), as the Pyramids must.
 - **Standing and floating:** a model stands on its origin, centred across and along, at its real size in metres. A
   ship floats with its origin at the waterline, its draught under it (`extent.draught`), and so does the blue whale,
   its back above it. Aircraft rest on the ground; the 3D map lifts them.
 - **`models/rigged/diplomat.glb`:** not in the manifest. The Diplomat with its own 72-bone skeleton and its author's 25
   animations (idle, walking, running, talking, sitting, turning, a jump, blinks and mouth shapes), the hat on its head
   bone. Play an animation: at rest it lies flat.
-- **The owner's colour:** each model takes its owner's colour on one part, as models-0ad and models-cimpletoon do:
+- **The owner's colour:** each unit's model takes its owner's colour on one part, as models-0ad and models-cimpletoon
+  do (the animals and the Pyramids are drawn as they are):
   - **people:** their jacket or robe (and the Diplomat's tie), and the Paratroopers' parachute;
   - **guns:** the Cannon's carriage and wheels, and the Artillery's and Howitzer's paint;
   - **vehicles:** the Armor's upper hull and turret, the Mech. Inf.'s hull and the Freight's canvas cover;
