@@ -1,13 +1,15 @@
 # models-realistic-by
 
-Realistic units, and animals for its specials, for [civ.one](https://civ.one)'s 3D map, adapted from models on Sketchfab
-by their authors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wherever they're used, credit the
-authors as [CREDITS.md](CREDITS.md) does.
+Realistic units, animals for its specials and its Wonders, for [civ.one](https://civ.one)'s 3D map, adapted from models
+on Sketchfab by their authors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wherever they're used,
+credit the authors as [CREDITS.md](CREDITS.md) does.
 
 The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
+And it draws a Wonder, the Pyramids, laid on its site in a city as the map lays a Wonder: still, untinted, sized to
+the site, standing on the middle of its footprint.
 
 [models-realistic-cc0](https://github.com/civ-clone/models-realistic-cc0) draws the rest of the realistic units, under
 CC0. Some of these types are drawn by [models-cimpletoon](https://github.com/civ-clone/models-cimpletoon) too.
@@ -123,18 +125,19 @@ civ.one's 3D map draws each type from one set.
     (`rigged`), or an animal's file with its own clips;
   - which unit types each model draws (`names.unit`, by the engine's names for them), and which specials
     (`names.special`, by the engine's names for them, or as a special on a terrain of its own, `Tundra:Game`): one
-    model, or a herd's models, drawn in turn (as models-realistic-cc0's three horses are).
+    model, or a herd's models, drawn in turn (as models-realistic-cc0's three horses are); and which Wonders
+    (`names.wonder`, by the engine's names for them, `Pyramids`): one model each.
 - **`roster.json`:** what's built, and how:
   - each source: its page, author and licence, where its file came from and that file's SHA-256 (and, for a zip of
     its author's files, the GLB in it, `member`), and whether it's made with AI (`ai`), and with what where it isn't
     Meshy (`ai_with`: the elephant's page doesn't say);
-  - each model: the unit types it draws, or the specials (`specials`), its source, any parts left out, a piece its
-    original fuses to the figure and how it's split off (`split`, which can also keep only the original's pieces in a
-    box, `keep`; none here yet), how it's cut (part by part, or wrapped in one new surface, which can be closed over a
-    split piece's slits), how it's turned and sized, how deep a ship floats, the prop put in and how (a piece split off
-    can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is posed, how it's
-    rigged and its clips (or the clips of its source's own that it keeps, `clips`), its budget, and its scale where it
-    isn't the set's;
+  - each model: the unit types it draws, or the specials (`specials`) or Wonders (`wonders`), its source, any parts left
+    out, a piece its original fuses to the figure and how it's split off (`split`, which can also keep only the
+    original's pieces in a box, `keep`; none here yet), how it's cut (part by part, or wrapped in one new surface, which
+    can be closed over a split piece's slits), how it's turned and sized, how deep a ship floats, the prop put in and
+    how (a piece split off can be turned to stand as the figure is posed), where its owner's colour goes, how a figure
+    is posed, how it's rigged and its clips (or the clips of its source's own that it keeps, `clips`), its budget, and
+    its scale where it isn't the set's;
   - a group (none here yet): its members, each as a model is, and where each is placed (`members`, `place`).
 
   The set's scale draws a 1.8 m person as tall as the other sets' people, 0.168 squares. The 3D map draws units

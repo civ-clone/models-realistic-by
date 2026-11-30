@@ -270,6 +270,15 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "The Great Pyramid of Giza Egypt",
+   "author": "Chenzoss",
+   "url": "https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -900,6 +909,26 @@
      "idle": "idle"
     }
    }
+  },
+  "pyramids": {
+   "file": "models/pyramids.glb",
+   "sha256": "016b295dc0669225f39beee0fed2f7844488509d1eca587963c169b9a80a09ed",
+   "extent": {
+    "across": [
+     -222.728,
+     222.728
+    ],
+    "along": [
+     -92.054,
+     92.054
+    ],
+    "height": 139.0
+   },
+   "triangles": 1500,
+   "from": [
+    "https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb"
+   ],
+   "made": "rewrapped and simplified"
   }
  },
  "names": {
@@ -932,6 +961,9 @@
    "Seal": "seal",
    "Pheasant": "pheasant",
    "Whales": "blue-whale"
+  },
+  "wonder": {
+   "Pyramids": "pyramids"
   }
  }
 }
