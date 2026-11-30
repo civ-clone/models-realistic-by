@@ -8,7 +8,7 @@ The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fana
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
-And it draws a Wonder, the Pyramids, laid on its site in a city as the map lays a Wonder: still, untinted, sized to
+And it draws a Wonder, the Pyramids, laid on its site in a city as the map lays a Wonder: still and as it is, sized to
 the site, standing on the middle of its footprint.
 
 [models-realistic-cc0](https://github.com/civ-clone/models-realistic-cc0) draws the rest of the realistic units, under
