@@ -8,9 +8,9 @@ The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fana
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
-And it draws eight Wonders: the Pyramids, the Statue of Liberty, Shakespeare's Theatre (the Globe), Copernicus'
-Observatory (a stand-in: Turku's, of 1827), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King
-Richard's Crusade (a castle) and Magellan's Expedition (the Nao Victoria). Each is laid on its site in a city as
+And it draws seven Wonders: the Pyramids, the Statue of Liberty, Shakespeare's Theatre (the Globe), Women's Suffrage
+(a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade (a castle) and Magellan's Expedition (the Nao
+Victoria). Each is laid on its site in a city as
 the map lays a Wonder: still and as it is, sized to the site, standing on the middle of its footprint, or, for
 Magellan's ship, afloat.
 

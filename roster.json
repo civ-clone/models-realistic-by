@@ -383,17 +383,6 @@
       "file": "Sketchfab's download of it as a GLB, its textures at 1k",
       "sha256": "b9677ab572ff2f052a92e30d62829501d34c8a9d1b5603f7eec0514cd59df621"
     },
-    "turku-observatory": {
-      "work": "Turku Observatory - 1827",
-      "author": "Turku City Museum",
-      "url": "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874",
-      "licence": {
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
-      "sha256": "34bf9bc080b4a25f395827a1379c2cb461ae0373abba2ff4b10158bc58ffc35a"
-    },
     "spaceron65-capitol": {
       "work": "Capitol Building",
       "author": "spaceron65",
@@ -407,7 +396,7 @@
     },
     "usace-gravity-dam": {
       "work": "Gravity Dam",
-      "author": "USACE Sacramento District",
+      "author": "USACE Sacramento District (model by John Prettyman)",
       "url": "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d",
       "licence": {
         "name": "CC BY 4.0",
@@ -4439,30 +4428,6 @@
       },
       "budget": 8000,
       "made": "rewrapped and simplified"
-    },
-    "observatory": {
-      "units": [],
-      "wonders": [
-        "CopernicusObservatory"
-      ],
-      "source": "turku-observatory",
-      "cut": {
-        "mode": "rewrap",
-        "tris": 6000,
-        "texture": 1024,
-        "depth": 8,
-        "solidify": 0.006
-      },
-      "stage": {
-        "measure": "along",
-        "size": 30,
-        "turn": -90
-      },
-      "budget": 6000,
-      "made": "rewrapped and simplified",
-      "drop": [
-        "Object_3"
-      ]
     },
     "capitol": {
       "units": [],

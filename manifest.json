@@ -299,15 +299,6 @@
    }
   },
   {
-   "work": "Turku Observatory - 1827",
-   "author": "Turku City Museum",
-   "url": "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874",
-   "licence": {
-    "name": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0/"
-   }
-  },
-  {
    "work": "Capitol Building",
    "author": "spaceron65",
    "url": "https://sketchfab.com/3d-models/capitol-building-a640267ce1ba461e85cacca6055a28f4",
@@ -318,7 +309,7 @@
   },
   {
    "work": "Gravity Dam",
-   "author": "USACE Sacramento District",
+   "author": "USACE Sacramento District (model by John Prettyman)",
    "url": "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d",
    "licence": {
     "name": "CC BY 4.0",
@@ -1033,26 +1024,6 @@
    ],
    "made": "rewrapped and simplified"
   },
-  "observatory": {
-   "file": "models/observatory.glb",
-   "sha256": "990fa7201eb1ae73304b20e4367663bbe09cfcd96db281a741d41b23af77b078",
-   "extent": {
-    "across": [
-     -14.569,
-     14.569
-    ],
-    "along": [
-     -15.0,
-     15.0
-    ],
-    "height": 20.352
-   },
-   "triangles": 6000,
-   "from": [
-    "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874"
-   ],
-   "made": "rewrapped and simplified"
-  },
   "capitol": {
    "file": "models/capitol.glb",
    "sha256": "546dc8ba8569674b5d44c8188879c5dfdbe8550342731a1c65cd28272aeb62ea",
@@ -1075,7 +1046,7 @@
   },
   "dam": {
    "file": "models/dam.glb",
-   "sha256": "58bc384a10567534618beab772f2b2c8db9c5fe6776bda8f46cfc371feb2fa2d",
+   "sha256": "34d7b635608fc9f2baea60dee42e23a978b863f2cc157141ac953a641ba11d41",
    "extent": {
     "across": [
      -122.798,
@@ -1170,7 +1141,6 @@
    "Pyramids": "pyramids",
    "StatueOfLiberty": "liberty",
    "ShakespearesTheatre": "globe-theatre",
-   "CopernicusObservatory": "observatory",
    "WomensSuffrage": "capitol",
    "HooverDam": "dam",
    "KingRichardsCrusade": "castle",
