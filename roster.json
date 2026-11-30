@@ -360,6 +360,94 @@
       },
       "file": "Sketchfab's download of it as a GLB, its textures at 1k",
       "sha256": "e8e6ebe83df47b16aef573402461a17f9dd6042813a4d0b82d3146e03a2cf95a"
+    },
+    "gravityjack-liberty": {
+      "work": "Statue Of Liberty",
+      "author": "Gravity Jack",
+      "url": "https://sketchfab.com/3d-models/statue-of-liberty-84094e8d5e724b5c882cf576ca12e44e",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "581d99fd34e0ec5c1423cccccf9b0fb9f564f2d134bbb99d16a9e7ba8f1ee792"
+    },
+    "cook4986-globe": {
+      "work": "Globe Theatre - ENGL90 - Spring 2020",
+      "author": "cook4986",
+      "url": "https://sketchfab.com/3d-models/globe-theatre-engl90-spring-2020-a4294f60e6814fa888c0233b08067989",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "b9677ab572ff2f052a92e30d62829501d34c8a9d1b5603f7eec0514cd59df621"
+    },
+    "turku-observatory": {
+      "work": "Turku Observatory - 1827",
+      "author": "Turku City Museum",
+      "url": "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "34bf9bc080b4a25f395827a1379c2cb461ae0373abba2ff4b10158bc58ffc35a"
+    },
+    "spaceron65-capitol": {
+      "work": "Capitol Building",
+      "author": "spaceron65",
+      "url": "https://sketchfab.com/3d-models/capitol-building-a640267ce1ba461e85cacca6055a28f4",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "aa450205504f118c9e4392019d8f8566e3f5d9af9e6166b0cbda810ff7be2901"
+    },
+    "usace-gravity-dam": {
+      "work": "Gravity Dam",
+      "author": "USACE Sacramento District",
+      "url": "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "4c8f0f282fab9288e744df4f78bada8113d33d47e2b605e9d855b5073395948b"
+    },
+    "ugur-castle": {
+      "work": "Medieval Castle",
+      "author": "Uğur Yakışık",
+      "url": "https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "c41e965738845f4fb113c8132a1669149756ddfe0b80a3567922669514af5660"
+    },
+    "jlc-nao-victoria": {
+      "work": "Nao Victoria Galleon Ship",
+      "author": "Javier López Cuadrado",
+      "url": "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "ad1bd13875fbf42c2e7174e20161ee0538978403df03e211d7f6e8b884270667"
+    },
+    "shahrabi-cologne": {
+      "work": "Cologne Cathedral",
+      "author": "Shahriar Shahrabi",
+      "url": "https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "63d75d5ec63cd634c0fe7de4c74ade545d2d64919ff49acddf7319e6bc942a6c"
     }
   },
   "models": {
@@ -4322,6 +4410,166 @@
       },
       "budget": 1500,
       "made": "rewrapped and simplified"
+    },
+    "liberty": {
+      "units": [],
+      "wonders": [
+        "StatueOfLiberty"
+      ],
+      "source": "gravityjack-liberty",
+      "cut": {
+        "mode": "parts",
+        "tris": 3000,
+        "texture": 1024
+      },
+      "stage": {
+        "measure": "height",
+        "size": 46,
+        "turn": 180
+      },
+      "budget": 3000,
+      "made": "simplified"
+    },
+    "globe-theatre": {
+      "units": [],
+      "wonders": [
+        "ShakespearesTheatre"
+      ],
+      "source": "cook4986-globe",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 8000,
+        "texture": 1024,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "along",
+        "size": 30,
+        "turn": 0
+      },
+      "budget": 8000,
+      "made": "rewrapped and simplified"
+    },
+    "observatory": {
+      "units": [],
+      "wonders": [
+        "CopernicusObservatory"
+      ],
+      "source": "turku-observatory",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 6000,
+        "texture": 1024,
+        "depth": 8
+      },
+      "stage": {
+        "measure": "along",
+        "size": 30,
+        "turn": 0
+      },
+      "budget": 6000,
+      "made": "rewrapped and simplified"
+    },
+    "capitol": {
+      "units": [],
+      "wonders": [
+        "WomensSuffrage"
+      ],
+      "source": "spaceron65-capitol",
+      "cut": {
+        "mode": "parts",
+        "tris": 3000,
+        "texture": 1024
+      },
+      "stage": {
+        "measure": "height",
+        "size": 60,
+        "turn": 0
+      },
+      "budget": 3000,
+      "made": "simplified"
+    },
+    "dam": {
+      "units": [],
+      "wonders": [
+        "HooverDam"
+      ],
+      "source": "usace-gravity-dam",
+      "cut": {
+        "mode": "parts",
+        "tris": 3000,
+        "texture": 1024
+      },
+      "stage": {
+        "measure": "along",
+        "size": 100,
+        "turn": 0
+      },
+      "budget": 3100,
+      "made": "simplified"
+    },
+    "castle": {
+      "units": [],
+      "wonders": [
+        "KingRichardsCrusade"
+      ],
+      "source": "ugur-castle",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 8000,
+        "texture": 1024,
+        "depth": 8,
+        "solidify": 0.004
+      },
+      "stage": {
+        "measure": "along",
+        "size": 80,
+        "turn": 0
+      },
+      "budget": 8000,
+      "made": "rewrapped and simplified"
+    },
+    "nao-victoria": {
+      "units": [],
+      "wonders": [
+        "MagellansExpedition"
+      ],
+      "source": "jlc-nao-victoria",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 6000,
+        "texture": 1024,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "height",
+        "size": 24,
+        "turn": 90,
+        "draught": 2.5
+      },
+      "budget": 6000,
+      "made": "rewrapped and simplified"
+    },
+    "cologne-cathedral": {
+      "units": [],
+      "wonders": [
+        "JsBachsCathedral"
+      ],
+      "source": "shahrabi-cologne",
+      "cut": {
+        "mode": "parts",
+        "tris": 9800,
+        "texture": 1024
+      },
+      "stage": {
+        "measure": "height",
+        "size": 157,
+        "turn": 90
+      },
+      "budget": 10000,
+      "made": "simplified"
     }
   },
   "extras": {

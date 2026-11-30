@@ -279,6 +279,78 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Statue Of Liberty",
+   "author": "Gravity Jack",
+   "url": "https://sketchfab.com/3d-models/statue-of-liberty-84094e8d5e724b5c882cf576ca12e44e",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Globe Theatre - ENGL90 - Spring 2020",
+   "author": "cook4986",
+   "url": "https://sketchfab.com/3d-models/globe-theatre-engl90-spring-2020-a4294f60e6814fa888c0233b08067989",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Turku Observatory - 1827",
+   "author": "Turku City Museum",
+   "url": "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Capitol Building",
+   "author": "spaceron65",
+   "url": "https://sketchfab.com/3d-models/capitol-building-a640267ce1ba461e85cacca6055a28f4",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Gravity Dam",
+   "author": "USACE Sacramento District",
+   "url": "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Medieval Castle",
+   "author": "Uğur Yakışık",
+   "url": "https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Nao Victoria Galleon Ship",
+   "author": "Javier López Cuadrado",
+   "url": "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Cologne Cathedral",
+   "author": "Shahriar Shahrabi",
+   "url": "https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -929,6 +1001,167 @@
     "https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb"
    ],
    "made": "rewrapped and simplified"
+  },
+  "liberty": {
+   "file": "models/liberty.glb",
+   "sha256": "49b579a639970fec2cc535087eb6031d4e17e0e75fc2b89414fc6f6d696473ba",
+   "extent": {
+    "across": [
+     -6.007,
+     6.007
+    ],
+    "along": [
+     -7.497,
+     7.497
+    ],
+    "height": 46.0
+   },
+   "triangles": 2996,
+   "from": [
+    "https://sketchfab.com/3d-models/statue-of-liberty-84094e8d5e724b5c882cf576ca12e44e"
+   ],
+   "made": "simplified"
+  },
+  "globe-theatre": {
+   "file": "models/globe-theatre.glb",
+   "sha256": "f88e6964459ae465b66449845036ca010e8c1eb9b607e3df943d512a44e8f8b6",
+   "extent": {
+    "across": [
+     -17.11,
+     17.11
+    ],
+    "along": [
+     -15.0,
+     15.0
+    ],
+    "height": 17.634
+   },
+   "triangles": 7945,
+   "from": [
+    "https://sketchfab.com/3d-models/globe-theatre-engl90-spring-2020-a4294f60e6814fa888c0233b08067989"
+   ],
+   "made": "rewrapped and simplified"
+  },
+  "observatory": {
+   "file": "models/observatory.glb",
+   "sha256": "ec964751a608327c3dcfbebac3a4f5e270c822395175b42ffaa3e678e619068e",
+   "extent": {
+    "across": [
+     -14.542,
+     14.542
+    ],
+    "along": [
+     -15.0,
+     15.0
+    ],
+    "height": 18.703
+   },
+   "triangles": 5990,
+   "from": [
+    "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874"
+   ],
+   "made": "rewrapped and simplified"
+  },
+  "capitol": {
+   "file": "models/capitol.glb",
+   "sha256": "546dc8ba8569674b5d44c8188879c5dfdbe8550342731a1c65cd28272aeb62ea",
+   "extent": {
+    "across": [
+     -22.791,
+     22.791
+    ],
+    "along": [
+     -17.283,
+     17.283
+    ],
+    "height": 60.0
+   },
+   "triangles": 3000,
+   "from": [
+    "https://sketchfab.com/3d-models/capitol-building-a640267ce1ba461e85cacca6055a28f4"
+   ],
+   "made": "simplified"
+  },
+  "dam": {
+   "file": "models/dam.glb",
+   "sha256": "2ce5303be81eaf40a776fdd6fb134f248109e0d73a8e600d400314851cc5c95c",
+   "extent": {
+    "across": [
+     -123.09,
+     123.09
+    ],
+    "along": [
+     -50.0,
+     50.0
+    ],
+    "height": 111.2
+   },
+   "triangles": 3028,
+   "from": [
+    "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d"
+   ],
+   "made": "simplified"
+  },
+  "castle": {
+   "file": "models/castle.glb",
+   "sha256": "98feb1d8b43d5f0f50ce2a88c079f6f8797a3ed712db0a8f9844db9cbb1ebbba",
+   "extent": {
+    "across": [
+     -46.242,
+     46.242
+    ],
+    "along": [
+     -40.0,
+     40.0
+    ],
+    "height": 32.969
+   },
+   "triangles": 7994,
+   "from": [
+    "https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3"
+   ],
+   "made": "rewrapped and simplified"
+  },
+  "nao-victoria": {
+   "file": "models/nao-victoria.glb",
+   "sha256": "f03c83b4855e14f703d6b5f43b315be416d5735eaa0f358d22ce9e8f1db81faa",
+   "extent": {
+    "across": [
+     -15.733,
+     15.733
+    ],
+    "along": [
+     -5.798,
+     5.798
+    ],
+    "height": 21.5,
+    "draught": 2.5
+   },
+   "triangles": 5994,
+   "from": [
+    "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296"
+   ],
+   "made": "rewrapped and simplified"
+  },
+  "cologne-cathedral": {
+   "file": "models/cologne-cathedral.glb",
+   "sha256": "b17c405e70ad7fa916eee44df63ee39e39727be567af4f5f58e2e621c809ddcc",
+   "extent": {
+    "across": [
+     -83.601,
+     83.601
+    ],
+    "along": [
+     -53.759,
+     53.759
+    ],
+    "height": 157.0
+   },
+   "triangles": 9921,
+   "from": [
+    "https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06"
+   ],
+   "made": "simplified"
   }
  },
  "names": {
@@ -963,7 +1196,15 @@
    "Whales": "blue-whale"
   },
   "wonder": {
-   "Pyramids": "pyramids"
+   "Pyramids": "pyramids",
+   "StatueOfLiberty": "liberty",
+   "ShakespearesTheatre": "globe-theatre",
+   "CopernicusObservatory": "observatory",
+   "WomensSuffrage": "capitol",
+   "HooverDam": "dam",
+   "KingRichardsCrusade": "castle",
+   "MagellansExpedition": "nao-victoria",
+   "JsBachsCathedral": "cologne-cathedral"
   }
  }
 }

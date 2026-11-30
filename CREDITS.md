@@ -32,5 +32,13 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Ring Necked Pheasant" by warrenblyth (https://sketchfab.com/3d-models/ring-necked-pheasant-f6d8887011314469b55f03a5807705db), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Blue Whale - Textured" by Bohdan Lvov (https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "The Great Pyramid of Giza Egypt" by Chenzoss (https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Statue Of Liberty" by Gravity Jack (https://sketchfab.com/3d-models/statue-of-liberty-84094e8d5e724b5c882cf576ca12e44e), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Globe Theatre - ENGL90 - Spring 2020" by cook4986 (https://sketchfab.com/3d-models/globe-theatre-engl90-spring-2020-a4294f60e6814fa888c0233b08067989), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Turku Observatory - 1827" by Turku City Museum (https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Capitol Building" by spaceron65 (https://sketchfab.com/3d-models/capitol-building-a640267ce1ba461e85cacca6055a28f4), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Gravity Dam" by USACE Sacramento District (https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Medieval Castle" by Uğur Yakışık (https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Nao Victoria Galleon Ship" by Javier López Cuadrado (https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Cologne Cathedral" by Shahriar Shahrabi (https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Each model's own credit is also in its file's `asset.extras`.
