@@ -4171,6 +4171,13 @@
           0
         ]
       },
+      "clips": {
+        "idle": [
+          "01_Idle",
+          0,
+          240
+        ]
+      },
       "budget": 1500,
       "made": "simplified; standing as its idle clip begins"
     },
@@ -4189,10 +4196,21 @@
       "stage": {
         "measure": "along",
         "size": 2.3,
-        "turn": 0
+        "turn": 0,
+        "pose": [
+          "Stand_Eating_01",
+          0
+        ]
+      },
+      "clips": {
+        "idle": [
+          "Stand_Eating_01",
+          0,
+          256
+        ]
       },
       "budget": 1000,
-      "made": "rewrapped"
+      "made": "rewrapped; standing as its grazing begins"
     },
     "seal": {
       "units": [],
@@ -4230,7 +4248,14 @@
         "turn": -90,
         "pose": [
           "Take 001",
-          0
+          1
+        ]
+      },
+      "clips": {
+        "idle": [
+          "Take 001",
+          1,
+          73
         ]
       },
       "budget": 600,
@@ -4251,10 +4276,21 @@
         "measure": "along",
         "size": 25,
         "turn": 0,
-        "draught": 5.1
+        "draught": 6.02,
+        "pose": [
+          "Swimming",
+          1
+        ]
+      },
+      "clips": {
+        "idle": [
+          "Swimming",
+          1,
+          99
+        ]
       },
       "budget": 1500,
-      "made": "simplified"
+      "made": "simplified; swimming as its swim begins"
     }
   },
   "extras": {

@@ -790,11 +790,18 @@
    "from": [
     "https://sketchfab.com/3d-models/african-elephant-bull-rigged-animated-436483857ce84c77bd0f6c76fb3d4d2d"
    ],
-   "made": "simplified; standing as its idle clip begins"
+   "made": "simplified; standing as its idle clip begins",
+   "rigged": {
+    "file": "models/rigged/elephant.glb",
+    "sha256": "5a6f12f09a26678e7d9ff8581ea46ce470f5a492e24319d13f14c8ad20fc3b4e",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   },
   "elk": {
    "file": "models/elk.glb",
-   "sha256": "49e177bf3d9fe7262f3c386f8b1038689f29ca0e852506199f0b453c4a219269",
+   "sha256": "679a581f865e94b7e112a169c9072020f8132cbcda2d3c1998974b3a41f40014",
    "extent": {
     "across": [
      -0.686,
@@ -804,13 +811,20 @@
      -1.15,
      1.15
     ],
-    "height": 2.404
+    "height": 2.441
    },
    "triangles": 996,
    "from": [
     "https://sketchfab.com/3d-models/realistic-animated-elk-3d-model-787834f9caa2474d9f1814b807c072d7"
    ],
-   "made": "rewrapped"
+   "made": "rewrapped; standing as its grazing begins",
+   "rigged": {
+    "file": "models/rigged/elk.glb",
+    "sha256": "d9493ee0ee221ab92a9fe65ebca514f6ca74434a113aa95af45ea411b1d7a385",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   },
   "seal": {
    "file": "models/seal.glb",
@@ -850,28 +864,42 @@
    "from": [
     "https://sketchfab.com/3d-models/ring-necked-pheasant-f6d8887011314469b55f03a5807705db"
    ],
-   "made": "simplified; standing as its walk begins"
+   "made": "simplified; standing as its walk begins",
+   "rigged": {
+    "file": "models/rigged/pheasant.glb",
+    "sha256": "05756042962b8f6ea9bdb001d0839ea0757b0adc068c73b138d55d32b71d94a2",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   },
   "blue-whale": {
    "file": "models/blue-whale.glb",
-   "sha256": "6a47d0374a7ef93b72f069acb6c7d1611851db9b8f2b1c886b5b77876d19e43f",
+   "sha256": "56d2b9f0514774d4bebcda8e10cbbe19dbd61be4f0fde96aeea63d225b43885c",
    "extent": {
     "across": [
-     -5.738,
-     5.738
+     -5.436,
+     5.436
     ],
     "along": [
      -12.5,
      12.5
     ],
-    "height": 0.48,
-    "draught": 5.1
+    "height": 0.485,
+    "draught": 6.02
    },
    "triangles": 1498,
    "from": [
     "https://sketchfab.com/3d-models/blue-whale-textured-d24d19021c724c3a9134eebcb76b0e0f"
    ],
-   "made": "simplified"
+   "made": "simplified; swimming as its swim begins",
+   "rigged": {
+    "file": "models/rigged/blue-whale.glb",
+    "sha256": "de8561af76d047a0fce6011052c92230b903540719ac3de209b0fc636a118fbf",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   }
  },
  "names": {
