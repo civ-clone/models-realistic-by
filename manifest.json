@@ -342,15 +342,6 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
-  },
-  {
-   "work": "Cologne Cathedral",
-   "author": "Shahriar Shahrabi",
-   "url": "https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06",
-   "licence": {
-    "name": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0/"
-   }
   }
  ],
  "scale": 0.093333,
@@ -1004,15 +995,15 @@
   },
   "liberty": {
    "file": "models/liberty.glb",
-   "sha256": "49b579a639970fec2cc535087eb6031d4e17e0e75fc2b89414fc6f6d696473ba",
+   "sha256": "fb47412f6396e53c1755a42647eba8185da2c45eace7599ef9297e1a2ec6a189",
    "extent": {
     "across": [
-     -6.007,
-     6.007
-    ],
-    "along": [
      -7.497,
      7.497
+    ],
+    "along": [
+     -6.007,
+     6.007
     ],
     "height": 46.0
    },
@@ -1044,19 +1035,19 @@
   },
   "observatory": {
    "file": "models/observatory.glb",
-   "sha256": "ec964751a608327c3dcfbebac3a4f5e270c822395175b42ffaa3e678e619068e",
+   "sha256": "990fa7201eb1ae73304b20e4367663bbe09cfcd96db281a741d41b23af77b078",
    "extent": {
     "across": [
-     -14.542,
-     14.542
+     -14.569,
+     14.569
     ],
     "along": [
      -15.0,
      15.0
     ],
-    "height": 18.703
+    "height": 20.352
    },
-   "triangles": 5990,
+   "triangles": 6000,
    "from": [
     "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874"
    ],
@@ -1084,39 +1075,39 @@
   },
   "dam": {
    "file": "models/dam.glb",
-   "sha256": "2ce5303be81eaf40a776fdd6fb134f248109e0d73a8e600d400314851cc5c95c",
+   "sha256": "58bc384a10567534618beab772f2b2c8db9c5fe6776bda8f46cfc371feb2fa2d",
    "extent": {
     "across": [
-     -123.09,
-     123.09
+     -122.798,
+     122.798
     ],
     "along": [
      -50.0,
      50.0
     ],
-    "height": 111.2
+    "height": 110.802
    },
-   "triangles": 3028,
+   "triangles": 3000,
    "from": [
     "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d"
    ],
-   "made": "simplified"
+   "made": "rewrapped and simplified"
   },
   "castle": {
    "file": "models/castle.glb",
-   "sha256": "98feb1d8b43d5f0f50ce2a88c079f6f8797a3ed712db0a8f9844db9cbb1ebbba",
+   "sha256": "8b94cda8432030106aaefcfa3c60c097d453e52c9b0339b8f356f05c45ae4cd9",
    "extent": {
     "across": [
-     -46.242,
-     46.242
+     -46.543,
+     46.543
     ],
     "along": [
      -40.0,
      40.0
     ],
-    "height": 32.969
+    "height": 30.552
    },
-   "triangles": 7994,
+   "triangles": 7964,
    "from": [
     "https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3"
    ],
@@ -1142,26 +1133,6 @@
     "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296"
    ],
    "made": "rewrapped and simplified"
-  },
-  "cologne-cathedral": {
-   "file": "models/cologne-cathedral.glb",
-   "sha256": "b17c405e70ad7fa916eee44df63ee39e39727be567af4f5f58e2e621c809ddcc",
-   "extent": {
-    "across": [
-     -83.601,
-     83.601
-    ],
-    "along": [
-     -53.759,
-     53.759
-    ],
-    "height": 157.0
-   },
-   "triangles": 9921,
-   "from": [
-    "https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06"
-   ],
-   "made": "simplified"
   }
  },
  "names": {
@@ -1203,8 +1174,7 @@
    "WomensSuffrage": "capitol",
    "HooverDam": "dam",
    "KingRichardsCrusade": "castle",
-   "MagellansExpedition": "nao-victoria",
-   "JsBachsCathedral": "cologne-cathedral"
+   "MagellansExpedition": "nao-victoria"
   }
  }
 }

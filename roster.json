@@ -437,17 +437,6 @@
       },
       "file": "Sketchfab's download of it as a GLB, its textures at 1k",
       "sha256": "ad1bd13875fbf42c2e7174e20161ee0538978403df03e211d7f6e8b884270667"
-    },
-    "shahrabi-cologne": {
-      "work": "Cologne Cathedral",
-      "author": "Shahriar Shahrabi",
-      "url": "https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06",
-      "licence": {
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
-      "sha256": "63d75d5ec63cd634c0fe7de4c74ade545d2d64919ff49acddf7319e6bc942a6c"
     }
   },
   "models": {
@@ -4425,7 +4414,7 @@
       "stage": {
         "measure": "height",
         "size": 46,
-        "turn": 180
+        "turn": -90
       },
       "budget": 3000,
       "made": "simplified"
@@ -4461,15 +4450,19 @@
         "mode": "rewrap",
         "tris": 6000,
         "texture": 1024,
-        "depth": 8
+        "depth": 8,
+        "solidify": 0.006
       },
       "stage": {
         "measure": "along",
         "size": 30,
-        "turn": 0
+        "turn": -90
       },
       "budget": 6000,
-      "made": "rewrapped and simplified"
+      "made": "rewrapped and simplified",
+      "drop": [
+        "Object_3"
+      ]
     },
     "capitol": {
       "units": [],
@@ -4497,9 +4490,10 @@
       ],
       "source": "usace-gravity-dam",
       "cut": {
-        "mode": "parts",
+        "mode": "rewrap",
         "tris": 3000,
-        "texture": 1024
+        "texture": 1024,
+        "depth": 8
       },
       "stage": {
         "measure": "along",
@@ -4507,7 +4501,7 @@
         "turn": 0
       },
       "budget": 3100,
-      "made": "simplified"
+      "made": "rewrapped and simplified"
     },
     "castle": {
       "units": [],
@@ -4528,7 +4522,11 @@
         "turn": 0
       },
       "budget": 8000,
-      "made": "rewrapped and simplified"
+      "made": "rewrapped and simplified",
+      "drop": [
+        "Ground_CastleGround_0",
+        "GroundWater_CastleGround_0"
+      ]
     },
     "nao-victoria": {
       "units": [],
@@ -4551,25 +4549,6 @@
       },
       "budget": 6000,
       "made": "rewrapped and simplified"
-    },
-    "cologne-cathedral": {
-      "units": [],
-      "wonders": [
-        "JsBachsCathedral"
-      ],
-      "source": "shahrabi-cologne",
-      "cut": {
-        "mode": "parts",
-        "tris": 9800,
-        "texture": 1024
-      },
-      "stage": {
-        "measure": "height",
-        "size": 157,
-        "turn": 90
-      },
-      "budget": 10000,
-      "made": "simplified"
     }
   },
   "extras": {

@@ -8,9 +8,9 @@ The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fana
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
-And it draws nine Wonders: the Pyramids, the Statue of Liberty, Shakespeare's Theatre (the Globe), Copernicus'
-Observatory (Turku's), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade (a castle),
-Magellan's Expedition (the Nao Victoria) and J.S. Bach's Cathedral (Cologne's). Each is laid on its site in a city as
+And it draws eight Wonders: the Pyramids, the Statue of Liberty, Shakespeare's Theatre (the Globe), Copernicus'
+Observatory (a stand-in: Turku's, of 1827), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King
+Richard's Crusade (a castle) and Magellan's Expedition (the Nao Victoria). Each is laid on its site in a city as
 the map lays a Wonder: still and as it is, sized to the site, standing on the middle of its footprint, or, for
 Magellan's ship, afloat.
 
@@ -24,7 +24,7 @@ civ.one's 3D map draws each type from one set.
   people, animals and the Pyramids and 1024 px for the rest), a second for a prop, and, for a unit, a PNG at half the
   size of the one it goes with for its owner's colour. Each was cut down to its budget where it was over (2,000
   triangles for a person, 2,500 for the Paratroopers with their parachute, 3,000 for a vehicle or gun, 2,500 for an
-  aircraft or missile, 3,500 for a ship, 600 to 1,500 for an animal, and 1,500 to 10,000 for a Wonder), and its
+  aircraft or missile, 3,500 for a ship, 600 to 1,500 for an animal, and 1,500 to 8,000 for a Wonder), and its
   colour baked into the texture. Each carries its credits in `asset.copyright`, and its credits, licence and what was
   done to it in `asset.extras`.
 - **Put together:** the Diplomat wears a top hat, the Paratroopers stand under a parachute and the Fanatics carry a

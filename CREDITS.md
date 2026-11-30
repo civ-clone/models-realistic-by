@@ -39,6 +39,5 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Gravity Dam" by USACE Sacramento District (https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Medieval Castle" by Uğur Yakışık (https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Nao Victoria Galleon Ship" by Javier López Cuadrado (https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
-- "Cologne Cathedral" by Shahriar Shahrabi (https://sketchfab.com/3d-models/cologne-cathedral-200bac005a2e42458e64060d9719cd06), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Each model's own credit is also in its file's `asset.extras`.
