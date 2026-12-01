@@ -40,5 +40,6 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Nao Victoria Galleon Ship" by Javier López Cuadrado (https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Swedish Hemmema Styrbjörn" by Museovirasto Museiverket Finnish Heritage Agency (https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Eiffel Tower (night lit)" by Dimiter (@Dimitera) (https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Turku Observatory - 1827" by Turku City Museum (https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Each model's own credit is also in its file's `asset.extras`.

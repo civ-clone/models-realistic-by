@@ -8,11 +8,12 @@ The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fana
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
-And it draws nine Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
+And it draws ten Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
 Shakespeare's Theatre (the Globe), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade
-(a castle), Magellan's Expedition (the Nao Victoria) and Darwin's Voyage (a three-masted frigate of the 1790s, a ship
-of the Beagle's era). Each is laid on its site in a city as the map lays a Wonder: still and as it is, sized to the
-site, standing on the middle of its footprint, or, for the two ships, afloat.
+(a castle), Copernicus' Observatory (Turku's observatory of 1827, cut flat at its walls' foot from the hill it stands
+on), Magellan's Expedition (the Nao Victoria) and Darwin's Voyage (a three-masted frigate of the 1790s, a ship of the
+Beagle's era). Each is laid on its site in a city as the map lays a Wonder: still and as it is, sized to the site,
+standing on the middle of its footprint, or, for the two ships, afloat.
 
 [models-realistic-cc0](https://github.com/civ-clone/models-realistic-cc0) draws the rest of the realistic units, under
 CC0. Some of these types are drawn by [models-cimpletoon](https://github.com/civ-clone/models-cimpletoon) too.
@@ -139,10 +140,11 @@ civ.one's 3D map draws each type from one set.
   - each model: the unit types it draws, or the specials (`specials`) or Wonders (`wonders`), its source, any parts left
     out, a piece its original fuses to the figure and how it's split off (`split`, which can also keep only the
     original's pieces in a box, `keep`; none here yet), how it's cut (part by part, or wrapped in one new surface, which
-    can be closed over a split piece's slits), how it's turned and sized, how deep a ship floats, the prop put in and
-    how (a piece split off can be turned to stand as the figure is posed), where its owner's colour goes, how a figure
-    is posed, how it's rigged and its clips (or the clips of its source's own that it keeps, `clips`), its budget, and
-    its scale where it isn't the set's;
+    can be closed over a split piece's slits), how it's turned and sized, how much of its foot is cut away to stand it
+    flat (`clip`, a share of its height: a building on a hill), how deep a ship floats, the prop put in and how (a piece
+    split off can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is posed, how
+    it's rigged and its clips (or the clips of its source's own that it keeps, `clips`), its budget, and its scale where
+    it isn't the set's;
   - a group (none here yet): its members, each as a model is, and where each is placed (`members`, `place`).
 
   The set's scale draws a 1.8 m person as tall as the other sets' people, 0.168 squares. The 3D map draws units
