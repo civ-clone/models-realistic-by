@@ -351,6 +351,15 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Turku Observatory - 1827",
+   "author": "Turku City Museum",
+   "url": "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -1163,6 +1172,26 @@
     "https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f"
    ],
    "made": "rewrapped and simplified"
+  },
+  "observatory": {
+   "file": "models/observatory.glb",
+   "sha256": "b2e4952655c7312fe462b7cd6187b37dfc17a88e756272996545abc7c2cb7d95",
+   "extent": {
+    "across": [
+     -15.213,
+     15.213
+    ],
+    "along": [
+     -15.0,
+     15.0
+    ],
+    "height": 19.044
+   },
+   "triangles": 5483,
+   "from": [
+    "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874"
+   ],
+   "made": "rewrapped and simplified"
   }
  },
  "names": {
@@ -1205,7 +1234,8 @@
    "KingRichardsCrusade": "castle",
    "MagellansExpedition": "nao-victoria",
    "DarwinsVoyage": "hemmema",
-   "EiffelTower": "eiffel"
+   "EiffelTower": "eiffel",
+   "CopernicusObservatory": "observatory"
   }
  }
 }
