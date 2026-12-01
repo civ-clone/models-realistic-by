@@ -333,6 +333,15 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Swedish Hemmema Styrbjörn",
+   "author": "Museovirasto Museiverket Finnish Heritage Agency",
+   "url": "https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -1104,6 +1113,27 @@
     "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296"
    ],
    "made": "rewrapped and simplified"
+  },
+  "hemmema": {
+   "file": "models/hemmema.glb",
+   "sha256": "0abead3915320d1f6345d60c54e8a42872ee66f96f9bb9eba9145adf83251e6c",
+   "extent": {
+    "across": [
+     -19.693,
+     19.693
+    ],
+    "along": [
+     -4.67,
+     4.67
+    ],
+    "height": 28.2,
+    "draught": 1.8
+   },
+   "triangles": 5720,
+   "from": [
+    "https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca"
+   ],
+   "made": "rewrapped and simplified"
   }
  },
  "names": {
@@ -1144,7 +1174,8 @@
    "WomensSuffrage": "capitol",
    "HooverDam": "dam",
    "KingRichardsCrusade": "castle",
-   "MagellansExpedition": "nao-victoria"
+   "MagellansExpedition": "nao-victoria",
+   "DarwinsVoyage": "hemmema"
   }
  }
 }

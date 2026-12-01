@@ -426,6 +426,17 @@
       },
       "file": "Sketchfab's download of it as a GLB, its textures at 1k",
       "sha256": "ad1bd13875fbf42c2e7174e20161ee0538978403df03e211d7f6e8b884270667"
+    },
+    "museovirasto-hemmema": {
+      "work": "Swedish Hemmema Styrbjörn",
+      "author": "Museovirasto Museiverket Finnish Heritage Agency",
+      "url": "https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 512",
+      "sha256": "c973d9e0988490ff5adaff09a4f881d602a701f23cc50366f78b53de4e1330fd"
     }
   },
   "models": {
@@ -4511,6 +4522,28 @@
         "size": 24,
         "turn": 90,
         "draught": 2.5
+      },
+      "budget": 6000,
+      "made": "rewrapped and simplified"
+    },
+    "hemmema": {
+      "units": [],
+      "wonders": [
+        "DarwinsVoyage"
+      ],
+      "source": "museovirasto-hemmema",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 6000,
+        "texture": 1024,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "height",
+        "size": 30,
+        "turn": 90,
+        "draught": 1.8
       },
       "budget": 6000,
       "made": "rewrapped and simplified"
