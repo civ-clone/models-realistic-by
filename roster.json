@@ -4572,7 +4572,8 @@
         "mode": "rewrap",
         "tris": 8000,
         "texture": 1024,
-        "depth": 8
+        "depth": 8,
+        "close": 0.03
       },
       "stage": {
         "measure": "height",

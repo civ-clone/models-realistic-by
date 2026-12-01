@@ -1146,19 +1146,19 @@
   },
   "eiffel": {
    "file": "models/eiffel.glb",
-   "sha256": "7f19cc9aea1899bbe584e9f430776b37ac9f8574987a97676557a9e046a5e7cd",
+   "sha256": "97e23d02bcd18797a776c5d0ed788610e3dbf42e6c169081d05bd2104a13ea55",
    "extent": {
     "across": [
-     -71.029,
-     71.029
+     -70.346,
+     70.346
     ],
     "along": [
-     -70.97,
-     70.97
+     -70.301,
+     70.301
     ],
     "height": 300.0
    },
-   "triangles": 7396,
+   "triangles": 7998,
    "from": [
     "https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f"
    ],
