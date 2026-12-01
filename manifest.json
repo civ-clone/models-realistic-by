@@ -279,6 +279,60 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Statue Of Liberty",
+   "author": "Gravity Jack",
+   "url": "https://sketchfab.com/3d-models/statue-of-liberty-84094e8d5e724b5c882cf576ca12e44e",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Globe Theatre - ENGL90 - Spring 2020",
+   "author": "cook4986",
+   "url": "https://sketchfab.com/3d-models/globe-theatre-engl90-spring-2020-a4294f60e6814fa888c0233b08067989",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Capitol Building",
+   "author": "spaceron65",
+   "url": "https://sketchfab.com/3d-models/capitol-building-a640267ce1ba461e85cacca6055a28f4",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Gravity Dam",
+   "author": "USACE Sacramento District (model by John Prettyman)",
+   "url": "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Medieval Castle",
+   "author": "Uğur Yakışık",
+   "url": "https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Nao Victoria Galleon Ship",
+   "author": "Javier López Cuadrado",
+   "url": "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -929,6 +983,127 @@
     "https://sketchfab.com/3d-models/the-great-pyramid-of-giza-egypt-99bb947b9a9f4884ba249aec1be779eb"
    ],
    "made": "rewrapped and simplified"
+  },
+  "liberty": {
+   "file": "models/liberty.glb",
+   "sha256": "fb47412f6396e53c1755a42647eba8185da2c45eace7599ef9297e1a2ec6a189",
+   "extent": {
+    "across": [
+     -7.497,
+     7.497
+    ],
+    "along": [
+     -6.007,
+     6.007
+    ],
+    "height": 46.0
+   },
+   "triangles": 2996,
+   "from": [
+    "https://sketchfab.com/3d-models/statue-of-liberty-84094e8d5e724b5c882cf576ca12e44e"
+   ],
+   "made": "simplified"
+  },
+  "globe-theatre": {
+   "file": "models/globe-theatre.glb",
+   "sha256": "f88e6964459ae465b66449845036ca010e8c1eb9b607e3df943d512a44e8f8b6",
+   "extent": {
+    "across": [
+     -17.11,
+     17.11
+    ],
+    "along": [
+     -15.0,
+     15.0
+    ],
+    "height": 17.634
+   },
+   "triangles": 7945,
+   "from": [
+    "https://sketchfab.com/3d-models/globe-theatre-engl90-spring-2020-a4294f60e6814fa888c0233b08067989"
+   ],
+   "made": "rewrapped and simplified"
+  },
+  "capitol": {
+   "file": "models/capitol.glb",
+   "sha256": "546dc8ba8569674b5d44c8188879c5dfdbe8550342731a1c65cd28272aeb62ea",
+   "extent": {
+    "across": [
+     -22.791,
+     22.791
+    ],
+    "along": [
+     -17.283,
+     17.283
+    ],
+    "height": 60.0
+   },
+   "triangles": 3000,
+   "from": [
+    "https://sketchfab.com/3d-models/capitol-building-a640267ce1ba461e85cacca6055a28f4"
+   ],
+   "made": "simplified"
+  },
+  "dam": {
+   "file": "models/dam.glb",
+   "sha256": "34d7b635608fc9f2baea60dee42e23a978b863f2cc157141ac953a641ba11d41",
+   "extent": {
+    "across": [
+     -122.798,
+     122.798
+    ],
+    "along": [
+     -50.0,
+     50.0
+    ],
+    "height": 110.802
+   },
+   "triangles": 3000,
+   "from": [
+    "https://sketchfab.com/3d-models/gravity-dam-d761a8b4ee184839912d41aefe6f096d"
+   ],
+   "made": "rewrapped and simplified"
+  },
+  "castle": {
+   "file": "models/castle.glb",
+   "sha256": "8b94cda8432030106aaefcfa3c60c097d453e52c9b0339b8f356f05c45ae4cd9",
+   "extent": {
+    "across": [
+     -46.543,
+     46.543
+    ],
+    "along": [
+     -40.0,
+     40.0
+    ],
+    "height": 30.552
+   },
+   "triangles": 7964,
+   "from": [
+    "https://sketchfab.com/3d-models/medieval-castle-2964776c3847493ba908fd192e071ca3"
+   ],
+   "made": "rewrapped and simplified"
+  },
+  "nao-victoria": {
+   "file": "models/nao-victoria.glb",
+   "sha256": "f03c83b4855e14f703d6b5f43b315be416d5735eaa0f358d22ce9e8f1db81faa",
+   "extent": {
+    "across": [
+     -15.733,
+     15.733
+    ],
+    "along": [
+     -5.798,
+     5.798
+    ],
+    "height": 21.5,
+    "draught": 2.5
+   },
+   "triangles": 5994,
+   "from": [
+    "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296"
+   ],
+   "made": "rewrapped and simplified"
   }
  },
  "names": {
@@ -963,7 +1138,13 @@
    "Whales": "blue-whale"
   },
   "wonder": {
-   "Pyramids": "pyramids"
+   "Pyramids": "pyramids",
+   "StatueOfLiberty": "liberty",
+   "ShakespearesTheatre": "globe-theatre",
+   "WomensSuffrage": "capitol",
+   "HooverDam": "dam",
+   "KingRichardsCrusade": "castle",
+   "MagellansExpedition": "nao-victoria"
   }
  }
 }

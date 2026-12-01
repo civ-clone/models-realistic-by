@@ -8,8 +8,11 @@ The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fana
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
-And it draws a Wonder, the Pyramids, laid on its site in a city as the map lays a Wonder: still and as it is, sized to
-the site, standing on the middle of its footprint.
+And it draws seven Wonders: the Pyramids, the Statue of Liberty, Shakespeare's Theatre (the Globe), Women's Suffrage
+(a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade (a castle) and Magellan's Expedition (the Nao
+Victoria). Each is laid on its site in a city as
+the map lays a Wonder: still and as it is, sized to the site, standing on the middle of its footprint, or, for
+Magellan's ship, afloat.
 
 [models-realistic-cc0](https://github.com/civ-clone/models-realistic-cc0) draws the rest of the realistic units, under
 CC0. Some of these types are drawn by [models-cimpletoon](https://github.com/civ-clone/models-cimpletoon) too.
@@ -21,9 +24,9 @@ civ.one's 3D map draws each type from one set.
   people, animals and the Pyramids and 1024 px for the rest), a second for a prop, and, for a unit, a PNG at half the
   size of the one it goes with for its owner's colour. Each was cut down to its budget where it was over (2,000
   triangles for a person, 2,500 for the Paratroopers with their parachute, 3,000 for a vehicle or gun, 2,500 for an
-  aircraft or missile, 3,500 for a ship, 600 to 1,500 for an animal, 1,500 for the Pyramids), and its colour baked into
-  the texture. Each carries its credits in
-  `asset.copyright`, and its credits, licence and what was done to it in `asset.extras`.
+  aircraft or missile, 3,500 for a ship, 600 to 1,500 for an animal, and 1,500 to 8,000 for a Wonder), and its
+  colour baked into the texture. Each carries its credits in `asset.copyright`, and its credits, licence and what was
+  done to it in `asset.extras`.
 - **Put together:** the Diplomat wears a top hat, the Paratroopers stand under a parachute and the Fanatics carry a
   torch, each from a model of its own. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image
   from a text prompt with Google's Nano Banana, then a model from the image); the file is CC BY because of its
@@ -32,7 +35,7 @@ civ.one's 3D map draws each type from one set.
   draws them 0.26 squares tall, about as tall as a rider; their soldier is drawn smaller than other people.
 - **Animated:** the Fighter keeps its propeller's animation and the Helicopter its rotors' and wheels', each with its
   parts as their nodes place them. The rest are one mesh each, standing still (but for the rigged figures and the
-  animals with clips below), as the Pyramids must.
+  animals with clips below), as the Wonders must.
 - **Standing and floating:** a model stands on its origin, centred across and along, at its real size in metres. A
   ship floats with its origin at the waterline, its draught under it (`extent.draught`), and so does the blue whale,
   its back above it. Aircraft rest on the ground; the 3D map lifts them.
@@ -40,7 +43,7 @@ civ.one's 3D map draws each type from one set.
   animations (idle, walking, running, talking, sitting, turning, a jump, blinks and mouth shapes), the hat on its head
   bone. Play an animation: at rest it lies flat.
 - **The owner's colour:** each unit's model takes its owner's colour on one part, as models-0ad and models-cimpletoon
-  do (the animals and the Pyramids are drawn as they are):
+  do (the animals and the Wonders are drawn as they are):
   - **people:** their jacket or robe (and the Diplomat's tie), and the Paratroopers' parachute;
   - **guns:** the Cannon's carriage and wheels, and the Artillery's and Howitzer's paint;
   - **vehicles:** the Armor's upper hull and turret, the Mech. Inf.'s hull and the Freight's canvas cover;
@@ -128,7 +131,7 @@ civ.one's 3D map draws each type from one set.
   - which unit types each model draws (`names.unit`, by the engine's names for them), and which specials
     (`names.special`, by the engine's names for them, or as a special on a terrain of its own, `Tundra:Game`): one
     model, or a herd's models, drawn in turn (as models-realistic-cc0's three horses are); and which Wonders
-    (`names.wonder`, by the engine's names for them, `Pyramids`): one model each.
+    (`names.wonder`, by the engine's names for them, `Pyramids` or `StatueOfLiberty`): one model each.
 - **`roster.json`:** what's built, and how:
   - each source: its page, author and licence, where its file came from and that file's SHA-256 (and, for a zip of
     its author's files, the GLB in it, `member`), and whether it's made with AI (`ai`), and with what where it isn't
