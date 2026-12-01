@@ -4864,10 +4864,20 @@
         "measure": "along",
         "size": 7.0,
         "turn": 0,
-        "keep": true
+        "pose": [
+          "Object_0",
+          1
+        ]
       },
       "budget": 3000,
-      "made": "simplified; nodding"
+      "made": "simplified; nodding as its clip runs",
+      "clips": {
+        "idle": [
+          "Object_0",
+          1,
+          250
+        ]
+      }
     }
   },
   "extras": {
