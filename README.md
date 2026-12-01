@@ -7,7 +7,10 @@ credit the authors as [CREDITS.md](CREDITS.md) does.
 The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
-elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
+elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says. Eight
+more specials are plants, rocks and an oil well: wheat, Canna lilies (Spice), a log pile (the grassland's Shield), a
+crystal cluster (Gems), a banana plant (Fruit), a lump of coal, a date palm (the Oasis's, whose pool the map draws) and
+a pumpjack (Oil).
 And it draws ten Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
 Shakespeare's Theatre (the Globe), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade
 (a castle), Copernicus' Observatory (Turku's observatory of 1827, cut flat just above its hill, taking its front
@@ -139,12 +142,12 @@ civ.one's 3D map draws each type from one set.
     Meshy (`ai_with`: the elephant's page doesn't say);
   - each model: the unit types it draws, or the specials (`specials`) or Wonders (`wonders`), its source, any parts left
     out, a piece its original fuses to the figure and how it's split off (`split`, which can also keep only the
-    original's pieces in a box, `keep`; none here yet), how it's cut (part by part, or wrapped in one new surface, which
-    can be closed over a split piece's slits), how it's turned and sized, how much of its foot is cut away to stand it
-    flat (`clip`, a share of its height: a building on a hill), how deep a ship floats, the prop put in and how (a piece
-    split off can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is posed, how
-    it's rigged and its clips (or the clips of its source's own that it keeps, `clips`), its budget, and its scale where
-    it isn't the set's;
+    original's pieces in a box, `keep`; none here yet), how it's cut (its see-through cards, such as leaves, first cut
+    to their outline, `trim`; part by part, or wrapped in one new surface, which can be closed over a split piece's
+    slits), how it's turned and sized, how much of its foot is cut away to stand it flat (`clip`, a share of its height:
+    a building on a hill), how deep a ship floats, the prop put in and how (a piece split off can be turned to stand as
+    the figure is posed), where its owner's colour goes, how a figure is posed, how it's rigged and its clips (or the
+    clips of its source's own that it keeps, `clips`), its budget, and its scale where it isn't the set's;
   - a group (none here yet): its members, each as a model is, and where each is placed (`members`, `place`).
 
   The set's scale draws a 1.8 m person as tall as the other sets' people, 0.168 squares. The 3D map draws units

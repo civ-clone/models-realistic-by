@@ -462,6 +462,95 @@
       },
       "file": "Sketchfab's download of it as a GLB, its textures at 1k",
       "sha256": "34bf9bc080b4a25f395827a1379c2cb461ae0373abba2ff4b10158bc58ffc35a"
+    },
+    "sligocreatures-canna": {
+      "work": "Canna Lillies",
+      "author": "sligocreatures",
+      "url": "https://sketchfab.com/3d-models/canna-lillies-2c9dad62c4e94872914f72d7a81bd6f0",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "5356aaeaf76cbefebc37e9e320392bea81424495e69da0c74f435081c63631cc"
+    },
+    "graphetta-wheat": {
+      "work": "Realistic Wheat",
+      "author": "Graphetta",
+      "url": "https://sketchfab.com/3d-models/realistic-wheat-50270968690441d3ad9d2a8924c7338b",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "a184b884ee2ca998bad990d5e5233186ee1e0ce2bd4260761ec98863b650b171"
+    },
+    "meerschaum-log-pile": {
+      "work": "Log Pile (Game Ready / 2K PBR)",
+      "author": "Meerschaum Digital, after \"Log pile\" by matousekfoto (https://sketchfab.com/3d-models/log-pile-0f7e548809744095aef7027c48d48fdb)",
+      "url": "https://sketchfab.com/3d-models/log-pile-game-ready-2k-pbr-3f4205a30a7d4adda50c775fb8cce06c",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "7424b7479ddfffae3c63160a57788542019ef2849d6dca6584a5abf5b68e25e7",
+      "note": "Its page says it's a derivative of matousekfoto's \"Log pile\" (https://skfb.ly/op7UT), under CC BY 4.0; that page is no longer downloadable."
+    },
+    "chrismartin1337-crystals": {
+      "work": "Crystal Cluster (Free)",
+      "author": "chrismartin1337",
+      "url": "https://sketchfab.com/3d-models/crystal-cluster-free-06d912aa58774a498ac95c90d5a2b614",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "3141fbe014653f7dc7c1ff0e93c9855cbe58b451c8381dbe5ab2f897136c7fae"
+    },
+    "felnev-pumpjack": {
+      "work": "Oil Pumpjack - Animated",
+      "author": "Felnev",
+      "url": "https://sketchfab.com/3d-models/oil-pumpjack-animated-7c5fdd845bf54d3e80d954bd4b08c5b5",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "888a3b2de3e6664da8df876987ce8800e07d216712296383274c538b4f5c6422"
+    },
+    "evolveduk-banana": {
+      "work": "Banana Plant",
+      "author": "evolveduk",
+      "url": "https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "ccce648a517f678cd1f6e8c825a270f3a738c3873231e01fc9b5701b113ba759"
+    },
+    "edurock-coal": {
+      "work": "Coal",
+      "author": "EDUROCK – EDUCATIONAL VIRTUAL ROCK COLLECTION",
+      "url": "https://sketchfab.com/3d-models/coal-c8d2447cc0ed4539aa13dc633596f387",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "bc14f8208d1ca0ff39d9484db9bae959e288183e8e3e65c6c655f1511655f056"
+    },
+    "evolveduk-date-palm": {
+      "work": "Date Palm",
+      "author": "evolveduk",
+      "url": "https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "Sketchfab's download of it as a GLB, its textures at 1k",
+      "sha256": "0e7b711aa530489a3ae580f2bcd43843ca95abf11668041874708a6dedc9b8d6"
     }
   },
   "models": {
@@ -4615,6 +4704,169 @@
       },
       "budget": 6000,
       "made": "rewrapped and simplified"
+    },
+    "wheat": {
+      "units": [],
+      "specials": [
+        "Wheat"
+      ],
+      "source": "graphetta-wheat",
+      "cut": {
+        "mode": "parts",
+        "tris": 1250,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "height",
+        "size": 1.0,
+        "turn": 0
+      },
+      "budget": 1250,
+      "made": "simplified"
+    },
+    "canna": {
+      "units": [],
+      "specials": [
+        "Spice"
+      ],
+      "source": "sligocreatures-canna",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 1500,
+        "texture": 512,
+        "depth": 8,
+        "solidify": 0.004
+      },
+      "stage": {
+        "measure": "height",
+        "size": 1.5,
+        "turn": 0,
+        "tint": [
+          {
+            "s": 1.2,
+            "v": 1.5
+          }
+        ]
+      },
+      "budget": 1500,
+      "made": "rewrapped"
+    },
+    "log-pile": {
+      "units": [],
+      "specials": [
+        "Shield"
+      ],
+      "source": "meerschaum-log-pile",
+      "cut": {
+        "mode": "parts",
+        "tris": 1000,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "along",
+        "size": 2.6,
+        "turn": 0
+      },
+      "budget": 1000,
+      "made": "simplified"
+    },
+    "crystals": {
+      "units": [],
+      "specials": [
+        "Gems"
+      ],
+      "source": "chrismartin1337-crystals",
+      "cut": {
+        "mode": "parts",
+        "tris": 800,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "height",
+        "size": 1.0,
+        "turn": 0
+      },
+      "budget": 800,
+      "made": "simplified"
+    },
+    "banana": {
+      "units": [],
+      "specials": [
+        "Fruit"
+      ],
+      "source": "evolveduk-banana",
+      "cut": {
+        "mode": "parts",
+        "tris": 1200,
+        "texture": 512,
+        "trim": 6
+      },
+      "stage": {
+        "measure": "height",
+        "size": 3.0,
+        "turn": 0
+      },
+      "budget": 1200,
+      "made": "leaves cut to their outline; simplified"
+    },
+    "coal": {
+      "units": [],
+      "specials": [
+        "Coal"
+      ],
+      "source": "edurock-coal",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 800,
+        "texture": 512,
+        "depth": 7
+      },
+      "stage": {
+        "measure": "along",
+        "size": 1.2,
+        "turn": 0
+      },
+      "budget": 800,
+      "made": "rewrapped"
+    },
+    "date-palm": {
+      "units": [],
+      "specials": [
+        "Oasis"
+      ],
+      "source": "evolveduk-date-palm",
+      "cut": {
+        "mode": "parts",
+        "tris": 2500,
+        "texture": 1024,
+        "trim": 2
+      },
+      "stage": {
+        "measure": "height",
+        "size": 7.0,
+        "turn": 0
+      },
+      "budget": 3500,
+      "made": "leaves cut to their outline; simplified"
+    },
+    "pumpjack": {
+      "units": [],
+      "specials": [
+        "Oil"
+      ],
+      "source": "felnev-pumpjack",
+      "cut": {
+        "mode": "parts",
+        "tris": 3000,
+        "texture": 512
+      },
+      "stage": {
+        "measure": "along",
+        "size": 7.0,
+        "turn": 0
+      },
+      "budget": 3000,
+      "made": "simplified; standing still"
     }
   },
   "extras": {

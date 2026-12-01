@@ -41,5 +41,13 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Swedish Hemmema Styrbjörn" by Museovirasto Museiverket Finnish Heritage Agency (https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Eiffel Tower (night lit)" by Dimiter (@Dimitera) (https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Turku Observatory - 1827" by Turku City Museum (https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Realistic Wheat" by Graphetta (https://sketchfab.com/3d-models/realistic-wheat-50270968690441d3ad9d2a8924c7338b), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Canna Lillies" by sligocreatures (https://sketchfab.com/3d-models/canna-lillies-2c9dad62c4e94872914f72d7a81bd6f0), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Log Pile (Game Ready / 2K PBR)" by Meerschaum Digital, after "Log pile" by matousekfoto (https://sketchfab.com/3d-models/log-pile-0f7e548809744095aef7027c48d48fdb) (https://sketchfab.com/3d-models/log-pile-game-ready-2k-pbr-3f4205a30a7d4adda50c775fb8cce06c), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Crystal Cluster (Free)" by chrismartin1337 (https://sketchfab.com/3d-models/crystal-cluster-free-06d912aa58774a498ac95c90d5a2b614), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Banana Plant" by evolveduk (https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Coal" by EDUROCK – EDUCATIONAL VIRTUAL ROCK COLLECTION (https://sketchfab.com/3d-models/coal-c8d2447cc0ed4539aa13dc633596f387), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Date Palm" by evolveduk (https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Oil Pumpjack - Animated" by Felnev (https://sketchfab.com/3d-models/oil-pumpjack-animated-7c5fdd845bf54d3e80d954bd4b08c5b5), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Each model's own credit is also in its file's `asset.extras`.
