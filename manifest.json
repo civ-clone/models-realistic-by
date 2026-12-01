@@ -360,6 +360,78 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Realistic Wheat",
+   "author": "Graphetta",
+   "url": "https://sketchfab.com/3d-models/realistic-wheat-50270968690441d3ad9d2a8924c7338b",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Canna Lillies",
+   "author": "sligocreatures",
+   "url": "https://sketchfab.com/3d-models/canna-lillies-2c9dad62c4e94872914f72d7a81bd6f0",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Log Pile (Game Ready / 2K PBR)",
+   "author": "Meerschaum Digital",
+   "url": "https://sketchfab.com/3d-models/log-pile-game-ready-2k-pbr-3f4205a30a7d4adda50c775fb8cce06c",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Crystal Cluster (Free)",
+   "author": "chrismartin1337",
+   "url": "https://sketchfab.com/3d-models/crystal-cluster-free-06d912aa58774a498ac95c90d5a2b614",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Banana Plant",
+   "author": "evolveduk",
+   "url": "https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Coal",
+   "author": "EDUROCK – EDUCATIONAL VIRTUAL ROCK COLLECTION",
+   "url": "https://sketchfab.com/3d-models/coal-c8d2447cc0ed4539aa13dc633596f387",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Date Palm",
+   "author": "evolveduk",
+   "url": "https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Oil Pumpjack - Animated",
+   "author": "Felnev",
+   "url": "https://sketchfab.com/3d-models/oil-pumpjack-animated-7c5fdd845bf54d3e80d954bd4b08c5b5",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -1192,6 +1264,169 @@
     "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874"
    ],
    "made": "rewrapped and simplified"
+  },
+  "wheat": {
+   "file": "models/wheat.glb",
+   "sha256": "391a12dd2cc927bfc9d5a10c3699821fd6d074fad454af6dc17593a11a567787",
+   "extent": {
+    "across": [
+     -0.132,
+     0.132
+    ],
+    "along": [
+     -0.45,
+     0.45
+    ],
+    "height": 1.0
+   },
+   "triangles": 1249,
+   "from": [
+    "https://sketchfab.com/3d-models/realistic-wheat-50270968690441d3ad9d2a8924c7338b"
+   ],
+   "made": "simplified"
+  },
+  "canna": {
+   "file": "models/canna.glb",
+   "sha256": "1b7e494d41834286668e3be4d1c38d3e3bf6c8f882b05a3d258bb2e8774baab1",
+   "extent": {
+    "across": [
+     -0.562,
+     0.562
+    ],
+    "along": [
+     -0.314,
+     0.314
+    ],
+    "height": 1.5
+   },
+   "triangles": 1492,
+   "from": [
+    "https://sketchfab.com/3d-models/canna-lillies-2c9dad62c4e94872914f72d7a81bd6f0"
+   ],
+   "made": "rewrapped"
+  },
+  "log-pile": {
+   "file": "models/log-pile.glb",
+   "sha256": "a82f167b110efe28ca84fd868c172873a81694119cbf5d3d45d9bae67fca292f",
+   "extent": {
+    "across": [
+     -2.658,
+     2.658
+    ],
+    "along": [
+     -1.3,
+     1.3
+    ],
+    "height": 1.496
+   },
+   "triangles": 999,
+   "from": [
+    "https://sketchfab.com/3d-models/log-pile-game-ready-2k-pbr-3f4205a30a7d4adda50c775fb8cce06c"
+   ],
+   "made": "simplified"
+  },
+  "crystals": {
+   "file": "models/crystals.glb",
+   "sha256": "f34aec0417d7b7d10fa7b2bd0bf19a6c4484061f04e8c2acf7b9ebaa59c54e08",
+   "extent": {
+    "across": [
+     -0.512,
+     0.512
+    ],
+    "along": [
+     -0.504,
+     0.504
+    ],
+    "height": 1.0
+   },
+   "triangles": 793,
+   "from": [
+    "https://sketchfab.com/3d-models/crystal-cluster-free-06d912aa58774a498ac95c90d5a2b614"
+   ],
+   "made": "simplified"
+  },
+  "banana": {
+   "file": "models/banana.glb",
+   "sha256": "f06187c44f4a6283dc8412452503fdbe63dded408022251a6c9b2f84af2f15fd",
+   "extent": {
+    "across": [
+     -1.505,
+     1.505
+    ],
+    "along": [
+     -1.372,
+     1.372
+    ],
+    "height": 3.0
+   },
+   "triangles": 1197,
+   "from": [
+    "https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25"
+   ],
+   "made": "simplified"
+  },
+  "coal": {
+   "file": "models/coal.glb",
+   "sha256": "4d0302bed2dc861c0a718c1ff05a016e9eb1ae16ba5fbd1ce0bcbd0bec7e6911",
+   "extent": {
+    "across": [
+     -0.972,
+     0.972
+    ],
+    "along": [
+     -0.6,
+     0.6
+    ],
+    "height": 1.462
+   },
+   "triangles": 800,
+   "from": [
+    "https://sketchfab.com/3d-models/coal-c8d2447cc0ed4539aa13dc633596f387"
+   ],
+   "made": "rewrapped"
+  },
+  "date-palm": {
+   "file": "models/date-palm.glb",
+   "sha256": "3a5c937ee57c87081265897ae066c7b4ce733e8d8912a9dc4822c97a71ee3d5c",
+   "extent": {
+    "across": [
+     -2.271,
+     2.271
+    ],
+    "along": [
+     -2.167,
+     2.167
+    ],
+    "height": 7.0
+   },
+   "triangles": 3446,
+   "from": [
+    "https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f"
+   ],
+   "made": "leaves cut to their outline; simplified"
+  },
+  "pumpjack": {
+   "file": "models/pumpjack.glb",
+   "sha256": "77fceb750f05faf5cefe802e8d7d8d344b873c5a194849fd6851bc258ffd2b5f",
+   "extent": {
+    "across": [
+     -1.806,
+     1.806
+    ],
+    "along": [
+     -3.5,
+     3.5
+    ],
+    "height": 6.579
+   },
+   "triangles": 2993,
+   "from": [
+    "https://sketchfab.com/3d-models/oil-pumpjack-animated-7c5fdd845bf54d3e80d954bd4b08c5b5"
+   ],
+   "made": "simplified; nodding",
+   "animations": [
+    "Object_0"
+   ]
   }
  },
  "names": {
@@ -1223,7 +1458,15 @@
    "Game": "elk",
    "Seal": "seal",
    "Pheasant": "pheasant",
-   "Whales": "blue-whale"
+   "Whales": "blue-whale",
+   "Wheat": "wheat",
+   "Spice": "canna",
+   "Shield": "log-pile",
+   "Gems": "crystals",
+   "Fruit": "banana",
+   "Coal": "coal",
+   "Oasis": "date-palm",
+   "Oil": "pumpjack"
   },
   "wonder": {
    "Pyramids": "pyramids",
