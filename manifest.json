@@ -1175,19 +1175,19 @@
   },
   "observatory": {
    "file": "models/observatory.glb",
-   "sha256": "d0a8cb259f16dcd0b0c29b957337fd2b12aa42a4cac9470652431d8d608458d3",
+   "sha256": "b2e4952655c7312fe462b7cd6187b37dfc17a88e756272996545abc7c2cb7d95",
    "extent": {
     "across": [
-     -15.212,
-     15.212
+     -15.213,
+     15.213
     ],
     "along": [
      -15.0,
      15.0
     ],
-    "height": 18.809
+    "height": 19.044
    },
-   "triangles": 5425,
+   "triangles": 5483,
    "from": [
     "https://sketchfab.com/3d-models/turku-observatory-1827-1651f4b2a6ef4ae48c3df34b95e81874"
    ],

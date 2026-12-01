@@ -10,8 +10,8 @@ AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of f
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
 And it draws ten Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
 Shakespeare's Theatre (the Globe), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade
-(a castle), Copernicus' Observatory (Turku's observatory of 1827, cut flat at its walls' foot from the hill it stands
-on), Magellan's Expedition (the Nao Victoria) and Darwin's Voyage (a three-masted frigate of the 1790s, a ship of the
+(a castle), Copernicus' Observatory (Turku's observatory of 1827, cut flat just above its hill, taking its front
+step), Magellan's Expedition (the Nao Victoria) and Darwin's Voyage (a three-masted frigate of the 1790s, a ship of the
 Beagle's era). Each is laid on its site in a city as the map lays a Wonder: still and as it is, sized to the site,
 standing on the middle of its footprint, or, for the two ships, afloat.
 
