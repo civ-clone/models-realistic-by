@@ -4838,8 +4838,8 @@
       "cut": {
         "mode": "parts",
         "tris": 2500,
-        "texture": 512,
-        "trim": 3
+        "texture": 1024,
+        "trim": 2
       },
       "stage": {
         "measure": "height",

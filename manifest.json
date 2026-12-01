@@ -1387,19 +1387,19 @@
   },
   "date-palm": {
    "file": "models/date-palm.glb",
-   "sha256": "3a5c937ee57c87081265897ae066c7b4ce733e8d8912a9dc4822c97a71ee3d5c",
+   "sha256": "f7c782233aba0a75d17e14d73ad052273e72a28f474b4cf7a1b6eeec50f3185a",
    "extent": {
     "across": [
-     -2.271,
-     2.271
+     -2.321,
+     2.321
     ],
     "along": [
-     -2.167,
-     2.167
+     -2.284,
+     2.284
     ],
     "height": 7.0
    },
-   "triangles": 3446,
+   "triangles": 2527,
    "from": [
     "https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f"
    ],
