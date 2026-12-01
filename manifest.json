@@ -342,6 +342,15 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Eiffel Tower (night lit)",
+   "author": "Dimiter (@Dimitera)",
+   "url": "https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -1134,6 +1143,26 @@
     "https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca"
    ],
    "made": "rewrapped and simplified"
+  },
+  "eiffel": {
+   "file": "models/eiffel.glb",
+   "sha256": "7f19cc9aea1899bbe584e9f430776b37ac9f8574987a97676557a9e046a5e7cd",
+   "extent": {
+    "across": [
+     -71.029,
+     71.029
+    ],
+    "along": [
+     -70.97,
+     70.97
+    ],
+    "height": 300.0
+   },
+   "triangles": 7396,
+   "from": [
+    "https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f"
+   ],
+   "made": "rewrapped and simplified"
   }
  },
  "names": {
@@ -1175,7 +1204,8 @@
    "HooverDam": "dam",
    "KingRichardsCrusade": "castle",
    "MagellansExpedition": "nao-victoria",
-   "DarwinsVoyage": "hemmema"
+   "DarwinsVoyage": "hemmema",
+   "EiffelTower": "eiffel"
   }
  }
 }

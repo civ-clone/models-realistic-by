@@ -437,6 +437,20 @@
       },
       "file": "Sketchfab's download of it as a GLB, its textures at 512",
       "sha256": "c973d9e0988490ff5adaff09a4f881d602a701f23cc50366f78b53de4e1330fd"
+    },
+    "dimiter-eiffel": {
+      "work": "Eiffel Tower (night lit)",
+      "author": "Dimiter (@Dimitera)",
+      "url": "https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Its page says its author generated it with Meshy AI, and asks for a credit to @Dimitera.",
+      "ai": true,
+      "file": "Sketchfab's download of its own files (a zip)",
+      "member": "source/eiffel-lit.glb",
+      "sha256": "72dc449eb1fe532a6b810f6c066cfe4c9dc4d6df661c347382e8cccf0ce827d4"
     }
   },
   "models": {
@@ -4546,6 +4560,26 @@
         "draught": 1.8
       },
       "budget": 6000,
+      "made": "rewrapped and simplified"
+    },
+    "eiffel": {
+      "units": [],
+      "wonders": [
+        "EiffelTower"
+      ],
+      "source": "dimiter-eiffel",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 8000,
+        "texture": 1024,
+        "depth": 8
+      },
+      "stage": {
+        "measure": "height",
+        "size": 300,
+        "turn": 0
+      },
+      "budget": 8000,
       "made": "rewrapped and simplified"
     }
   },
