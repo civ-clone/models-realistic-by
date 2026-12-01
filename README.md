@@ -10,7 +10,7 @@ AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of f
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says. Eight
 more specials are plants, rocks and an oil well: wheat, Canna lilies (Spice), a log pile (the grassland's Shield), a
 crystal cluster (Gems), a banana plant (Fruit), a lump of coal, a date palm (the Oasis's, whose pool the map draws) and
-a pumpjack (Oil), which nods.
+a pumpjack (Oil).
 And it draws ten Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
 Shakespeare's Theatre (the Globe), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade
 (a castle), Copernicus' Observatory (Turku's observatory of 1827, cut flat just above its hill, taking its front

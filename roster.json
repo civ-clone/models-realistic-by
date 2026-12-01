@@ -4863,11 +4863,10 @@
       "stage": {
         "measure": "along",
         "size": 7.0,
-        "turn": 0,
-        "keep": true
+        "turn": 0
       },
       "budget": 3000,
-      "made": "simplified; nodding"
+      "made": "simplified; standing still"
     }
   },
   "extras": {
