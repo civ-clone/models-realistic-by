@@ -381,7 +381,7 @@
   },
   {
    "work": "Log Pile (Game Ready / 2K PBR)",
-   "author": "Meerschaum Digital",
+   "author": "Meerschaum Digital, after \"Log pile\" by matousekfoto (https://sketchfab.com/3d-models/log-pile-0f7e548809744095aef7027c48d48fdb)",
    "url": "https://sketchfab.com/3d-models/log-pile-game-ready-2k-pbr-3f4205a30a7d4adda50c775fb8cce06c",
    "licence": {
     "name": "CC BY 4.0",
@@ -1307,7 +1307,7 @@
   },
   "log-pile": {
    "file": "models/log-pile.glb",
-   "sha256": "a82f167b110efe28ca84fd868c172873a81694119cbf5d3d45d9bae67fca292f",
+   "sha256": "684730aa37994d63b5951b235a5ff202493509ca08b7c4d7ca840b419efeb432",
    "extent": {
     "across": [
      -2.658,
@@ -1347,7 +1347,7 @@
   },
   "banana": {
    "file": "models/banana.glb",
-   "sha256": "f06187c44f4a6283dc8412452503fdbe63dded408022251a6c9b2f84af2f15fd",
+   "sha256": "0b74a41c420853719bc2b0eef0a14a02e9408a09b119d16aed75f01dcf7c168b",
    "extent": {
     "across": [
      -1.505,
@@ -1363,7 +1363,7 @@
    "from": [
     "https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25"
    ],
-   "made": "simplified"
+   "made": "leaves cut to their outline; simplified"
   },
   "coal": {
    "file": "models/coal.glb",

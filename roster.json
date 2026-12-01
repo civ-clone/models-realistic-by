@@ -487,14 +487,15 @@
     },
     "meerschaum-log-pile": {
       "work": "Log Pile (Game Ready / 2K PBR)",
-      "author": "Meerschaum Digital",
+      "author": "Meerschaum Digital, after \"Log pile\" by matousekfoto (https://sketchfab.com/3d-models/log-pile-0f7e548809744095aef7027c48d48fdb)",
       "url": "https://sketchfab.com/3d-models/log-pile-game-ready-2k-pbr-3f4205a30a7d4adda50c775fb8cce06c",
       "licence": {
         "name": "CC BY 4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "file": "Sketchfab's download of it as a GLB, its textures at 1k",
-      "sha256": "7424b7479ddfffae3c63160a57788542019ef2849d6dca6584a5abf5b68e25e7"
+      "sha256": "7424b7479ddfffae3c63160a57788542019ef2849d6dca6584a5abf5b68e25e7",
+      "note": "Its page says it's a derivative of matousekfoto's \"Log pile\" (https://skfb.ly/op7UT), under CC BY 4.0; that page is no longer downloadable."
     },
     "chrismartin1337-crystals": {
       "work": "Crystal Cluster (Free)",
@@ -4806,7 +4807,7 @@
         "turn": 0
       },
       "budget": 1200,
-      "made": "simplified"
+      "made": "leaves cut to their outline; simplified"
     },
     "coal": {
       "units": [],
