@@ -10,7 +10,7 @@ AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of f
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
 And it draws eight Wonders: the Pyramids, the Statue of Liberty, Shakespeare's Theatre (the Globe), Women's Suffrage
 (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade (a castle), Magellan's Expedition (the Nao
-Victoria) and Darwin's Voyage (a three-masted frigate of the 1790s, rigged much as the Beagle was). Each is laid on
+Victoria) and Darwin's Voyage (a three-masted frigate of the 1790s, a ship of the Beagle's era). Each is laid on
 its site in a city as the map lays a Wonder: still and as it is, sized to the site, standing on the middle of its
 footprint, or, for the two ships, afloat.
 
