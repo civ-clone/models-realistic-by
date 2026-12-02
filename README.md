@@ -10,7 +10,7 @@ AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of f
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says. Eight
 more specials are plants, rocks and an oil well: wheat, Canna lilies (Spice), a log pile (the grassland's Shield), a
 crystal cluster (Gems), a banana plant (Fruit), a lump of coal, a date palm (the Oasis's, whose pool the map draws) and
-a pumpjack (Oil).
+a pumpjack (Oil), which nods.
 And it draws ten Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
 Shakespeare's Theatre (the Globe), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade
 (a castle), Copernicus' Observatory (Turku's observatory of 1827, cut flat just above its hill, taking its front
@@ -147,8 +147,10 @@ civ.one's 3D map draws each type from one set.
     slits, its loose specks dropped (`islands`)), how it's turned and sized, how much of its foot is cut away to stand
     it flat (`clip`, a share of its height: a building on a hill), how deep a ship floats, the prop put in and how (a
     piece split off can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is
-    posed, how it's rigged and its clips (or the clips of its source's own that it keeps, `clips`), its budget, and its
-    scale where it isn't the set's;
+    posed, how it's rigged and its clips (or the clips of its source's own that it keeps, `clips`: its skeleton's, or,
+    with `rigid`, its parts' as nodes: `tools/blender/rigid_morphs.py` first makes the parts its source moves by morph
+    targets into nodes moved the same, and `tools/blender/node_clips.py` keeps the clips that move them (the pumpjack)),
+    its budget, and its scale where it isn't the set's;
   - a group (none here yet): its members, each as a model is, and where each is placed (`members`, `place`).
 
   The set's scale draws a 1.8 m person as tall as the other sets' people, 0.168 squares. The 3D map draws units
