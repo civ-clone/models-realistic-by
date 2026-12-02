@@ -4863,10 +4863,22 @@
       "stage": {
         "measure": "along",
         "size": 7.0,
-        "turn": 0
+        "turn": 0,
+        "pose": [
+          "Object_0",
+          5
+        ]
       },
       "budget": 3000,
-      "made": "simplified; standing still"
+      "made": "simplified; nodding as its clip runs",
+      "rigid": true,
+      "clips": {
+        "idle": [
+          "Object_0",
+          5,
+          129
+        ]
+      }
     }
   },
   "extras": {

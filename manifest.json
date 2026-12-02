@@ -1407,7 +1407,7 @@
   },
   "pumpjack": {
    "file": "models/pumpjack.glb",
-   "sha256": "3b0cfd1707a36463b0cc207360fa7ca7ba36b64478572ecb03e9b13c74a9f1df",
+   "sha256": "42a6e338c84c7ff42d074a047bf9f2d8c2ce2ea4d56c6e7101cd588f0276ed40",
    "extent": {
     "across": [
      -1.806,
@@ -1417,13 +1417,20 @@
      -3.5,
      3.5
     ],
-    "height": 6.579
+    "height": 6.719
    },
-   "triangles": 2993,
+   "triangles": 2982,
    "from": [
     "https://sketchfab.com/3d-models/oil-pumpjack-animated-7c5fdd845bf54d3e80d954bd4b08c5b5"
    ],
-   "made": "simplified; standing still"
+   "made": "simplified; nodding as its clip runs",
+   "rigged": {
+    "file": "models/rigged/pumpjack.glb",
+    "sha256": "848ca1dfe2dcffbe27c91771200157836d449f798d0b3fa41997166302f480f3",
+    "clips": {
+     "idle": "idle"
+    }
+   }
   }
  },
  "names": {
