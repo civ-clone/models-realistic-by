@@ -24,8 +24,8 @@ civ.one's 3D map draws each type from one set.
 
 ## What's here
 
-- **`models/*.glb`:** one glTF binary for each model, facing `+z`, with one baked colour texture (JPEG, 512 px for
-  people, animals and the Pyramids and 1024 px for the rest), a second for a prop, and, for a unit, a PNG at half the
+- **`models/*.glb`:** one glTF binary for each model, facing `+z`, with one baked colour texture (JPEG, 256 px for
+  people, animals and the Pyramids and 512 px for the rest), a second for a prop, and, for a unit, a PNG at half the
   size of the one it goes with for its owner's colour. Each was cut down to its budget where it was over (2,000
   triangles for a person, 2,500 for the Paratroopers with their parachute, 3,000 for a vehicle or gun, 2,500 for an
   aircraft or missile, 3,500 for a ship, 600 to 1,500 for an animal, and 1,500 to 8,000 for a Wonder), and its
@@ -173,6 +173,10 @@ Building the models again needs [Blender](https://www.blender.org) (4.5 was used
 ```bash
 python3 -I tools/build.py --blender /path/to/blender --originals /path/to/originals
 ```
+
+The textures were baked at twice their size at first, and halved afterwards (`tools/halve.py`, once, standard library
+and macOS's `sips`): the map draws a person under 200 device px tall, so the smaller textures look the same there. A
+build bakes at the roster's sizes, so it needs no halving.
 
 Name models to build only those. Blender runs with its factory settings and with scripts in files turned off, and
 reads the originals only as data. Without `--originals`, `build.py` only writes each model's `asset.copyright` and
