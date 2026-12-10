@@ -15,11 +15,12 @@ I made these changes, which are under the same licence:
   Artillery's second gun).
 - **Placing:** each is turned to face `+z`, sized in metres, and stood on the ground or floated at its waterline (the
   ships and the blue whale). The Diplomat stands as his idle animation's first frame has him.
-- **Assembly:** the Diplomat's top hat, the Paratroopers' parachute and the Fanatics' torch are each put with the
-  model they go with.
+- **Assembly:** the Diplomat's top hat, the Paratroopers' parachute, the Fanatics' torch and the Missionary's cross
+  are each put with the model they go with.
 - **The owner's colour:** on each unit in the manifest, the faces that take their owner's colour, as `roster.json`
   says, are a primitive of their own, with a PNG of their own whose alpha is 0 where the colour goes.
-- **Poses:** the Fanatics are posed holding their torch upright, not with their arms held out as they were made.
+- **Poses:** the Fanatics and the Missionary are posed holding their torch or cross upright, and the Great Prophet
+  with his arms at his sides, not with their arms held out as they were made.
 - **Format:** each is a glTF binary with JPEG textures (and that PNG), carrying its credits in `asset.copyright` and
   `asset.extras`.
 

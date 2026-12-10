@@ -1,17 +1,18 @@
 """check.py : checks the set against roster.json, as CI runs it. Standard library only.
 
 - **The roster** says only what build.py reads, with values of the right kind. Each model is named as civ.one's build
-  takes it (lowercase letters, digits and dashes), draws unit types the engine has, or specials civ.one's 3D map
-  draws (or both), and is built from sources the roster lists, each with its page, licence, where its file came from
-  (and, for a zip, the GLB in it) and that file's SHA-256. Every source's licence is one this set's licence allows. A
-  source made with AI says so (`ai`), and with what where it isn't Meshy (`ai_with`, "" where its page doesn't say;
-  a generated one is Meshy's). A special is named by its feature, or by its feature on a terrain (`Tundra:Game`,
-  capitalised as the engine's terrains are), never `River`; a model that draws only specials has no scale of its own,
-  a fish's model is centred on its middle (`centre`), and a whale's floats at a draught. A Wonder is named as the
-  engine names it (`Pyramids`), and drawn by one model, which draws nothing else: it has no scale, owner's colour,
-  stance, rig or animations, as the map sizes it to its site and draws it still and as it is, and it stands on its
-  origin, the middle of its footprint, or floats at a draught where the map lays it at sea (the Colossus, Magellan's
-  and Darwin's), and not both.
+  takes it (lowercase letters, digits and dashes), draws unit types the engine has, or specials civ.one's 3D map draws
+  (or both), and is built from sources the roster lists, each with its page, licence, where its file came from (and, for
+  a zip, the GLB in it) and that file's SHA-256, and credits any other sources its source was made on (`also`: the base
+  mesh a figure was sculpted on), which it isn't built from. Every source's licence is one this set's licence allows. A
+  source made with AI says so (`ai`), and with what where it isn't Meshy (`ai_with`, "" where its page doesn't say; a
+  generated one is Meshy's). A special is named by its feature, or by its feature on a terrain (`Tundra:Game`,
+  capitalised as the engine's terrains are), never `River`; a model that draws only specials has no scale of its own, a
+  fish's model is centred on its middle (`centre`), and a whale's floats at a draught. A Wonder is named as the engine
+  names it (`Pyramids`), and drawn by one model, which draws nothing else: it has no scale, owner's colour, stance, rig
+  or animations, as the map sizes it to its site and draws it still and as it is, and it stands on its origin, the
+  middle of its footprint, or floats at a draught where the map lays it at sea (the Colossus, Magellan's and Darwin's),
+  and not both.
 - **The manifest** is the set as civ.one's library reads it: schema 1, kind `models`, the roster's id, name, licence
   (with the credit to show, `licence.attribution`) and scale, and its credits as build.py writes them. Its models are
   the roster's, no more and no fewer, and each unit type is drawn by one model, the one the roster says; each special
@@ -113,7 +114,7 @@ import imgsize  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 problems = []
 
-# The engine's unit types, by their class names (Civilization and Civilization II).
+# The engine's unit types, by their class names (Civilization and Civilization II, and the Religion plugin's).
 UNITS = {
     'Artillery', 'Battleship', 'Bomber', 'Cannon', 'Caravan', 'Carrier', 'Catapult', 'Chariot', 'Cruiser', 'Diplomat',
     'Fighter', 'Frigate', 'Horseman', 'Ironclad', 'Knight', 'MechanizedInfantry', 'Musketman', 'Nuclear', 'Rifleman',
@@ -121,6 +122,7 @@ UNITS = {
     'AlpineTrooper', 'Archer', 'Cavalry', 'CruiseMissile', 'Crusader', 'Destroyer', 'Dragoon', 'Elephant', 'Engineer',
     'Explorer', 'Fanatic', 'Freight', 'Galleon', 'Helicopter', 'Howitzer', 'Marine', 'MissileCruiser', 'Paratrooper',
     'Partisan', 'Pikeman', 'Spy', 'StealthBomber', 'StealthFighter',
+    'Missionary', 'GreatProphet',
 }
 # The specials civ.one's 3D map draws (web-renderer's models-builtin/specials.ts), by the engine's names for them. A
 #  set names one as a feature (`Horse`) or as that feature on a terrain of its own (`Tundra:Game`, the terrain's name
@@ -131,13 +133,14 @@ SPECIALS = {
 }
 SPECIAL = re.compile(r'(?:[A-Z][A-Za-z]*:)?([A-Za-z]+)\Z')
 # The Wonders civ.one's 3D map lays on their sites, by the engine's names for them (the Great Wall it draws along a
-#  city's edge itself), and those it lays at sea, with their origins at the waterline.
+#  city's edge itself; the Religion plugin's four last), and those it lays at sea, with their origins at the waterline.
 WONDERS = {
     'Pyramids', 'HangingGardens', 'Colossus', 'Lighthouse', 'GreatLibrary', 'Oracle', 'SunTzusWarAcademy',
     'KingRichardsCrusade', 'MarcoPolosEmbassy', 'MichelangelosChapel', 'CopernicusObservatory', 'MagellansExpedition',
     'ShakespearesTheatre', 'LeonardosWorkshop', 'JsBachsCathedral', 'IsaacNewtonsCollege', 'AdamSmithsTradingCompany',
     'DarwinsVoyage', 'StatueOfLiberty', 'EiffelTower', 'WomensSuffrage', 'HooverDam', 'ManhattanProject',
     'UnitedNations', 'ApolloProgram', 'SetiProgram', 'CureForCancer',
+    'Stonehenge', 'HagiaSophia', 'Borobudur', 'GreatMosqueOfDjenne',
 }
 AT_SEA = {'Colossus', 'MagellansExpedition', 'DarwinsVoyage'}
 LICENCES = {
@@ -150,8 +153,8 @@ SHA = re.compile(r'[0-9a-f]{64}\Z')
 TOP = {'set', 'date', 'scale', 'generated', 'sources', 'models', 'extras'}
 SOURCE = {'work', 'author', 'url', 'licence', 'note', 'ai', 'ai_with', 'generated', 'made', 'prompt', 'file', 'sha256',
           'member'}
-MODEL = {'units', 'specials', 'wonders', 'source', 'drop', 'rigid', 'split', 'cut', 'stage', 'prop', 'owner', 'stance', 'rig', 'clips', 'scale',
-         'budget', 'made'}
+MODEL = {'units', 'specials', 'wonders', 'source', 'also', 'drop', 'rigid', 'split', 'cut', 'stage', 'prop', 'owner', 'stance', 'rig',
+         'clips', 'scale', 'budget', 'made'}
 GROUP = {'units', 'members', 'place', 'scale', 'budget', 'made'}
 MEMBER = {'source', 'drop', 'split', 'piece', 'cut', 'stage', 'prop', 'owner', 'stance', 'rig'}
 PLACE_NAME = re.compile(r'^[A-Za-z][A-Za-z0-9_]*$')
@@ -710,6 +713,9 @@ def check_build_entry(where, e, allowed, sources, member=False):
         return
     if e.get('source') not in sources:
         problem(f'{where}: source {e.get("source")!r} is not in the roster\'s sources')
+    if 'also' in e and not (isinstance(e['also'], list) and e['also'] and all(k in sources and k != e.get('source') for k in e['also'])
+                            and len(set(e['also'])) == len(e['also'])):
+        problem(f'{where}: also should list other sources in the roster that its source was made on (credited, not built from)')
     if 'rigid' in e and not (e['rigid'] is True and isinstance(e.get('cut'), dict) and e['cut'].get('mode') == 'parts' and e.get('clips')):
         problem(f'{where}: rigid (true) makes parts its source moves by morph targets into nodes for its clips, so it wants clips and a cut part by part')
     if 'drop' in e and not (isinstance(e['drop'], list) and all(isinstance(n, str) for n in e['drop'])):
@@ -841,7 +847,8 @@ def keys_of(entry):
         for member in entry['members'].values():
             keys += [k for k in keys_of(member) if k not in keys]
         return keys
-    return [entry['source']] + ([entry['prop']['source']] if 'prop' in entry and entry['prop']['source'] != 'split' else [])
+    return [entry['source']] + ([entry['prop']['source']] if 'prop' in entry and entry['prop']['source'] != 'split' else []) \
+        + [k for k in entry.get('also', []) if k != entry['source']]
 
 
 def expected_extras(roster, entry):

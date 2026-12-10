@@ -65,6 +65,33 @@
    }
   },
   {
+   "work": "Wooden Cross",
+   "author": "beestonator",
+   "url": "https://sketchfab.com/3d-models/wooden-cross-2c1484cf802d41c991204f71fb9c1b98",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "ancient biblical/talmudic person",
+   "author": "menlewis",
+   "url": "https://sketchfab.com/3d-models/ancient-biblicaltalmudic-person-36fae3f083a842fab1c5580f18004a90",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Base Male Body",
+   "author": "MikeMoore",
+   "url": "https://sketchfab.com/3d-models/base-male-body-10d68a40e4684c7289354a56e5ef1675",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
    "work": "BTR 80",
    "author": "Brout",
    "url": "https://sketchfab.com/3d-models/btr-80-004c8509eb1e4aad8093eba9b4707e79",
@@ -362,6 +389,15 @@
    }
   },
   {
+   "work": "Stonehenge England - VR",
+   "author": "Graphic solutions",
+   "url": "https://sketchfab.com/3d-models/stonehenge-england-vr-7e7febabef2045a68755cc39c8c7c91f",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
    "work": "Realistic Wheat",
    "author": "Graphetta",
    "url": "https://sketchfab.com/3d-models/realistic-wheat-50270968690441d3ad9d2a8924c7338b",
@@ -539,6 +575,66 @@
     },
     "strikes": {
      "fight": 0.5
+    }
+   }
+  },
+  "missionary": {
+   "file": "models/missionary.glb",
+   "sha256": "424ed4d7d67f21f115c1765ff3378acadf03661567ee5cc964c6259771c78505",
+   "extent": {
+    "across": [
+     -0.413,
+     0.356
+    ],
+    "along": [
+     -0.273,
+     0.325
+    ],
+    "height": 1.8
+   },
+   "triangles": 1952,
+   "from": [
+    "https://sketchfab.com/3d-models/mendicant-monk-low-poly-36e72d20f4354cdc8de26c4aa8ef00bb",
+    "https://sketchfab.com/3d-models/wooden-cross-2c1484cf802d41c991204f71fb9c1b98"
+   ],
+   "made": "simplified; a wooden cross put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the cross held upright, the left at his side",
+   "rigged": {
+    "file": "models/rigged/missionary.glb",
+    "sha256": "9dfedbf88d454a7ddf411bbad8095d0114c89a7cdcdfe22996ad7e6c11b796c7",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
+    }
+   }
+  },
+  "great-prophet": {
+   "file": "models/great-prophet.glb",
+   "sha256": "0d73f55618bf7a7b732791318de6d416e648b96679dc55d90f94f68bc2a66cb8",
+   "extent": {
+    "across": [
+     -0.358,
+     0.358
+    ],
+    "along": [
+     -0.163,
+     0.163
+    ],
+    "height": 1.8
+   },
+   "triangles": 1800,
+   "from": [
+    "https://sketchfab.com/3d-models/ancient-biblicaltalmudic-person-36fae3f083a842fab1c5580f18004a90",
+    "https://sketchfab.com/3d-models/base-male-body-10d68a40e4684c7289354a56e5ef1675"
+   ],
+   "made": "rewrapped and simplified; the owner's colour on the robe; posed, his arms at his sides, his hands curled",
+   "rigged": {
+    "file": "models/rigged/great-prophet.glb",
+    "sha256": "55d0a5c36e4ef3e67e29c30f080ed7cbcb8e4693dc473cd08109c7e4910ddff2",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
     }
    }
   },
@@ -1265,6 +1361,26 @@
    ],
    "made": "rewrapped and simplified"
   },
+  "stonehenge": {
+   "file": "models/stonehenge.glb",
+   "sha256": "9521a3780fc6e13a5a37df0e820907cd31b5057163f39c674a197f7951c5bb54",
+   "extent": {
+    "across": [
+     -16.478,
+     16.478
+    ],
+    "along": [
+     -16.5,
+     16.5
+    ],
+    "height": 5.945
+   },
+   "triangles": 7999,
+   "from": [
+    "https://sketchfab.com/3d-models/stonehenge-england-vr-7e7febabef2045a68755cc39c8c7c91f"
+   ],
+   "made": "rewrapped and simplified, the field round it dropped"
+  },
   "wheat": {
    "file": "models/wheat.glb",
    "sha256": "37691659d2239d7a986c5f0829d9c998f6b5f85d1eaa4b00a15a435699ff1b16",
@@ -1438,6 +1554,8 @@
    "Diplomat": "diplomat",
    "Paratrooper": "paratrooper",
    "Fanatic": "fanatic",
+   "Missionary": "missionary",
+   "GreatProphet": "great-prophet",
    "MechanizedInfantry": "mech-inf",
    "Cannon": "cannon",
    "Artillery": "artillery",
@@ -1482,7 +1600,8 @@
    "MagellansExpedition": "nao-victoria",
    "DarwinsVoyage": "hemmema",
    "EiffelTower": "eiffel",
-   "CopernicusObservatory": "observatory"
+   "CopernicusObservatory": "observatory",
+   "Stonehenge": "stonehenge"
   }
  }
 }
