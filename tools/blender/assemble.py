@@ -101,9 +101,12 @@ if opt.get("texture"):  # FBX props whose texture path didn't resolve
         m.use_nodes = True; nt = m.node_tree; bsdf = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
         tex = next((n for n in nt.nodes if n.type == "TEX_IMAGE"), None) or nt.nodes.new("ShaderNodeTexImage")
         tex.image = img; nt.links.new(tex.outputs["Color"], bsdf.inputs["Base Color"])
-# Only the prop's colour is kept, opaque, at no more than PROP_TEXTURE px: its other maps (normal, roughness, emission,
-# alpha) are let go, so it exports as one JPEG, like the model it goes with.
-PROP_TEXTURE = 512
+# Only the prop's colour is kept, opaque, at no more than PROP_TEXTURE px, nor bigger than the model's own baked texture
+# (check.py allows no image bigger): its other maps (normal, roughness, emission, alpha) are let go, so it exports as one
+# JPEG, like the model it goes with.
+PROP_TEXTURE = min([512] + [max(n.image.size) for o in base_objs if o.type == "MESH" for s in o.material_slots
+                            if s.material and s.material.use_nodes for n in s.material.node_tree.nodes
+                            if n.type == "TEX_IMAGE" and n.image is not None and max(n.image.size) > 0])
 for slot in P.material_slots:
     m = slot.material
     if not (m and m.use_nodes):

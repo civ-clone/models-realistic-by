@@ -4,18 +4,20 @@ Realistic units, animals for its specials and its Wonders, for [civ.one](https:/
 on Sketchfab by their authors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wherever they're used,
 credit the authors as [CREDITS.md](CREDITS.md) does.
 
-The set draws 21 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
+The set draws 23 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
-AEGIS Cruiser, Battleship, Submarine and Carrier. It also draws the animals of five specials: an elephant (Ivory), an
+AEGIS Cruiser, Battleship, Submarine and Carrier, and the Religion plugin's Missionary (a friar carrying a wooden
+cross) and Great Prophet (a bearded prophet in a long robe). It also draws the animals of five specials: an elephant (Ivory), an
 elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says. Eight
 more specials are plants, rocks and an oil well: wheat, Canna lilies (Spice), a log pile (the grassland's Shield), a
 crystal cluster (Gems), a banana plant (Fruit), a lump of coal, a date palm (the Oasis's, whose pool the map draws) and
 a pumpjack (Oil), which nods.
-And it draws ten Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
+And it draws eleven Wonders: the Pyramids, the Statue of Liberty, the Eiffel Tower (made with AI, as its page says),
 Shakespeare's Theatre (the Globe), Women's Suffrage (a capitol), the Hoover Dam (a gravity dam), King Richard's Crusade
 (a castle), Copernicus' Observatory (Turku's observatory of 1827, cut flat just above its hill, taking its front
-step), Magellan's Expedition (the Nao Victoria) and Darwin's Voyage (a three-masted frigate of the 1790s, a ship of the
-Beagle's era). Each is laid on its site in a city as the map lays a Wonder: still and as it is, sized to the site,
+step), Magellan's Expedition (the Nao Victoria), Darwin's Voyage (a three-masted frigate of the 1790s, a ship of the
+Beagle's era) and the Religion plugin's Stonehenge (a model of the monument as it stands, on its circle of grass, the
+sarsen circle's run of standing lintels at the front). Each is laid on its site in a city as the map lays a Wonder: still and as it is, sized to the site,
 standing on the middle of its footprint, or, for the two ships, afloat.
 
 [models-realistic-cc0](https://github.com/civ-clone/models-realistic-cc0) draws the rest of the realistic units, under
@@ -31,8 +33,9 @@ civ.one's 3D map draws each type from one set.
   aircraft or missile, 3,500 for a ship, 600 to 1,500 for an animal, and 1,500 to 8,000 for a Wonder), and its
   colour baked into the texture. Each carries its credits in `asset.copyright`, and its credits, licence and what was
   done to it in `asset.extras`.
-- **Put together:** the Diplomat wears a top hat, the Paratroopers stand under a parachute and the Fanatics carry a
-  torch, each from a model of its own. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image
+- **Put together:** the Diplomat wears a top hat, the Paratroopers stand under a parachute, the Fanatics carry a
+  torch and the Missionary a wooden cross, each from a model of its own. The Missionary is the Fanatics' friar, with
+  the cross in his fist where their torch is. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image
   from a text prompt with Google's Nano Banana, then a model from the image); the file is CC BY because of its
   parachute. The Paratroopers are one soldier under a canopy 3.2 m wide: draw them once, not as a squad, or the
   canopies cut through each other. With the canopy they're 5.9 m tall, so they have a scale of their own, 0.045, which
@@ -64,7 +67,9 @@ civ.one's 3D map draws each type from one set.
   colour goes is each model's `owner` rule in `roster.json`. The rigged Diplomat has none yet.
 - **Poses:** the Fanatics, made standing with their arms held out and their hands open, hold their torch upright at
   their side in a fist, the other arm down, its hand curled and its fingers together. The Diplomat stands as in the
-  first frame of his idle. The Paratroopers' soldier, made standing with his arms held out, stands under his parachute
+  first frame of his idle. The Missionary holds his cross as the Fanatics hold their torch, its face to the front. The
+  Great Prophet, made standing with his arms held out and his hands open, stands with his arms at his sides, his hands
+  curled. The Paratroopers' soldier, made standing with his arms held out, stands under his parachute
   with his right hand closed on the pistol grip of the SMG slung across his belly and his left hand up, closed on his
   left riser.
 
@@ -77,7 +82,7 @@ civ.one's 3D map draws each type from one set.
   other ease a piece from one bone to another (models-realistic-cc0's Knights' caparison uses it; nothing here does).
   Blender weights each point to the bones near it, and the file's points and normals are moved; nothing else in it
   changes but a mark on the mesh (`extras.posed`).
-- **Rigged and animated:** the Fanatics and Paratroopers, besides the Diplomat's own skeleton and clips above.
+- **Rigged and animated:** the Fanatics, the Missionary, the Great Prophet and the Paratroopers, besides the Diplomat's own skeleton and clips above.
   `tools/blender/rig.py` rigs a posed figure with its clips, as models-realistic-cc0's Partisans and riflemen are (a
   held weapon can be brought to the shoulder in both hands, and fire from its muzzle): as its `rig` in `roster.json`
   says, into `models/rigged/<model>.glb`, which the manifest then names (`rigged`). That's where the Diplomat's extra
@@ -94,6 +99,10 @@ civ.one's 3D map draws each type from one set.
   shoulder and thrust out at arm's length, upright, its burning head at an enemy's face, landing at 0.5 s (its
   `strike`). It's a thrust, so nothing flies. Fallen, they lie along the ground from their hood's thick cowl to their
   robe's hem and right heel, their back a few centimetres up, the torch on the ground beside them.
+
+  The Missionary has the Fanatics' `idle`, `move` and `die`, his cross held up as their torch is, and no `fight`, as he
+  doesn't fight. The Great Prophet has them too, without the torch: his right arm hangs and swings as his left does,
+  half a stride apart.
 
   The Paratroopers stay under their canopy. In `idle` (3 s) it sways a little either way above him as he looks up at
   it now and then; in `move` (1 s) he and it swing to and fro about his feet. In `fight` (1.5 s, played once) he
@@ -140,10 +149,11 @@ civ.one's 3D map draws each type from one set.
   - each source: its page, author and licence, where its file came from and that file's SHA-256 (and, for a zip of
     its author's files, the GLB in it, `member`), and whether it's made with AI (`ai`), and with what where it isn't
     Meshy (`ai_with`: the elephant's page doesn't say);
-  - each model: the unit types it draws, or the specials (`specials`) or Wonders (`wonders`), its source, any parts left
-    out, a piece its original fuses to the figure and how it's split off (`split`, which can also keep only the
-    original's pieces in a box, `keep`; none here yet), how it's cut (its see-through cards, such as leaves, first cut
-    to their outline, `trim`; part by part, or wrapped in one new surface, which can be closed over a split piece's
+  - each model: the unit types it draws, or the specials (`specials`) or Wonders (`wonders`), its source, any sources
+    its source was made on, credited but not built from (`also`: the base mesh the Great Prophet was sculpted on), any
+    parts left out, a piece its original fuses to the figure and how it's split off (`split`, which can also keep only
+    the original's pieces in a box, `keep`; none here yet), how it's cut (its see-through cards, such as leaves, first
+    cut to their outline, `trim`; part by part, or wrapped in one new surface, which can be closed over a split piece's
     slits, its loose specks dropped (`islands`)), how it's turned and sized, how much of its foot is cut away to stand
     it flat (`clip`, a share of its height: a building on a hill), how deep a ship floats, the prop put in and how (a
     piece split off can be turned to stand as the figure is posed), where its owner's colour goes, how a figure is
