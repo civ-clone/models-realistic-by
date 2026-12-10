@@ -65,12 +65,12 @@
    }
   },
   {
-   "work": "Wooden Cross",
-   "author": "beestonator",
-   "url": "https://sketchfab.com/3d-models/wooden-cross-2c1484cf802d41c991204f71fb9c1b98",
+   "work": "Walking stick",
+   "author": "Virtual Museums of Małopolska (District Museum in Tarnów, MT-E/3569)",
+   "url": "https://sketchfab.com/3d-models/walking-stick-ba1bb103656b455194e059b91012d712",
    "licence": {
-    "name": "CC BY 4.0",
-    "url": "https://creativecommons.org/licenses/by/4.0/"
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
    }
   },
   {
@@ -580,27 +580,27 @@
   },
   "missionary": {
    "file": "models/missionary.glb",
-   "sha256": "424ed4d7d67f21f115c1765ff3378acadf03661567ee5cc964c6259771c78505",
+   "sha256": "8c172de05a7ea69d650dda336221c682b207bc97d0ba65c306075002cd9689ef",
    "extent": {
     "across": [
-     -0.413,
+     -0.356,
      0.356
     ],
     "along": [
      -0.273,
-     0.325
+     0.395
     ],
     "height": 1.8
    },
-   "triangles": 1952,
+   "triangles": 1949,
    "from": [
     "https://sketchfab.com/3d-models/mendicant-monk-low-poly-36e72d20f4354cdc8de26c4aa8ef00bb",
-    "https://sketchfab.com/3d-models/wooden-cross-2c1484cf802d41c991204f71fb9c1b98"
+    "https://sketchfab.com/3d-models/walking-stick-ba1bb103656b455194e059b91012d712"
    ],
-   "made": "simplified; a wooden cross put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the cross held upright, the left at his side",
+   "made": "simplified; the little cross on his chest dropped; a walking stick put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the stick, its foot on the ground, the left at his side",
    "rigged": {
     "file": "models/rigged/missionary.glb",
-    "sha256": "9dfedbf88d454a7ddf411bbad8095d0114c89a7cdcdfe22996ad7e6c11b796c7",
+    "sha256": "47f532fb88c58fbdf9ee1328fff5da9e41c0ec702941cd64f7a24eb95d9739d4",
     "clips": {
      "idle": "idle",
      "move": "move",

@@ -8,7 +8,7 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Army Parachute" by amaraklov (https://sketchfab.com/3d-models/army-parachute-af52e08feebc4d94a244692212ac25bb), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "mendicant monk (low poly)" by Götz von Berlichingen (https://sketchfab.com/3d-models/mendicant-monk-low-poly-36e72d20f4354cdc8de26c4aa8ef00bb), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Lit Torch [Free Download]" by scrampunk (https://sketchfab.com/3d-models/lit-torch-free-download-3abbd8a21c1d402495c49b94e6c6a37c), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
-- "Wooden Cross" by beestonator (https://sketchfab.com/3d-models/wooden-cross-2c1484cf802d41c991204f71fb9c1b98), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Walking stick" by Virtual Museums of Małopolska (District Museum in Tarnów, MT-E/3569) (https://sketchfab.com/3d-models/walking-stick-ba1bb103656b455194e059b91012d712), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - "ancient biblical/talmudic person" by menlewis (https://sketchfab.com/3d-models/ancient-biblicaltalmudic-person-36fae3f083a842fab1c5580f18004a90), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Base Male Body" by MikeMoore (https://sketchfab.com/3d-models/base-male-body-10d68a40e4684c7289354a56e5ef1675), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "BTR 80" by Brout (https://sketchfab.com/3d-models/btr-80-004c8509eb1e4aad8093eba9b4707e79), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)

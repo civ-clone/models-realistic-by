@@ -92,16 +92,17 @@
       "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-039/3abbd8a21c1d402495c49b94e6c6a37c.glb",
       "sha256": "4eeaa5933627798f556286f7ef694caa88e489f7ed8862a54fa3f1851be55bf3"
     },
-    "beestonator-cross": {
-      "work": "Wooden Cross",
-      "author": "beestonator",
-      "url": "https://sketchfab.com/3d-models/wooden-cross-2c1484cf802d41c991204f71fb9c1b98",
+    "malopolska-walking-stick": {
+      "work": "Walking stick",
+      "author": "Virtual Museums of Małopolska (District Museum in Tarnów, MT-E/3569)",
+      "url": "https://sketchfab.com/3d-models/walking-stick-ba1bb103656b455194e059b91012d712",
       "licence": {
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/"
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-028/2c1484cf802d41c991204f71fb9c1b98.glb",
-      "sha256": "b7f492fbcaf323d8020f6e410d5503f99b686ea26cedb69cd52707c19a1e97ae"
+      "note": "A scan of a hooked wooden walking stick in the District Museum in Tarnów (https://muzea.malopolska.pl/en/objects-list/1294).",
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-029/ba1bb103656b455194e059b91012d712.glb",
+      "sha256": "01d4038c2261a8a28f03d97419331f4e50e5d653569f82bb7b2f23cc4938556b"
     },
     "menlewis-prophet": {
       "work": "ancient biblical/talmudic person",
@@ -3677,6 +3678,32 @@
         "Missionary"
       ],
       "source": "monk",
+      "split": {
+        "drop": [
+          [
+            [
+              [
+                0.0,
+                1.37,
+                0.112
+              ],
+              0.045,
+              0.018,
+              0.0
+            ],
+            [
+              [
+                0.0,
+                1.15,
+                0.112
+              ],
+              0.045,
+              0.018,
+              0.0
+            ]
+          ]
+        ]
+      },
       "cut": {
         "mode": "parts",
         "tris": 1800,
@@ -3689,22 +3716,21 @@
       },
       "prop": {
         "mode": "hand",
-        "source": "beestonator-cross",
+        "source": "malopolska-walking-stick",
         "options": {
-          "height": 0.42,
-          "grip": 0.2,
+          "height": 1.6,
           "posed": [
             0.0,
             1.0,
             0.0
           ],
-          "roll": 45,
           "top": [
             0,
             100,
             0
           ],
-          "tris": 200
+          "ground": 1,
+          "tris": 150
         }
       },
       "owner": {
@@ -3920,7 +3946,7 @@
         }
       },
       "budget": 2000,
-      "made": "simplified; a wooden cross put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the cross held upright, the left at his side",
+      "made": "simplified; the little cross on his chest dropped; a walking stick put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the stick, its foot on the ground, the left at his side",
       "rig": {
         "prop": {
           "part": 2,
