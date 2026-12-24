@@ -12152,7 +12152,8 @@
           "roll": 180,
           "ground": 1,
           "tris": 190,
-          "shaft": 1
+          "shaft": 1,
+          "hang": 0.03
         },
         "cut": {
           "mode": "parts",
@@ -12357,7 +12358,7 @@
         }
       },
       "budget": 2000,
-      "made": "rewrapped and simplified; a lance with a pennant put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
+      "made": "rewrapped and simplified; a lance with a pennant hanging along it put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
       "rig": {
         "prop": {
           "part": 2,

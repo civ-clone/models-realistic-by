@@ -13,7 +13,10 @@ MODE hand: prop upright in the figure's right hand (its -X side). Options: heigh
   grip is where its foot, so posed, rests 5 mm above the body's lowest point (as the figure stands, so the stance
   mustn't move the legs, which would stand him higher or lower); with shaft=1 (a lance whose pennant reaches out to one
   side) its length is its box's longest side, as its file has it, rather than the way its points spread most, and it's
-  held on the middle of the box of its points in its lowest third (from its foot) rather than of its whole box.
+  held on the middle of the box of its points in its lowest third (from its foot) rather than of its whole box; and
+  with it, hang (a share of its length) hangs a pennant limp down along the shaft: each point farther from the shaft
+  than that is turned down about the pennant's top edge, its distance out becoming how far down (HANG_LENGTH of it)
+  and its height below the top edge how far out (HANG_WIDTH of it), so nothing reaches far beyond the shaft.
 MODE chute: prop centred above the figure. Options: width (prop's widest horizontal size, m), bottom (height of the
   prop's lowest point, m).
 MODE hat: prop on the head. Options: width (brim width, m), sink (how far down over the head, m).
@@ -21,6 +24,9 @@ MODE bonehat: as hat, but BASE is rigged and the hat is parented to bone=NAME, p
 PROP may be .glb or .fbx (FBX read as data). Output keeps BASE's skeleton and animations in bonehat mode; otherwise all
 meshes are joined into one. Prints placement for the record."""
 import bpy, sys, os, math, json, mathutils, tempfile
+
+HANG_WIDTH = 0.55  # hang: a pennant's width across, hung, as a share of what it was (limp, it falls in folds)
+HANG_LENGTH = 0.6  # and its length down the shaft, as a share of how far it flew out
 
 a = sys.argv[sys.argv.index("--") + 1:]
 mode, base, prop, out = a[:4]
@@ -213,6 +219,26 @@ if mode == "hand" and opt.get("posed"):
     roll = mathutils.Matrix.Rotation(math.radians(float(opt.get("roll", 0))), 3, "Y")
     canon = [roll @ (B @ (v - c)) for v in vs]
     lo_y, hi_y = min(v.y for v in canon), max(v.y for v in canon)
+    if opt.get("hang"):  # a shaft's pennant hung limp along it, rather than flying out from it (see the docstring)
+        t = float(opt["hang"]) * (hi_y - lo_y)
+        low3 = [v for v in canon if v.y < lo_y + (hi_y - lo_y) / 3]
+        ax = [(min(v[i] for v in low3) + max(v[i] for v in low3)) / 2 for i in (0, 2)]
+        far = [k for k, v in enumerate(canon) if math.hypot(v.x - ax[0], v.z - ax[1]) > t]
+        if not far:
+            raise RuntimeError("Error: hang: nothing reaches that far from the shaft")
+        top_y = max(canon[k].y for k in far)
+        back = (roll @ B).transposed()
+        for k in far:
+            v = canon[k]; dx, dz = v.x - ax[0], v.z - ax[1]; d = math.hypot(dx, dz)
+            off = t + (top_y - v.y) * HANG_WIDTH  # its width across, narrowed, now how far it stands off the shaft
+            nv = mathutils.Vector((ax[0] + dx / d * off, top_y - (d - t) * HANG_LENGTH, ax[1] + dz / d * off))
+            canon[k] = nv
+            P.data.vertices[k].co = G.inverted().to_3x3() @ (back @ nv + c)
+        P.data.update()
+        if P.data.has_custom_normals:  # its normals the moved faces' own
+            bpy.context.view_layer.objects.active = P
+            bpy.ops.mesh.customdata_custom_splitnormals_clear()
+        lo_y, hi_y = min(v.y for v in canon), max(v.y for v in canon)
     s = float(opt["height"]) / (hi_y - lo_y)
     # the hand's turn once posed, from the stance (as stance.py turns a piece held whole on hand.R)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

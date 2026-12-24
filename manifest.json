@@ -1760,14 +1760,14 @@
   },
   "great-general": {
    "file": "models/great-general.glb",
-   "sha256": "77a1e2fa330f6ab35cf6e31867049060c52a8e7ba0d4bf60eeb4b587d8abe460",
+   "sha256": "2128726b2a60c0ed80101581a46de379c66589d85fda40a9105ddbc937e94017",
    "extent": {
     "across": [
-     -1.418,
+     -0.515,
      0.377
     ],
     "along": [
-     -0.418,
+     -0.411,
      0.514
     ],
     "height": 2.559
@@ -1777,10 +1777,10 @@
     "https://sketchfab.com/3d-models/hussar-rigged-for-ue45-free-download-aa5a353357974d2dbd4b18d34ec9a7bc",
     "https://sketchfab.com/3d-models/tall-banner-spear-3c9ef11360184f3286848446f90c2e42"
    ],
-   "made": "rewrapped and simplified; a lance with a pennant put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
+   "made": "rewrapped and simplified; a lance with a pennant hanging along it put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
    "rigged": {
     "file": "models/rigged/great-general.glb",
-    "sha256": "3b6e9e5c8d5baed1bea65f42815bd70a9d665ad09eca818a7830723fe42db95f",
+    "sha256": "d2f6631b21693d1ffc9711e48875ccc01b785ed18d0f0fd938ae31c52bd9363e",
     "clips": {
      "idle": "idle",
      "move": "move",

@@ -42,7 +42,7 @@ civ.one's 3D map draws each type from one set.
   Fanatics' friar, with the stick in his fist where their torch is, and without the little cross on his chest, so he
   serves any religion. The Great people each hold something from a model of its own: the Great Scientist a rolled
   parchment, the Great Engineer a hammer, the Great Merchant a money bag, the Great Artist a lute and the Great General
-  a lance with a pennant. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image from a text prompt
+  a lance, its pennant hung limp along the shaft. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image from a text prompt
   with Google's Nano Banana, then a model from the image); the file is CC BY because of its parachute. The Paratroopers
   are one soldier under a canopy 3.2 m wide: draw them once, not as a squad, or the canopies cut through each other.
   With the canopy they're 5.9 m tall, so they have a scale of their own, 0.045, which draws them 0.26 squares tall,

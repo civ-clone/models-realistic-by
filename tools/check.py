@@ -762,7 +762,7 @@ def check_build_entry(where, e, allowed, sources, member=False):
         if not isinstance(opts, dict):
             problem(f'{where}.prop: options should be an object')
             opts = {}
-        for k in ('top', 'ground', 'roll', 'end', 'shaft'):
+        for k in ('top', 'ground', 'roll', 'end', 'shaft', 'hang'):
             if k in opts and 'posed' not in opts:
                 problem(f'{where}.prop: {k} is only for a prop that is posed (with posed)')
         if 'top' in opts and not finite_vec(opts['top'], 3):
@@ -775,6 +775,8 @@ def check_build_entry(where, e, allowed, sources, member=False):
             problem(f'{where}.prop: ground should be 1')
         if 'shaft' in opts and (type(opts['shaft']) is not int or opts['shaft'] != 1):
             problem(f'{where}.prop: shaft should be 1')
+        if 'hang' in opts and (not number(opts['hang'], 0) or opts['hang'] >= 0.5 or opts.get('shaft') != 1):
+            problem(f'{where}.prop: hang should be a share of its length over 0 and under 0.5, with shaft')
         if 'top' in opts and 'end' in opts:
             problem(f'{where}.prop: top or end names its top, not both')
         if 'posed' in opts and not number(opts.get('height'), 0):
