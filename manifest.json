@@ -1760,10 +1760,10 @@
   },
   "great-general": {
    "file": "models/great-general.glb",
-   "sha256": "2128726b2a60c0ed80101581a46de379c66589d85fda40a9105ddbc937e94017",
+   "sha256": "ee0c8d272e206af714a61de257d167c2dc13b1015b887b10a40b148034ddf849",
    "extent": {
     "across": [
-     -0.515,
+     -0.507,
      0.377
     ],
     "along": [
@@ -1780,7 +1780,7 @@
    "made": "rewrapped and simplified; a lance with a pennant hanging along it put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
    "rigged": {
     "file": "models/rigged/great-general.glb",
-    "sha256": "d2f6631b21693d1ffc9711e48875ccc01b785ed18d0f0fd938ae31c52bd9363e",
+    "sha256": "cf0936d708120730d1a9e15367e52a80e64fb71d885eb33705884e815dc22ca7",
     "clips": {
      "idle": "idle",
      "move": "move",
