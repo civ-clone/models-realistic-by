@@ -468,6 +468,96 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Confident Scholar Textured",
+   "author": "Bo yu",
+   "url": "https://sketchfab.com/3d-models/confident-scholar-textured-ee158ad29b7f44dd941429112efd0749",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Rolled Parchment",
+   "author": "SM5 by Heledahn",
+   "url": "https://sketchfab.com/3d-models/rolled-parchment-90df513fa91e42d8a2c56801ddac97fd",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Scientist character",
+   "author": "honky",
+   "url": "https://sketchfab.com/3d-models/scientist-character-c08ffddf36ea435e898f6493583aad59",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Hammer",
+   "author": "Mostafa",
+   "url": "https://sketchfab.com/3d-models/hammer-8ed38a92668a425eb16da938622d9ace",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "GART120 Character Oli the Trader Textured",
+   "author": "Finn Swift",
+   "url": "https://sketchfab.com/3d-models/gart120-character-oli-the-trader-textured-62ea55774f45411aa0de6f563b88b5ec",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Money Bag",
+   "author": "Mikołaj Michalak (Nillusion)",
+   "url": "https://sketchfab.com/3d-models/money-bag-68d504f9081948a196f8f6289359c5f8",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Medieval Man",
+   "author": "Lukas Hahn 3D",
+   "url": "https://sketchfab.com/3d-models/medieval-man-e9bccd39a35047a196b7e1e97163ba75",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Lute",
+   "author": "andreapena",
+   "url": "https://sketchfab.com/3d-models/lute-35e718ca75094c82aa9e9d491ff77fdf",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Hussar - rigged for UE4/5 - free download",
+   "author": "Andy Woodhead",
+   "url": "https://sketchfab.com/3d-models/hussar-rigged-for-ue45-free-download-aa5a353357974d2dbd4b18d34ec9a7bc",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  },
+  {
+   "work": "Tall Banner Spear",
+   "author": "KThies",
+   "url": "https://sketchfab.com/3d-models/tall-banner-spear-3c9ef11360184f3286848446f90c2e42",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -1547,6 +1637,156 @@
      "idle": "idle"
     }
    }
+  },
+  "great-scientist": {
+   "file": "models/great-scientist.glb",
+   "sha256": "8542f818e601bf7def01161f0a287505bf97b16e8b2240ccc8553793e1e11046",
+   "extent": {
+    "across": [
+     -0.351,
+     0.351
+    ],
+    "along": [
+     -0.363,
+     0.363
+    ],
+    "height": 1.8
+   },
+   "triangles": 1950,
+   "from": [
+    "https://sketchfab.com/3d-models/confident-scholar-textured-ee158ad29b7f44dd941429112efd0749",
+    "https://sketchfab.com/3d-models/rolled-parchment-90df513fa91e42d8a2c56801ddac97fd"
+   ],
+   "made": "rewrapped and simplified; a rolled parchment put in his right hand; the owner's colour on the gold of his robe; posed, his hands curled, the right a fist round the parchment, the left at his side",
+   "rigged": {
+    "file": "models/rigged/great-scientist.glb",
+    "sha256": "4343133c43bd9f71c9678ed963d46cc0e24c883d8c6670b3f660db76309dda21",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
+    }
+   }
+  },
+  "great-engineer": {
+   "file": "models/great-engineer.glb",
+   "sha256": "6406979ba8eb47749434a53e83e3319b51bf4644e2eb323e434c0e59feadaf06",
+   "extent": {
+    "across": [
+     -0.307,
+     0.296
+    ],
+    "along": [
+     -0.263,
+     0.337
+    ],
+    "height": 1.8
+   },
+   "triangles": 1945,
+   "from": [
+    "https://sketchfab.com/3d-models/scientist-character-c08ffddf36ea435e898f6493583aad59",
+    "https://sketchfab.com/3d-models/hammer-8ed38a92668a425eb16da938622d9ace"
+   ],
+   "made": "rewrapped and simplified; a hammer put in his right hand; the owner's colour on the coat; posed, his hands curled, the right a fist round the hammer, the left at his side",
+   "rigged": {
+    "file": "models/rigged/great-engineer.glb",
+    "sha256": "6844c25785023811df0785ca39f4b0dfcedd844b13c88424fe773ff2df011782",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
+    }
+   }
+  },
+  "great-merchant": {
+   "file": "models/great-merchant.glb",
+   "sha256": "da38ed3ab3a394e7ba3aad0d6f01e2895a24fb008a040b16064c2565d5a7a9e3",
+   "extent": {
+    "across": [
+     -0.362,
+     0.362
+    ],
+    "along": [
+     -0.297,
+     0.493
+    ],
+    "height": 2.075
+   },
+   "triangles": 1997,
+   "from": [
+    "https://sketchfab.com/3d-models/gart120-character-oli-the-trader-textured-62ea55774f45411aa0de6f563b88b5ec",
+    "https://sketchfab.com/3d-models/money-bag-68d504f9081948a196f8f6289359c5f8"
+   ],
+   "made": "rewrapped and simplified; the glass of his goggles dropped; a money bag put in his right hand; the owner's colour on the coat; posed, his hands curled, the right a fist round the bag's neck, the left at his side",
+   "rigged": {
+    "file": "models/rigged/great-merchant.glb",
+    "sha256": "43e600e431212477543c2c8be58a9dc9ecf1af1501d1e57d40e21b586d43c6f5",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
+    }
+   }
+  },
+  "great-artist": {
+   "file": "models/great-artist.glb",
+   "sha256": "65cd4ee31eeec90ffa271a7c3225c35cdaa9ea2de5f493f6a6420285055e3411",
+   "extent": {
+    "across": [
+     -0.317,
+     0.317
+    ],
+    "along": [
+     -0.312,
+     0.315
+    ],
+    "height": 1.811
+   },
+   "triangles": 1998,
+   "from": [
+    "https://sketchfab.com/3d-models/medieval-man-e9bccd39a35047a196b7e1e97163ba75",
+    "https://sketchfab.com/3d-models/lute-35e718ca75094c82aa9e9d491ff77fdf"
+   ],
+   "made": "rewrapped and simplified; a lute put in his right hand; the owner's colour on the red of his clothes; posed, standing, his hands curled, the right a fist round the lute's neck, the left at his side",
+   "rigged": {
+    "file": "models/rigged/great-artist.glb",
+    "sha256": "cd3d95058743189303cbf15c4f6457944bf3dca0ac1732b3f4966532ad17396b",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
+    }
+   }
+  },
+  "great-general": {
+   "file": "models/great-general.glb",
+   "sha256": "ee0c8d272e206af714a61de257d167c2dc13b1015b887b10a40b148034ddf849",
+   "extent": {
+    "across": [
+     -0.507,
+     0.377
+    ],
+    "along": [
+     -0.411,
+     0.514
+    ],
+    "height": 2.559
+   },
+   "triangles": 1990,
+   "from": [
+    "https://sketchfab.com/3d-models/hussar-rigged-for-ue45-free-download-aa5a353357974d2dbd4b18d34ec9a7bc",
+    "https://sketchfab.com/3d-models/tall-banner-spear-3c9ef11360184f3286848446f90c2e42"
+   ],
+   "made": "rewrapped and simplified; a lance with a pennant hanging along it put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
+   "rigged": {
+    "file": "models/rigged/great-general.glb",
+    "sha256": "cf0936d708120730d1a9e15367e52a80e64fb71d885eb33705884e815dc22ca7",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
+    }
+   }
   }
  },
  "names": {
@@ -1573,7 +1813,12 @@
    "MissileCruiser": "missile-cruiser",
    "Battleship": "battleship",
    "Submarine": "submarine",
-   "Carrier": "carrier"
+   "Carrier": "carrier",
+   "GreatScientist": "great-scientist",
+   "GreatEngineer": "great-engineer",
+   "GreatMerchant": "great-merchant",
+   "GreatArtist": "great-artist",
+   "GreatGeneral": "great-general"
   },
   "special": {
    "Ivory": "elephant",

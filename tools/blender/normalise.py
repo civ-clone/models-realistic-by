@@ -4,16 +4,18 @@ their hierarchy, skeleton and animations under a root node; "pose" freezes a rig
 
 Args (after --): STAGE.json OUTDIR [key ...]
 Each stage entry: src, measure ("height" or "along"), size (metres), turn (degrees about up, counter-clockwise from
-above), optional mirror (true: its left and right swapped, across x, before it's turned, so a turn turns the mirrored
-figure; for a figure made the wrong way round; not with keep), draught (metres: its origin at the waterline, this far
-above its lowest point, as a ship floats), centre (true: its origin at its middle, as a fish swims, rather than on the
+above), optional tilt (degrees about the across axis, before it's turned and measured, positive turning what was up
+towards its front: 90 stands up a figure whose skin binds it lying on its back, its head where its back should be),
+optional mirror (true: its left and right swapped, across x, before it's turned, so a turn turns the mirrored figure;
+for a figure made the wrong way round; not with keep), draught (metres: its origin at the waterline, this far above
+its lowest point, as a ship floats), centre (true: its origin at its middle, as a fish swims, rather than on the
 ground), tint (a list of changes to its texture's colour, each a turn of hue `h` in degrees and factors `s` and `v` of
 saturation and value, made to the texels of the faces whose middles are in one of its `within` boxes, in metres in the
-file's axes as it's staged, or to all of them; not with keep), keep (bool), pose ([action name, frame]), out (file name,
-default <key>.glb), clip (a share of its height, over 0 and under 1: all of it below that height above its lowest point,
-as it's turned, cut away before it's measured, so a building on a hill or slab stands cut flat at its walls' foot; not
-with keep, matrix, draught or centre), and matrix (4x4, in Blender's axes): the staging to use as it is instead of the
-one its own box gives, as split.py hands on for a body whose piece reached past it.
+file's axes as it's staged, or to all of them; not with keep), keep (bool), pose ([action name, frame]), out (file
+name, default <key>.glb), clip (a share of its height, over 0 and under 1: all of it below that height above its
+lowest point, as it's turned, cut away before it's measured, so a building on a hill or slab stands cut flat at its
+walls' foot; not with keep, matrix, draught or centre), and matrix (4x4, in Blender's axes): the staging to use as it
+is instead of the one its own box gives, as split.py hands on for a body whose piece reached past it.
 Writes OUTDIR/<out> and OUTDIR/<key>.json (extent in glTF axes, triangles, sha256, and the staging matrix it used, for
 build.py to stage the model's source the same way where it keeps its skeleton and clips)."""
 import bpy, sys, os, json, math, hashlib, mathutils
@@ -162,8 +164,9 @@ for key, v in stage.items():
         meshes = [target]
 
     if v.get("clip"):  # cut flat: all below this share of its height cut away, before it's measured
-        if v.get("keep") or v.get("matrix") or "draught" in v or v.get("centre"):
-            raise RuntimeError("Error: clip isn't for a model that keeps its hierarchy, is staged by matrix, or floats")
+        if v.get("keep") or v.get("matrix") or "draught" in v or v.get("centre") or v.get("tilt"):
+            raise RuntimeError("Error: clip isn't for a model that keeps its hierarchy, is staged by matrix, floats or "
+                               "is tilted")
         import bmesh
         zs = [p.z for p in world_points(meshes)]
         z = min(zs) + float(v["clip"]) * (max(zs) - min(zs))
@@ -178,6 +181,10 @@ for key, v in stage.items():
     mn = mathutils.Vector([min(p[i] for p in pts) for i in range(3)]); mx = mathutils.Vector([max(p[i] for p in pts) for i in range(3)])
     centre = mathutils.Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
     turn = mathutils.Matrix.Rotation(math.radians(v.get("turn", 0)), 4, "Z")
+    if v.get("tilt"):  # tipped about the across axis first (Blender's -Y is its front: +tilt turns +Z towards it)
+        if v.get("keep"):
+            raise RuntimeError("Error: a model that keeps its hierarchy can't be tilted")
+        turn = turn @ mathutils.Matrix.Rotation(math.radians(v["tilt"]), 4, "X")
     if v.get("mirror") and v.get("keep"):
         raise RuntimeError("Error: a model that keeps its hierarchy can't be mirrored (its root would be scaled by -1)")
     if v.get("mirror"):  # its left and right swapped, across its middle, before it's turned

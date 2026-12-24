@@ -12,15 +12,17 @@ same licence.
 I made these changes, which are under the same licence:
 - **Fewer triangles:** each is cut down, part by part or wrapped in one new surface, to no more than `roster.json`
   says, and its colour baked into one texture. Parts the roster names are left out first (the Fighter's markings, the
-  Artillery's second gun).
+  Artillery's second gun, the Great Merchant's goggle glass).
 - **Placing:** each is turned to face `+z`, sized in metres, and stood on the ground or floated at its waterline (the
-  ships and the blue whale). The Diplomat stands as his idle animation's first frame has him.
-- **Assembly:** the Diplomat's top hat, the Paratroopers' parachute, the Fanatics' torch and the Missionary's walking
-  stick are each put with the model they go with.
+  ships and the blue whale). The Diplomat stands as his idle animation's first frame has him. The Great General, whose
+  skin binds him lying on his back, is stood up.
+- **Assembly:** the Diplomat's top hat, the Paratroopers' parachute, the Fanatics' torch, the Missionary's walking
+  stick, and the Great people's parchment, hammer, money bag, lute and lance are each put with the model they go with.
 - **The owner's colour:** on each unit in the manifest, the faces that take their owner's colour, as `roster.json`
   says, are a primitive of their own, with a PNG of their own whose alpha is 0 where the colour goes.
-- **Poses:** the Fanatics and the Missionary are posed holding their torch or stick upright, and the Great Prophet
-  with his arms at his sides, not with their arms held out as they were made.
+- **Poses:** the Fanatics and the Missionary are posed holding their torch or stick upright, the Great people holding
+  what they carry, and the Great Prophet with his arms at his sides, not with their arms held out or at their sides as
+  they were made (the Great Artist stands, where he was made mid-stride).
 - **Format:** each is a glTF binary with JPEG textures (and that PNG), carrying its credits in `asset.copyright` and
   `asset.extras`.
 

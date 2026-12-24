@@ -114,7 +114,8 @@ import imgsize  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 problems = []
 
-# The engine's unit types, by their class names (Civilization and Civilization II, and the Religion plugin's).
+# The engine's unit types, by their class names (Civilization and Civilization II, the Religion plugin's and the Great
+#  people add-on's).
 UNITS = {
     'Artillery', 'Battleship', 'Bomber', 'Cannon', 'Caravan', 'Carrier', 'Catapult', 'Chariot', 'Cruiser', 'Diplomat',
     'Fighter', 'Frigate', 'Horseman', 'Ironclad', 'Knight', 'MechanizedInfantry', 'Musketman', 'Nuclear', 'Rifleman',
@@ -123,6 +124,7 @@ UNITS = {
     'Explorer', 'Fanatic', 'Freight', 'Galleon', 'Helicopter', 'Howitzer', 'Marine', 'MissileCruiser', 'Paratrooper',
     'Partisan', 'Pikeman', 'Spy', 'StealthBomber', 'StealthFighter',
     'Missionary', 'GreatProphet',
+    'GreatScientist', 'GreatEngineer', 'GreatMerchant', 'GreatArtist', 'GreatGeneral',
 }
 # The specials civ.one's 3D map draws (web-renderer's models-builtin/specials.ts), by the engine's names for them. A
 #  set names one as a feature (`Horse`) or as that feature on a terrain of its own (`Tundra:Game`, the terrain's name
@@ -162,7 +164,7 @@ MEMBER_NAME = re.compile(r'^[a-z][a-z0-9]*$')
 EXTRA = {'source', 'drop', 'split', 'cut', 'stage', 'prop', 'owner', 'stance', 'made'}
 SPLIT = {'chains', 'drop', 'keep', 'depth', 'mirror'}
 CUT = {'mode', 'tris', 'texture', 'depth', 'solidify', 'close', 'trim', 'islands'}
-STAGE = {'measure', 'size', 'turn', 'mirror', 'draught', 'centre', 'tint', 'pose', 'keep', 'clip'}
+STAGE = {'measure', 'size', 'turn', 'tilt', 'mirror', 'draught', 'centre', 'tint', 'pose', 'keep', 'clip'}
 TINT = {'within', 'h', 's', 'v'}
 PROP = {'mode', 'source', 'options', 'cut'}
 OWNER = {'part', 'colours', 'within', 'without', 'sides', 'cut', 'share', 'smooth', 'light'}
@@ -727,6 +729,8 @@ def check_build_entry(where, e, allowed, sources, member=False):
             problem(f'{where}.stage: needs measure (height or along) and a size over 0')
         if not number(st.get('turn', 0)) or ('draught' in st and not number(st['draught'], 0)):
             problem(f'{where}.stage: turn and draught should be numbers (draught over 0)')
+        if 'tilt' in st and (not number(st['tilt']) or st.get('keep') or 'clip' in st):
+            problem(f'{where}.stage: tilt should be a number, and not for a model that keeps its hierarchy or is clipped')
         if not isinstance(st.get('mirror', False), bool) or (st.get('mirror') and st.get('keep')):
             problem(f'{where}.stage: mirror should be true or false, and not for a model that keeps its hierarchy')
         if not isinstance(st.get('centre', False), bool) or (st.get('centre') and 'draught' in st):
@@ -758,7 +762,7 @@ def check_build_entry(where, e, allowed, sources, member=False):
         if not isinstance(opts, dict):
             problem(f'{where}.prop: options should be an object')
             opts = {}
-        for k in ('top', 'ground', 'roll', 'end'):
+        for k in ('top', 'ground', 'roll', 'end', 'shaft', 'hang'):
             if k in opts and 'posed' not in opts:
                 problem(f'{where}.prop: {k} is only for a prop that is posed (with posed)')
         if 'top' in opts and not finite_vec(opts['top'], 3):
@@ -769,6 +773,10 @@ def check_build_entry(where, e, allowed, sources, member=False):
             problem(f'{where}.prop: end should be narrow or wide')
         if 'ground' in opts and (type(opts['ground']) is not int or opts['ground'] != 1):
             problem(f'{where}.prop: ground should be 1')
+        if 'shaft' in opts and (type(opts['shaft']) is not int or opts['shaft'] != 1):
+            problem(f'{where}.prop: shaft should be 1')
+        if 'hang' in opts and (not number(opts['hang'], 0) or opts['hang'] >= 0.5 or opts.get('shaft') != 1):
+            problem(f'{where}.prop: hang should be a share of its length over 0 and under 0.5, with shaft')
         if 'top' in opts and 'end' in opts:
             problem(f'{where}.prop: top or end names its top, not both')
         if 'posed' in opts and not number(opts.get('height'), 0):

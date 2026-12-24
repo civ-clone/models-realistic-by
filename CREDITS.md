@@ -53,5 +53,15 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Coal" by EDUROCK – EDUCATIONAL VIRTUAL ROCK COLLECTION (https://sketchfab.com/3d-models/coal-c8d2447cc0ed4539aa13dc633596f387), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Date Palm" by evolveduk (https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Oil Pumpjack - Animated" by Felnev (https://sketchfab.com/3d-models/oil-pumpjack-animated-7c5fdd845bf54d3e80d954bd4b08c5b5), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Confident Scholar Textured" by Bo yu (https://sketchfab.com/3d-models/confident-scholar-textured-ee158ad29b7f44dd941429112efd0749), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Rolled Parchment" by SM5 by Heledahn (https://sketchfab.com/3d-models/rolled-parchment-90df513fa91e42d8a2c56801ddac97fd), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Scientist character" by honky (https://sketchfab.com/3d-models/scientist-character-c08ffddf36ea435e898f6493583aad59), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Hammer" by Mostafa (https://sketchfab.com/3d-models/hammer-8ed38a92668a425eb16da938622d9ace), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "GART120 Character Oli the Trader Textured" by Finn Swift (https://sketchfab.com/3d-models/gart120-character-oli-the-trader-textured-62ea55774f45411aa0de6f563b88b5ec), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Money Bag" by Mikołaj Michalak (Nillusion) (https://sketchfab.com/3d-models/money-bag-68d504f9081948a196f8f6289359c5f8), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Medieval Man" by Lukas Hahn 3D (https://sketchfab.com/3d-models/medieval-man-e9bccd39a35047a196b7e1e97163ba75), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Lute" by andreapena (https://sketchfab.com/3d-models/lute-35e718ca75094c82aa9e9d491ff77fdf), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Hussar - rigged for UE4/5 - free download" by Andy Woodhead (https://sketchfab.com/3d-models/hussar-rigged-for-ue45-free-download-aa5a353357974d2dbd4b18d34ec9a7bc), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Tall Banner Spear" by KThies (https://sketchfab.com/3d-models/tall-banner-spear-3c9ef11360184f3286848446f90c2e42), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Each model's own credit is also in its file's `asset.extras`.

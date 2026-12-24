@@ -11,7 +11,13 @@ MODE hand: prop upright in the figure's right hand (its -X side). Options: heigh
   across the palm on the axis the fingers curl round, its top the end that, posed, points nearer that way (the
   stance's own turn of the hand points it; `roll` then turns it from the least turn onto that axis); with ground=1 its
   grip is where its foot, so posed, rests 5 mm above the body's lowest point (as the figure stands, so the stance
-  mustn't move the legs, which would stand him higher or lower).
+  mustn't move the legs, which would stand him higher or lower); with shaft=1 (a lance whose pennant reaches out to one
+  side) its length is its box's longest side, as its file has it, rather than the way its points spread most, and it's
+  held on the middle of the box of its points in its lowest third (from its foot) rather than of its whole box; and
+  with it, hang (a share of its length) hangs a pennant limp down along the shaft: at the heights of what reaches
+  farther than that from the shaft (the spearhead above left alone), each point outside the shaft falls by HANG_DOWN
+  of how far out it was and keeps only HANG_OUT of that distance, so the hoist stays tied on and the fly hangs down
+  close beside the shaft.
 MODE chute: prop centred above the figure. Options: width (prop's widest horizontal size, m), bottom (height of the
   prop's lowest point, m).
 MODE hat: prop on the head. Options: width (brim width, m), sink (how far down over the head, m).
@@ -19,6 +25,9 @@ MODE bonehat: as hat, but BASE is rigged and the hat is parented to bone=NAME, p
 PROP may be .glb or .fbx (FBX read as data). Output keeps BASE's skeleton and animations in bonehat mode; otherwise all
 meshes are joined into one. Prints placement for the record."""
 import bpy, sys, os, math, json, mathutils, tempfile
+
+HANG_DOWN = 0.6  # hang: how far down a pennant's points fall, as a share of how far out from the shaft they were
+HANG_OUT = 0.15  # and how far out from the shaft they stay, as a share of that
 
 a = sys.argv[sys.argv.index("--") + 1:]
 mode, base, prop, out = a[:4]
@@ -181,6 +190,10 @@ if mode == "hand" and opt.get("posed"):
     e1 = mathutils.Vector((0.3, 1, 0.2)).normalized()
     for _ in range(100):
         e1 = (cov @ e1).normalized()
+    if opt.get("shaft") == "1":  # a shaft with something reaching out to one side, which would tip the way its points
+        #  spread most off it: its length is its box's longest side, as its file has it
+        ext = [max(v[i] for v in vs) - min(v[i] for v in vs) for i in range(3)]
+        e1 = mathutils.Vector([float(i == ext.index(max(ext))) for i in range(3)])
     t1 = [(v - c).dot(e1) for v in vs]; lo_, hi_ = min(t1), max(t1)
     def spread(sel):
         return sum(((v - c) - e1 * (v - c).dot(e1)).length for v in sel) / max(1, len(sel))
@@ -207,6 +220,29 @@ if mode == "hand" and opt.get("posed"):
     roll = mathutils.Matrix.Rotation(math.radians(float(opt.get("roll", 0))), 3, "Y")
     canon = [roll @ (B @ (v - c)) for v in vs]
     lo_y, hi_y = min(v.y for v in canon), max(v.y for v in canon)
+    if opt.get("hang"):  # a shaft's pennant hung limp along it, rather than flying out from it (see the docstring)
+        t = float(opt["hang"]) * (hi_y - lo_y)
+        low3 = [v for v in canon if v.y < lo_y + (hi_y - lo_y) / 3]
+        ax = [(min(v[i] for v in low3) + max(v[i] for v in low3)) / 2 for i in (0, 2)]
+        r0 = max(math.hypot(v.x - ax[0], v.z - ax[1]) for v in low3)  # the shaft's own radius
+        far = [v.y for v in canon if math.hypot(v.x - ax[0], v.z - ax[1]) > t]
+        if not far:
+            raise RuntimeError("Error: hang: nothing reaches that far from the shaft")
+        band = (min(far) - t, max(far) + t)  # the pennant's heights, the spearhead above them left alone
+        back = (roll @ B).transposed()
+        for k, v in enumerate(canon):
+            dx, dz = v.x - ax[0], v.z - ax[1]; d = math.hypot(dx, dz)
+            if d <= r0 or not band[0] <= v.y <= band[1]:
+                continue
+            off = r0 + (d - r0) * HANG_OUT  # how far out it was, mostly turned into how far down
+            nv = mathutils.Vector((ax[0] + dx / d * off, v.y - (d - r0) * HANG_DOWN, ax[1] + dz / d * off))
+            canon[k] = nv
+            P.data.vertices[k].co = G.inverted().to_3x3() @ (back @ nv + c)
+        P.data.update()
+        if P.data.has_custom_normals:  # normals from the faces as they now are
+            bpy.context.view_layer.objects.active = P
+            bpy.ops.mesh.customdata_custom_splitnormals_clear()
+        lo_y, hi_y = min(v.y for v in canon), max(v.y for v in canon)
     s = float(opt["height"]) / (hi_y - lo_y)
     # the hand's turn once posed, from the stance (as stance.py turns a piece held whole on hand.R)
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -231,10 +267,14 @@ if mode == "hand" and opt.get("posed"):
         hand = G.inverted() @ mathutils.Vector(fist["centre"].tolist())
     hand_g = G @ hand
     posed_hand = Rh @ (hand_g - mathutils.Vector(J["wrist.R"].tolist())) + mathutils.Vector(moved["hand.R"].tolist())
+    canon_mid = [(min(v[i] for v in canon) + max(v[i] for v in canon)) / 2 for i in (0, 2)]
+    if opt.get("shaft") == "1":  # held on its shaft: the middle of the box of its points in its lowest third (from its
+        #  foot), not of its whole box, which a pennant reaching out to one side higher up would put off the shaft
+        low3 = [v for v in canon if v.y < lo_y + (hi_y - lo_y) / 3]
+        canon_mid = [(min(v[i] for v in low3) + max(v[i] for v in low3)) / 2 for i in (0, 2)]
     if opt.get("ground") == "1":
         foot_gap = 0.005  # its lowest point just off the ground, so the figure is still stood on its own feet
-        a0 = mathutils.Vector(((min(v.x for v in canon) + max(v.x for v in canon)) / 2, lo_y,
-                               (min(v.z for v in canon) + max(v.z for v in canon)) / 2))
+        a0 = mathutils.Vector((canon_mid[0], lo_y, canon_mid[1]))
         low = min((F @ (cv - a0)).y for cv in canon)  # the lowest point, held by its foot's end and turned
         ground = bmn.z  # the body's own lowest point: the original it was split from may have reached lower
         grip = (posed_hand.y - ground - foot_gap + s * low) / (s * (hi_y - lo_y) * want.y)
@@ -243,7 +283,6 @@ if mode == "hand" and opt.get("posed"):
     else:
         grip = float(opt.get("grip", 0.4))
     anchor = mathutils.Vector((0, lo_y + grip * (hi_y - lo_y), 0))
-    canon_mid = [(min(v[i] for v in canon) + max(v[i] for v in canon)) / 2 for i in (0, 2)]
     anchor.x, anchor.z = canon_mid
     # one matrix, so the transform also turns the prop's normals
     G3 = G.to_3x3(); Gi3 = G3.inverted()

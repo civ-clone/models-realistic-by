@@ -122,6 +122,9 @@ mn, mx = V.min(0), V.max(0)
 c = np.array([(mn[0] + mx[0]) / 2, (mn[1] + mx[1]) / 2, mn[2]])
 t = math.radians(stage.get('turn', 0))
 R = np.array([[math.cos(t), -math.sin(t), 0], [math.sin(t), math.cos(t), 0], [0, 0, 1]])
+if stage.get('tilt'):  # tipped about the across axis before it's turned, as normalise.py does
+    a = math.radians(stage['tilt'])
+    R = R @ np.array([[1, 0, 0], [0, math.cos(a), -math.sin(a)], [0, math.sin(a), math.cos(a)]])
 if stage.get('mirror'):  # its left and right swapped before it's turned, as normalise.py does
     R = R @ np.diag([-1.0, 1.0, 1.0])
 P1 = (V - c) @ R.T
