@@ -597,6 +597,116 @@
       },
       "file": "Sketchfab's download of it as a GLB, its textures at 1k",
       "sha256": "0e7b711aa530489a3ae580f2bcd43843ca95abf11668041874708a6dedc9b8d6"
+    },
+    "boyu-scholar": {
+      "work": "Confident Scholar Textured",
+      "author": "Bo yu",
+      "url": "https://sketchfab.com/3d-models/confident-scholar-textured-ee158ad29b7f44dd941429112efd0749",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-061/ee158ad29b7f44dd941429112efd0749.glb",
+      "sha256": "0d1f9cabf0f960c9e0970a155c91a2a88064d160c199544268f7e481d018150b"
+    },
+    "honky-scientist": {
+      "work": "Scientist character",
+      "author": "honky",
+      "url": "https://sketchfab.com/3d-models/scientist-character-c08ffddf36ea435e898f6493583aad59",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-011/c08ffddf36ea435e898f6493583aad59.glb",
+      "sha256": "12984c64a9cc9da38d512adf9dfc2fe237bf2425ee471aed818da0ccf32ef311"
+    },
+    "finn-swift-trader": {
+      "work": "GART120 Character Oli the Trader Textured",
+      "author": "Finn Swift",
+      "url": "https://sketchfab.com/3d-models/gart120-character-oli-the-trader-textured-62ea55774f45411aa0de6f563b88b5ec",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-087/62ea55774f45411aa0de6f563b88b5ec.glb",
+      "sha256": "190a6fe1f176320f8a3addc70bc819f05aef819d3b18375c431345a75505211a"
+    },
+    "lukashahn-medieval-man": {
+      "work": "Medieval Man",
+      "author": "Lukas Hahn 3D",
+      "url": "https://sketchfab.com/3d-models/medieval-man-e9bccd39a35047a196b7e1e97163ba75",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-072/e9bccd39a35047a196b7e1e97163ba75.glb",
+      "sha256": "9eed5b3ae3824d30df89b921bf5f5d0974124149bf51d99de663978c9d125b5d"
+    },
+    "woodhead-hussar": {
+      "work": "Hussar - rigged for UE4/5 - free download",
+      "author": "Andy Woodhead",
+      "url": "https://sketchfab.com/3d-models/hussar-rigged-for-ue45-free-download-aa5a353357974d2dbd4b18d34ec9a7bc",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-046/aa5a353357974d2dbd4b18d34ec9a7bc.glb",
+      "sha256": "713291b081daeac955460aa35777553350e930f0d1417d817358e55fe2b99f27"
+    },
+    "sm5-rolled-parchment": {
+      "work": "Rolled Parchment",
+      "author": "SM5 by Heledahn",
+      "url": "https://sketchfab.com/3d-models/rolled-parchment-90df513fa91e42d8a2c56801ddac97fd",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/90df513fa91e42d8a2c56801ddac97fd.glb",
+      "sha256": "c612b47596947d816f88732be4ca6cd9af414a557468c6115c0f5bc0b703e70c"
+    },
+    "mostafa-hammer": {
+      "work": "Hammer",
+      "author": "Mostafa",
+      "url": "https://sketchfab.com/3d-models/hammer-8ed38a92668a425eb16da938622d9ace",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-035/8ed38a92668a425eb16da938622d9ace.glb",
+      "sha256": "5ef8b3cd090355eabcd7386970cbbf9d1ae3ab6b5b068935060dc05292f6c607"
+    },
+    "michalak-money-bag": {
+      "work": "Money Bag",
+      "author": "Mikołaj Michalak (Nillusion)",
+      "url": "https://sketchfab.com/3d-models/money-bag-68d504f9081948a196f8f6289359c5f8",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-019/68d504f9081948a196f8f6289359c5f8.glb",
+      "sha256": "d058838c5255b4114ba4eb042d673726e77dd321c3ac9e405dca9e1dccd2dc93"
+    },
+    "andreapena-lute": {
+      "work": "Lute",
+      "author": "andreapena",
+      "url": "https://sketchfab.com/3d-models/lute-35e718ca75094c82aa9e9d491ff77fdf",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-080/35e718ca75094c82aa9e9d491ff77fdf.glb",
+      "sha256": "7c4dcd37cb7c4d3a68c8372315d5fe092f6e0a05fe40d6a9915f4e98fb396e21"
+    },
+    "kthies-banner-spear": {
+      "work": "Tall Banner Spear",
+      "author": "KThies",
+      "url": "https://sketchfab.com/3d-models/tall-banner-spear-3c9ef11360184f3286848446f90c2e42",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "file": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-073/3c9ef11360184f3286848446f90c2e42.glb",
+      "sha256": "4135edb6f6d1e02146f3c644743684f8feb2f13e0fc1787b371868cde55b5d60"
     }
   },
   "models": {
@@ -7308,6 +7418,5888 @@
           5,
           129
         ]
+      }
+    },
+    "great-scientist": {
+      "units": [
+        "GreatScientist"
+      ],
+      "source": "boyu-scholar",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 1800,
+        "texture": 256,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "height",
+        "size": 1.8,
+        "turn": 180
+      },
+      "prop": {
+        "mode": "hand",
+        "source": "sm5-rolled-parchment",
+        "options": {
+          "height": 0.32,
+          "posed": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "grip": 0.5,
+          "tris": 150
+        }
+      },
+      "owner": {
+        "colours": [
+          {
+            "h": [
+              30,
+              62
+            ],
+            "s": [
+              0.35,
+              1.0
+            ],
+            "v": [
+              0.25,
+              1.0
+            ]
+          }
+        ],
+        "within": [
+          {
+            "x": [
+              -0.3,
+              0.3
+            ],
+            "y": [
+              0.1,
+              1.45
+            ]
+          }
+        ]
+      },
+      "stance": {
+        "joints": {
+          "pelvis": [
+            0.0,
+            0.954,
+            0.005
+          ],
+          "chest": [
+            0.0,
+            1.296,
+            0.002
+          ],
+          "neck": [
+            0.0,
+            1.494,
+            -0.011
+          ],
+          "head": [
+            0.0,
+            1.557,
+            0.019
+          ],
+          "top": [
+            0.0,
+            1.8,
+            0.019
+          ],
+          "shoulder.L": [
+            0.189,
+            1.458,
+            0.002
+          ],
+          "elbow.L": [
+            0.354,
+            1.211,
+            0.024
+          ],
+          "wrist.L": [
+            0.488,
+            1.011,
+            0.041
+          ],
+          "hand.L": [
+            0.583,
+            0.87,
+            0.054
+          ],
+          "hip.L": [
+            0.099,
+            0.9,
+            0.005
+          ],
+          "knee.L": [
+            0.138,
+            0.504,
+            0.015
+          ],
+          "ankle.L": [
+            0.138,
+            0.09,
+            -0.025
+          ],
+          "toe.L": [
+            0.138,
+            0.02,
+            0.12
+          ],
+          "shoulder.R": [
+            -0.189,
+            1.458,
+            0.002
+          ],
+          "elbow.R": [
+            -0.354,
+            1.211,
+            0.023
+          ],
+          "wrist.R": [
+            -0.488,
+            1.012,
+            0.041
+          ],
+          "hand.R": [
+            -0.583,
+            0.871,
+            0.053
+          ],
+          "hip.R": [
+            -0.099,
+            0.9,
+            0.005
+          ],
+          "knee.R": [
+            -0.133,
+            0.504,
+            0.015
+          ],
+          "ankle.R": [
+            -0.133,
+            0.09,
+            -0.025
+          ],
+          "toe.R": [
+            -0.133,
+            0.02,
+            0.12
+          ]
+        },
+        "aim": {
+          "upper_arm.L": [
+            0.34,
+            -1,
+            0.06
+          ],
+          "forearm.L": [
+            0.187,
+            -1,
+            0.25
+          ],
+          "upper_arm.R": [
+            -0.22,
+            -1,
+            0.22
+          ],
+          "forearm.R": [
+            -0.12,
+            -0.6,
+            1
+          ],
+          "hand.R": [
+            -0.12,
+            -0.15,
+            1.0
+          ]
+        },
+        "twist": {
+          "hand.R": 18.0
+        },
+        "whole": [
+          {
+            "part": 2,
+            "bone": "hand.R"
+          }
+        ],
+        "fingers": {
+          "R": {
+            "palm": [
+              0.65,
+              -0.75,
+              0.14
+            ],
+            "knuckles": 0.5,
+            "radius": 0.045,
+            "curl": 180.0,
+            "together": 0.9,
+            "grip": 0.021
+          }
+        }
+      },
+      "budget": 2000,
+      "made": "rewrapped and simplified; a rolled parchment put in his right hand; the owner's colour on the gold of his robe; posed, his hands curled, the right a fist round the parchment, the left at his side",
+      "rig": {
+        "prop": {
+          "part": 2,
+          "bone": "hand.R"
+        },
+        "clips": {
+          "idle": {
+            "length": 3,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 1.1,
+                "aim": {
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.17
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.1
+                  ],
+                  "upper_arm.R": [
+                    -0.24,
+                    -1,
+                    0.25
+                  ]
+                },
+                "twist": {
+                  "head": 9
+                },
+                "hips": [
+                  0.025,
+                  -0.006,
+                  0
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 2.1,
+                "aim": {
+                  "spine": [
+                    -0.09,
+                    1,
+                    -0.05
+                  ],
+                  "chest": [
+                    0.03,
+                    1,
+                    -0.1
+                  ]
+                },
+                "twist": {
+                  "head": -7
+                },
+                "hips": [
+                  -0.02,
+                  -0.004,
+                  0.005
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.1,
+              "neck": 0.2,
+              "head": 0.25,
+              "upper_arm.L": 0.15,
+              "forearm.L": 0.25
+            }
+          },
+          "move": {
+            "length": 1,
+            "keys": [
+              {
+                "at": 0,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.L": [
+                    0.35,
+                    -1,
+                    0.02
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    -1,
+                    0.2
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": 6
+                }
+              },
+              {
+                "at": 0.25,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.L": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.L": [
+                    0.34,
+                    -1,
+                    0.34
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                }
+              },
+              {
+                "at": 0.5,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.3,
+                    -1,
+                    0.32
+                  ],
+                  "forearm.L": [
+                    0.22,
+                    -0.8,
+                    0.6
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": -6
+                }
+              },
+              {
+                "at": 0.75,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.R": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.16
+                  ],
+                  "forearm.L": [
+                    0.3,
+                    -1,
+                    0.4
+                  ],
+                  "hand.L": null
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.02,
+              "neck": 0.04,
+              "head": 0.06,
+              "upper_arm.L": 0.04,
+              "forearm.L": 0.08
+            }
+          },
+          "die": {
+            "length": 1.5,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 0.166667,
+                "ease": "snap",
+                "hips": [
+                  0,
+                  -0.02,
+                  0.07
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.75
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.05
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.08
+                  ],
+                  "upper_arm.L": [
+                    0.8,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.45,
+                    0.85,
+                    -0.3
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.85,
+                    -0.25,
+                    -0.35
+                  ],
+                  "forearm.R": [
+                    -0.7,
+                    0.3,
+                    -0.2
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.25,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.1,
+                    -0.2
+                  ]
+                },
+                "twist": {
+                  "spine": 8
+                },
+                "late": {
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667,
+                  "head": 0.041667
+                }
+              },
+              {
+                "at": 0.25,
+                "hips": [
+                  -0.02,
+                  -0.1,
+                  0.05
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.1,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.65
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.3
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    -0.35
+                  ],
+                  "upper_arm.L": [
+                    0.75,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.5,
+                    0.6,
+                    -0.1
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.8,
+                    -0.4,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.6,
+                    0.1,
+                    0.1
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.15,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.05,
+                    -0.15
+                  ]
+                },
+                "twist": {
+                  "spine": 10,
+                  "hips": 6
+                }
+              },
+              {
+                "at": 0.458333,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -24
+                },
+                "hips": [
+                  -0.04,
+                  -0.2,
+                  -0.02
+                ],
+                "plant": {
+                  "L": [
+                    0.158,
+                    0.062
+                  ],
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.18,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.35
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.4
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    0.35
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.7
+                  ],
+                  "upper_arm.L": [
+                    0.65,
+                    -0.05,
+                    0.7
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    0.5,
+                    0.75
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.7,
+                    -0.1,
+                    0.6
+                  ],
+                  "forearm.R": [
+                    -0.5,
+                    0.2,
+                    0.8
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.08,
+                    -0.8,
+                    0.55
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.9,
+                    0.3
+                  ],
+                  "thigh.R": [
+                    -0.082,
+                    -0.706,
+                    0.703
+                  ],
+                  "shin.R": [
+                    -0.081,
+                    -0.833,
+                    -0.547
+                  ]
+                },
+                "twist": {
+                  "spine": 12,
+                  "hips": 14
+                }
+              },
+              {
+                "at": 0.666667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -84.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.05,
+                    1,
+                    -0.25
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.12,
+                    -0.75,
+                    0.65
+                  ],
+                  "shin.L": [
+                    0.05,
+                    -1,
+                    -0.4
+                  ],
+                  "thigh.R": [
+                    -0.1,
+                    -0.85,
+                    0.55
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    -0.5
+                  ]
+                },
+                "twist": {
+                  "hips": 12,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 10,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "neck": 0.083333,
+                  "head": 0.166667,
+                  "upper_arm.L": 0.083333,
+                  "upper_arm.R": 0.083333,
+                  "forearm.L": 0.125,
+                  "forearm.R": 0.125,
+                  "thigh.L": 0.083333,
+                  "shin.L": 0.125
+                },
+                "plant": {
+                  "R": true
+                }
+              },
+              {
+                "at": 0.875,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -87
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.24
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.09
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.09
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.12
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.12
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.17
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.18,
+                    -0.82,
+                    0.5
+                  ],
+                  "shin.L": [
+                    0.06,
+                    -1,
+                    -0.35
+                  ],
+                  "thigh.R": [
+                    -0.12,
+                    -0.95,
+                    0.3
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    0.1
+                  ]
+                },
+                "twist": {
+                  "hips": 10,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 14,
+                  "forearm.R": 72.0
+                },
+                "late": {
+                  "head": 0.041667,
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667
+                }
+              },
+              {
+                "at": 1.041667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.34,
+                    -0.9,
+                    0.12
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 8,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 20,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "thigh.L": 0.125,
+                  "shin.L": 0.166667
+                }
+              },
+              {
+                "at": 1.5,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.36,
+                    -0.92,
+                    0.08
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 7,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 22,
+                  "forearm.R": 72.0
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "great-engineer": {
+      "units": [
+        "GreatEngineer"
+      ],
+      "source": "honky-scientist",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 1800,
+        "texture": 256,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "height",
+        "size": 1.8,
+        "turn": 0
+      },
+      "prop": {
+        "mode": "hand",
+        "source": "mostafa-hammer",
+        "options": {
+          "height": 0.4,
+          "posed": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "end": "wide",
+          "grip": 0.3,
+          "tris": 150
+        }
+      },
+      "owner": {
+        "colours": [
+          {
+            "h": [
+              160,
+              205
+            ],
+            "s": [
+              0.2,
+              1.0
+            ],
+            "v": [
+              0.1,
+              0.9
+            ]
+          }
+        ],
+        "within": [
+          {
+            "y": [
+              0.45,
+              1.5
+            ]
+          }
+        ]
+      },
+      "stance": {
+        "joints": {
+          "pelvis": [
+            0.0,
+            0.95,
+            -0.01
+          ],
+          "chest": [
+            0.0,
+            1.296,
+            -0.01
+          ],
+          "neck": [
+            0.0,
+            1.494,
+            0.0
+          ],
+          "head": [
+            0.0,
+            1.557,
+            0.02
+          ],
+          "top": [
+            0.0,
+            1.8,
+            0.02
+          ],
+          "shoulder.L": [
+            0.189,
+            1.45,
+            -0.03
+          ],
+          "elbow.L": [
+            0.232,
+            1.24,
+            -0.05
+          ],
+          "wrist.L": [
+            0.243,
+            1.037,
+            -0.05
+          ],
+          "hand.L": [
+            0.232,
+            0.826,
+            -0.05
+          ],
+          "shoulder.R": [
+            -0.189,
+            1.45,
+            -0.03
+          ],
+          "elbow.R": [
+            -0.25,
+            1.24,
+            -0.05
+          ],
+          "wrist.R": [
+            -0.264,
+            1.027,
+            -0.05
+          ],
+          "hand.R": [
+            -0.253,
+            0.815,
+            -0.05
+          ],
+          "hip.L": [
+            0.099,
+            0.9,
+            -0.01
+          ],
+          "knee.L": [
+            0.146,
+            0.51,
+            0.01
+          ],
+          "ankle.L": [
+            0.146,
+            0.098,
+            -0.02
+          ],
+          "toe.L": [
+            0.146,
+            0.02,
+            0.06
+          ],
+          "hip.R": [
+            -0.099,
+            0.9,
+            -0.01
+          ],
+          "knee.R": [
+            -0.153,
+            0.51,
+            0.01
+          ],
+          "ankle.R": [
+            -0.153,
+            0.098,
+            -0.02
+          ],
+          "toe.R": [
+            -0.153,
+            0.02,
+            0.06
+          ]
+        },
+        "aim": {
+          "upper_arm.R": [
+            -0.22,
+            -1,
+            0.22
+          ],
+          "forearm.R": [
+            -0.12,
+            -0.6,
+            1
+          ],
+          "hand.R": [
+            -0.12,
+            -0.15,
+            1.0
+          ]
+        },
+        "twist": {
+          "hand.R": 18.0
+        },
+        "whole": [
+          {
+            "part": 2,
+            "bone": "hand.R"
+          },
+          {
+            "part": 3,
+            "bone": "hand.R"
+          }
+        ],
+        "fingers": {
+          "R": {
+            "palm": [
+              1,
+              0,
+              0
+            ],
+            "knuckles": 0.5,
+            "radius": 0.04,
+            "curl": 150.0,
+            "together": 0.9,
+            "grip": 0.02
+          },
+          "L": {
+            "palm": [
+              -1,
+              0,
+              0
+            ],
+            "knuckles": 0.5,
+            "radius": 0.04,
+            "curl": 90.0,
+            "together": 0.9
+          }
+        }
+      },
+      "budget": 2000,
+      "made": "rewrapped and simplified; a hammer put in his right hand; the owner's colour on the coat; posed, his hands curled, the right a fist round the hammer, the left at his side",
+      "rig": {
+        "clips": {
+          "idle": {
+            "length": 3,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 1.1,
+                "aim": {
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.17
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.1
+                  ],
+                  "upper_arm.R": [
+                    -0.24,
+                    -1,
+                    0.25
+                  ]
+                },
+                "twist": {
+                  "head": 9
+                },
+                "hips": [
+                  0.025,
+                  -0.006,
+                  0
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 2.1,
+                "aim": {
+                  "spine": [
+                    -0.09,
+                    1,
+                    -0.05
+                  ],
+                  "chest": [
+                    0.03,
+                    1,
+                    -0.1
+                  ]
+                },
+                "twist": {
+                  "head": -7
+                },
+                "hips": [
+                  -0.02,
+                  -0.004,
+                  0.005
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.1,
+              "neck": 0.2,
+              "head": 0.25,
+              "upper_arm.L": 0.15,
+              "forearm.L": 0.25
+            }
+          },
+          "move": {
+            "length": 1,
+            "keys": [
+              {
+                "at": 0,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.L": [
+                    0.35,
+                    -1,
+                    0.02
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    -1,
+                    0.2
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": 6
+                }
+              },
+              {
+                "at": 0.25,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.L": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.L": [
+                    0.34,
+                    -1,
+                    0.34
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                }
+              },
+              {
+                "at": 0.5,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.3,
+                    -1,
+                    0.32
+                  ],
+                  "forearm.L": [
+                    0.22,
+                    -0.8,
+                    0.6
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": -6
+                }
+              },
+              {
+                "at": 0.75,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.R": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.16
+                  ],
+                  "forearm.L": [
+                    0.3,
+                    -1,
+                    0.4
+                  ],
+                  "hand.L": null
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.02,
+              "neck": 0.04,
+              "head": 0.06,
+              "upper_arm.L": 0.04,
+              "forearm.L": 0.08
+            }
+          },
+          "die": {
+            "length": 1.5,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 0.166667,
+                "ease": "snap",
+                "hips": [
+                  0,
+                  -0.02,
+                  0.07
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.75
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.05
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.08
+                  ],
+                  "upper_arm.L": [
+                    0.8,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.45,
+                    0.85,
+                    -0.3
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.85,
+                    -0.25,
+                    -0.35
+                  ],
+                  "forearm.R": [
+                    -0.7,
+                    0.3,
+                    -0.2
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.25,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.1,
+                    -0.2
+                  ]
+                },
+                "twist": {
+                  "spine": 8
+                },
+                "late": {
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667,
+                  "head": 0.041667
+                }
+              },
+              {
+                "at": 0.25,
+                "hips": [
+                  -0.02,
+                  -0.1,
+                  0.05
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.1,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.65
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.3
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    -0.35
+                  ],
+                  "upper_arm.L": [
+                    0.75,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.5,
+                    0.6,
+                    -0.1
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.8,
+                    -0.4,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.6,
+                    0.1,
+                    0.1
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.15,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.05,
+                    -0.15
+                  ]
+                },
+                "twist": {
+                  "spine": 10,
+                  "hips": 6
+                }
+              },
+              {
+                "at": 0.458333,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -24
+                },
+                "hips": [
+                  -0.04,
+                  -0.2,
+                  -0.02
+                ],
+                "plant": {
+                  "L": [
+                    0.158,
+                    0.062
+                  ],
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.18,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.35
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.4
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    0.35
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.7
+                  ],
+                  "upper_arm.L": [
+                    0.65,
+                    -0.05,
+                    0.7
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    0.5,
+                    0.75
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.7,
+                    -0.1,
+                    0.6
+                  ],
+                  "forearm.R": [
+                    -0.5,
+                    0.2,
+                    0.8
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.08,
+                    -0.8,
+                    0.55
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.9,
+                    0.3
+                  ],
+                  "thigh.R": [
+                    -0.082,
+                    -0.706,
+                    0.703
+                  ],
+                  "shin.R": [
+                    -0.081,
+                    -0.833,
+                    -0.547
+                  ]
+                },
+                "twist": {
+                  "spine": 12,
+                  "hips": 14
+                }
+              },
+              {
+                "at": 0.666667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -84.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.05,
+                    1,
+                    -0.25
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.12,
+                    -0.75,
+                    0.65
+                  ],
+                  "shin.L": [
+                    0.05,
+                    -1,
+                    -0.4
+                  ],
+                  "thigh.R": [
+                    -0.1,
+                    -0.85,
+                    0.55
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    -0.5
+                  ]
+                },
+                "twist": {
+                  "hips": 12,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 10,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "neck": 0.083333,
+                  "head": 0.166667,
+                  "upper_arm.L": 0.083333,
+                  "upper_arm.R": 0.083333,
+                  "forearm.L": 0.125,
+                  "forearm.R": 0.125,
+                  "thigh.L": 0.083333,
+                  "shin.L": 0.125
+                },
+                "plant": {
+                  "R": true
+                }
+              },
+              {
+                "at": 0.875,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -87
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.24
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.09
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.09
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.12
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.12
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.17
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.18,
+                    -0.82,
+                    0.5
+                  ],
+                  "shin.L": [
+                    0.06,
+                    -1,
+                    -0.35
+                  ],
+                  "thigh.R": [
+                    -0.12,
+                    -0.95,
+                    0.3
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    0.1
+                  ]
+                },
+                "twist": {
+                  "hips": 10,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 14,
+                  "forearm.R": 72.0
+                },
+                "late": {
+                  "head": 0.041667,
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667
+                }
+              },
+              {
+                "at": 1.041667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.34,
+                    -0.9,
+                    0.12
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 8,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 20,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "thigh.L": 0.125,
+                  "shin.L": 0.166667
+                }
+              },
+              {
+                "at": 1.5,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.36,
+                    -0.92,
+                    0.08
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 7,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 22,
+                  "forearm.R": 72.0
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "great-merchant": {
+      "units": [
+        "GreatMerchant"
+      ],
+      "source": "finn-swift-trader",
+      "drop": [
+        "Object_3"
+      ],
+      "cut": {
+        "mode": "rewrap",
+        "tris": 1800,
+        "texture": 256,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "height",
+        "size": 2.08,
+        "turn": 0
+      },
+      "prop": {
+        "mode": "hand",
+        "source": "michalak-money-bag",
+        "options": {
+          "height": 0.26,
+          "posed": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "grip": 0.85,
+          "tris": 200
+        }
+      },
+      "owner": {
+        "colours": [
+          {
+            "h": [
+              10,
+              45
+            ],
+            "s": [
+              0.25,
+              0.9
+            ],
+            "v": [
+              0.06,
+              0.45
+            ]
+          }
+        ],
+        "within": [
+          {
+            "x": [
+              -0.45,
+              0.45
+            ],
+            "y": [
+              0.3,
+              1.5
+            ],
+            "z": [
+              -0.12,
+              0.4
+            ]
+          }
+        ]
+      },
+      "stance": {
+        "joints": {
+          "pelvis": [
+            0,
+            0.95,
+            0.03
+          ],
+          "chest": [
+            0,
+            1.33,
+            0.03
+          ],
+          "neck": [
+            0,
+            1.55,
+            0.04
+          ],
+          "head": [
+            0,
+            1.62,
+            0.06
+          ],
+          "top": [
+            0,
+            1.8,
+            0.06
+          ],
+          "shoulder.L": [
+            0.2,
+            1.46,
+            0.02
+          ],
+          "elbow.L": [
+            0.33,
+            1.22,
+            0.1
+          ],
+          "wrist.L": [
+            0.395,
+            0.96,
+            0.17
+          ],
+          "hand.L": [
+            0.395,
+            0.815,
+            0.18
+          ],
+          "hip.L": [
+            0.099,
+            0.9,
+            0.03
+          ],
+          "knee.L": [
+            0.14,
+            0.5,
+            0.02
+          ],
+          "ankle.L": [
+            0.14,
+            0.09,
+            -0.02
+          ],
+          "toe.L": [
+            0.14,
+            0.02,
+            0.24
+          ],
+          "shoulder.R": [
+            -0.2,
+            1.46,
+            0.02
+          ],
+          "elbow.R": [
+            -0.315,
+            1.23,
+            0.1
+          ],
+          "wrist.R": [
+            -0.37,
+            0.94,
+            0.17
+          ],
+          "hand.R": [
+            -0.37,
+            0.785,
+            0.18
+          ],
+          "hip.R": [
+            -0.099,
+            0.9,
+            0.03
+          ],
+          "knee.R": [
+            -0.1,
+            0.5,
+            0.02
+          ],
+          "ankle.R": [
+            -0.1,
+            0.09,
+            -0.02
+          ],
+          "toe.R": [
+            -0.1,
+            0.02,
+            0.24
+          ]
+        },
+        "aim": {
+          "upper_arm.L": [
+            0.34,
+            -1,
+            0.06
+          ],
+          "forearm.L": [
+            0.187,
+            -1,
+            0.25
+          ],
+          "upper_arm.R": [
+            -0.22,
+            -1,
+            0.22
+          ],
+          "forearm.R": [
+            -0.12,
+            -0.6,
+            1
+          ],
+          "hand.R": [
+            -0.12,
+            -0.15,
+            1.0
+          ]
+        },
+        "twist": {
+          "hand.R": 18.0
+        },
+        "whole": [
+          {
+            "part": 2,
+            "bone": "hand.R"
+          }
+        ],
+        "fingers": {
+          "R": {
+            "palm": [
+              1,
+              0,
+              0
+            ],
+            "knuckles": 0.5,
+            "radius": 0.04,
+            "curl": 150.0,
+            "together": 0.9,
+            "grip": 0.02
+          },
+          "L": {
+            "palm": [
+              -1,
+              0,
+              0
+            ],
+            "knuckles": 0.5,
+            "radius": 0.04,
+            "curl": 90.0,
+            "together": 0.9
+          }
+        }
+      },
+      "budget": 2000,
+      "made": "rewrapped and simplified; the glass of his goggles dropped; a money bag put in his right hand; the owner's colour on the coat; posed, his hands curled, the right a fist round the bag's neck, the left at his side",
+      "rig": {
+        "prop": {
+          "part": 2,
+          "bone": "hand.R"
+        },
+        "clips": {
+          "idle": {
+            "length": 3,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 1.1,
+                "aim": {
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.17
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.1
+                  ],
+                  "upper_arm.R": [
+                    -0.24,
+                    -1,
+                    0.25
+                  ]
+                },
+                "twist": {
+                  "head": 9
+                },
+                "hips": [
+                  0.025,
+                  -0.006,
+                  0
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 2.1,
+                "aim": {
+                  "spine": [
+                    -0.09,
+                    1,
+                    -0.05
+                  ],
+                  "chest": [
+                    0.03,
+                    1,
+                    -0.1
+                  ]
+                },
+                "twist": {
+                  "head": -7
+                },
+                "hips": [
+                  -0.02,
+                  -0.004,
+                  0.005
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.1,
+              "neck": 0.2,
+              "head": 0.25,
+              "upper_arm.L": 0.15,
+              "forearm.L": 0.25
+            }
+          },
+          "move": {
+            "length": 1,
+            "keys": [
+              {
+                "at": 0,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.L": [
+                    0.35,
+                    -1,
+                    0.02
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    -1,
+                    0.2
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": 6
+                }
+              },
+              {
+                "at": 0.25,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.L": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.L": [
+                    0.34,
+                    -1,
+                    0.34
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                }
+              },
+              {
+                "at": 0.5,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.3,
+                    -1,
+                    0.32
+                  ],
+                  "forearm.L": [
+                    0.22,
+                    -0.8,
+                    0.6
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": -6
+                }
+              },
+              {
+                "at": 0.75,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.R": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.16
+                  ],
+                  "forearm.L": [
+                    0.3,
+                    -1,
+                    0.4
+                  ],
+                  "hand.L": null
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.02,
+              "neck": 0.04,
+              "head": 0.06,
+              "upper_arm.L": 0.04,
+              "forearm.L": 0.08
+            }
+          },
+          "die": {
+            "length": 1.5,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 0.166667,
+                "ease": "snap",
+                "hips": [
+                  0,
+                  -0.02,
+                  0.07
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.75
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.05
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.08
+                  ],
+                  "upper_arm.L": [
+                    0.8,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.45,
+                    0.85,
+                    -0.3
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.85,
+                    -0.25,
+                    -0.35
+                  ],
+                  "forearm.R": [
+                    -0.7,
+                    0.3,
+                    -0.2
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.25,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.1,
+                    -0.2
+                  ]
+                },
+                "twist": {
+                  "spine": 8
+                },
+                "late": {
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667,
+                  "head": 0.041667
+                }
+              },
+              {
+                "at": 0.25,
+                "hips": [
+                  -0.02,
+                  -0.1,
+                  0.05
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.1,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.65
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.3
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    -0.35
+                  ],
+                  "upper_arm.L": [
+                    0.75,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.5,
+                    0.6,
+                    -0.1
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.8,
+                    -0.4,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.6,
+                    0.1,
+                    0.1
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.15,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.05,
+                    -0.15
+                  ]
+                },
+                "twist": {
+                  "spine": 10,
+                  "hips": 6
+                }
+              },
+              {
+                "at": 0.458333,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -24
+                },
+                "hips": [
+                  -0.04,
+                  -0.2,
+                  -0.02
+                ],
+                "plant": {
+                  "L": [
+                    0.158,
+                    0.062
+                  ],
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.18,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.35
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.4
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    0.35
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.7
+                  ],
+                  "upper_arm.L": [
+                    0.65,
+                    -0.05,
+                    0.7
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    0.5,
+                    0.75
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.7,
+                    -0.1,
+                    0.6
+                  ],
+                  "forearm.R": [
+                    -0.5,
+                    0.2,
+                    0.8
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.08,
+                    -0.8,
+                    0.55
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.9,
+                    0.3
+                  ],
+                  "thigh.R": [
+                    -0.082,
+                    -0.706,
+                    0.703
+                  ],
+                  "shin.R": [
+                    -0.081,
+                    -0.833,
+                    -0.547
+                  ]
+                },
+                "twist": {
+                  "spine": 12,
+                  "hips": 14
+                }
+              },
+              {
+                "at": 0.666667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -84.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.05,
+                    1,
+                    -0.25
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.12,
+                    -0.75,
+                    0.65
+                  ],
+                  "shin.L": [
+                    0.05,
+                    -1,
+                    -0.4
+                  ],
+                  "thigh.R": [
+                    -0.1,
+                    -0.85,
+                    0.55
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    -0.5
+                  ]
+                },
+                "twist": {
+                  "hips": 12,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 10,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "neck": 0.083333,
+                  "head": 0.166667,
+                  "upper_arm.L": 0.083333,
+                  "upper_arm.R": 0.083333,
+                  "forearm.L": 0.125,
+                  "forearm.R": 0.125,
+                  "thigh.L": 0.083333,
+                  "shin.L": 0.125
+                },
+                "plant": {
+                  "R": true
+                }
+              },
+              {
+                "at": 0.875,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -87
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.24
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.09
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.09
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.12
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.12
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.17
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.18,
+                    -0.82,
+                    0.5
+                  ],
+                  "shin.L": [
+                    0.06,
+                    -1,
+                    -0.35
+                  ],
+                  "thigh.R": [
+                    -0.12,
+                    -0.95,
+                    0.3
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    0.1
+                  ]
+                },
+                "twist": {
+                  "hips": 10,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 14,
+                  "forearm.R": 72.0
+                },
+                "late": {
+                  "head": 0.041667,
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667
+                }
+              },
+              {
+                "at": 1.041667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.34,
+                    -0.9,
+                    0.12
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 8,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 20,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "thigh.L": 0.125,
+                  "shin.L": 0.166667
+                }
+              },
+              {
+                "at": 1.5,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.36,
+                    -0.92,
+                    0.08
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 7,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 22,
+                  "forearm.R": 72.0
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "great-artist": {
+      "units": [
+        "GreatArtist"
+      ],
+      "source": "lukashahn-medieval-man",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 1800,
+        "texture": 256,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "height",
+        "size": 1.8,
+        "turn": 0
+      },
+      "prop": {
+        "mode": "hand",
+        "source": "andreapena-lute",
+        "options": {
+          "height": 0.85,
+          "posed": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "grip": 0.82,
+          "tris": 200
+        }
+      },
+      "owner": {
+        "colours": [
+          {
+            "h": [
+              340,
+              20
+            ],
+            "s": [
+              0.45,
+              1.0
+            ],
+            "v": [
+              0.2,
+              1.0
+            ]
+          }
+        ],
+        "within": [
+          {
+            "y": [
+              0.6,
+              1.75
+            ]
+          }
+        ]
+      },
+      "stance": {
+        "joints": {
+          "pelvis": [
+            0,
+            0.95,
+            -0.13
+          ],
+          "chest": [
+            0,
+            1.3,
+            -0.14
+          ],
+          "neck": [
+            0,
+            1.53,
+            -0.12
+          ],
+          "head": [
+            0,
+            1.59,
+            -0.07
+          ],
+          "top": [
+            0,
+            1.8,
+            -0.07
+          ],
+          "shoulder.L": [
+            0.19,
+            1.46,
+            -0.14
+          ],
+          "elbow.L": [
+            0.24,
+            1.226,
+            -0.03
+          ],
+          "wrist.L": [
+            0.29,
+            1.015,
+            0.06
+          ],
+          "hand.L": [
+            0.31,
+            0.84,
+            0.12
+          ],
+          "hip.L": [
+            0.09,
+            0.9,
+            -0.13
+          ],
+          "knee.L": [
+            0.07,
+            0.5,
+            -0.15
+          ],
+          "ankle.L": [
+            0.06,
+            0.09,
+            -0.16
+          ],
+          "toe.L": [
+            0.06,
+            0.02,
+            0.05
+          ],
+          "shoulder.R": [
+            -0.19,
+            1.46,
+            -0.14
+          ],
+          "elbow.R": [
+            -0.25,
+            1.19,
+            -0.19
+          ],
+          "wrist.R": [
+            -0.29,
+            0.966,
+            -0.22
+          ],
+          "hand.R": [
+            -0.31,
+            0.77,
+            -0.24
+          ],
+          "hip.R": [
+            -0.09,
+            0.9,
+            -0.13
+          ],
+          "knee.R": [
+            -0.13,
+            0.52,
+            0.08
+          ],
+          "ankle.R": [
+            -0.15,
+            0.09,
+            0.065
+          ],
+          "toe.R": [
+            -0.16,
+            0.02,
+            0.3
+          ]
+        },
+        "aim": {
+          "upper_arm.L": [
+            0.34,
+            -1,
+            0.06
+          ],
+          "forearm.L": [
+            0.187,
+            -1,
+            0.25
+          ],
+          "upper_arm.R": [
+            -0.22,
+            -1,
+            0.22
+          ],
+          "forearm.R": [
+            -0.12,
+            -0.6,
+            1
+          ],
+          "hand.R": [
+            -0.12,
+            -0.15,
+            1.0
+          ],
+          "thigh.L": [
+            0.02,
+            -1,
+            0.06
+          ],
+          "shin.L": [
+            0.0,
+            -1,
+            -0.05
+          ],
+          "thigh.R": [
+            -0.02,
+            -1,
+            0.06
+          ],
+          "shin.R": [
+            0.0,
+            -1,
+            -0.05
+          ]
+        },
+        "twist": {
+          "hand.R": 18.0
+        },
+        "whole": [
+          {
+            "part": 2,
+            "bone": "hand.R"
+          }
+        ],
+        "fingers": {
+          "R": {
+            "palm": [
+              1,
+              0,
+              0
+            ],
+            "knuckles": 0.5,
+            "radius": 0.04,
+            "curl": 150.0,
+            "together": 0.9,
+            "grip": 0.02
+          }
+        }
+      },
+      "budget": 2000,
+      "made": "rewrapped and simplified; a lute put in his right hand; the owner's colour on the red of his clothes; posed, standing, his hands curled, the right a fist round the lute's neck, the left at his side",
+      "rig": {
+        "prop": {
+          "part": 2,
+          "bone": "hand.R"
+        },
+        "clips": {
+          "idle": {
+            "length": 3,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 1.1,
+                "aim": {
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.17
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.1
+                  ],
+                  "upper_arm.R": [
+                    -0.24,
+                    -1,
+                    0.25
+                  ]
+                },
+                "twist": {
+                  "head": 9
+                },
+                "hips": [
+                  0.025,
+                  -0.006,
+                  0
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 2.1,
+                "aim": {
+                  "spine": [
+                    -0.09,
+                    1,
+                    -0.05
+                  ],
+                  "chest": [
+                    0.03,
+                    1,
+                    -0.1
+                  ]
+                },
+                "twist": {
+                  "head": -7
+                },
+                "hips": [
+                  -0.02,
+                  -0.004,
+                  0.005
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.1,
+              "neck": 0.2,
+              "head": 0.25,
+              "upper_arm.L": 0.15,
+              "forearm.L": 0.25
+            }
+          },
+          "move": {
+            "length": 1,
+            "keys": [
+              {
+                "at": 0,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.L": [
+                    0.35,
+                    -1,
+                    0.02
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    -1,
+                    0.2
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": 6
+                }
+              },
+              {
+                "at": 0.25,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.L": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.L": [
+                    0.34,
+                    -1,
+                    0.34
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                }
+              },
+              {
+                "at": 0.5,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.3,
+                    -1,
+                    0.32
+                  ],
+                  "forearm.L": [
+                    0.22,
+                    -0.8,
+                    0.6
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": -6
+                }
+              },
+              {
+                "at": 0.75,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.R": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.16
+                  ],
+                  "forearm.L": [
+                    0.3,
+                    -1,
+                    0.4
+                  ],
+                  "hand.L": null
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.02,
+              "neck": 0.04,
+              "head": 0.06,
+              "upper_arm.L": 0.04,
+              "forearm.L": 0.08
+            }
+          },
+          "die": {
+            "length": 1.5,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 0.166667,
+                "ease": "snap",
+                "hips": [
+                  0,
+                  -0.02,
+                  0.07
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.75
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.05
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.08
+                  ],
+                  "upper_arm.L": [
+                    0.8,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.45,
+                    0.85,
+                    -0.3
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.85,
+                    -0.25,
+                    -0.35
+                  ],
+                  "forearm.R": [
+                    -0.7,
+                    0.3,
+                    -0.2
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.25,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.1,
+                    -0.2
+                  ]
+                },
+                "twist": {
+                  "spine": 8
+                },
+                "late": {
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667,
+                  "head": 0.041667
+                }
+              },
+              {
+                "at": 0.25,
+                "hips": [
+                  -0.02,
+                  -0.1,
+                  0.05
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.1,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.65
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.3
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    -0.35
+                  ],
+                  "upper_arm.L": [
+                    0.75,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.5,
+                    0.6,
+                    -0.1
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.8,
+                    -0.4,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.6,
+                    0.1,
+                    0.1
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.15,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.05,
+                    -0.15
+                  ]
+                },
+                "twist": {
+                  "spine": 10,
+                  "hips": 6
+                }
+              },
+              {
+                "at": 0.458333,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -24
+                },
+                "hips": [
+                  -0.04,
+                  -0.2,
+                  -0.02
+                ],
+                "plant": {
+                  "L": [
+                    0.158,
+                    0.062
+                  ],
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.18,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.35
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.4
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    0.35
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.7
+                  ],
+                  "upper_arm.L": [
+                    0.65,
+                    -0.05,
+                    0.7
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    0.5,
+                    0.75
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.7,
+                    -0.1,
+                    0.6
+                  ],
+                  "forearm.R": [
+                    -0.5,
+                    0.2,
+                    0.8
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.08,
+                    -0.8,
+                    0.55
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.9,
+                    0.3
+                  ],
+                  "thigh.R": [
+                    -0.082,
+                    -0.706,
+                    0.703
+                  ],
+                  "shin.R": [
+                    -0.081,
+                    -0.833,
+                    -0.547
+                  ]
+                },
+                "twist": {
+                  "spine": 12,
+                  "hips": 14
+                }
+              },
+              {
+                "at": 0.666667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -84.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.05,
+                    1,
+                    -0.25
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.12,
+                    -0.75,
+                    0.65
+                  ],
+                  "shin.L": [
+                    0.05,
+                    -1,
+                    -0.4
+                  ],
+                  "thigh.R": [
+                    -0.1,
+                    -0.85,
+                    0.55
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    -0.5
+                  ]
+                },
+                "twist": {
+                  "hips": 12,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 10,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "neck": 0.083333,
+                  "head": 0.166667,
+                  "upper_arm.L": 0.083333,
+                  "upper_arm.R": 0.083333,
+                  "forearm.L": 0.125,
+                  "forearm.R": 0.125,
+                  "thigh.L": 0.083333,
+                  "shin.L": 0.125
+                },
+                "plant": {
+                  "R": true
+                }
+              },
+              {
+                "at": 0.875,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -87
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.24
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.09
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.09
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.12
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.12
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.17
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.18,
+                    -0.82,
+                    0.5
+                  ],
+                  "shin.L": [
+                    0.06,
+                    -1,
+                    -0.35
+                  ],
+                  "thigh.R": [
+                    -0.12,
+                    -0.95,
+                    0.3
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    0.1
+                  ]
+                },
+                "twist": {
+                  "hips": 10,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 14,
+                  "forearm.R": 72.0
+                },
+                "late": {
+                  "head": 0.041667,
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667
+                }
+              },
+              {
+                "at": 1.041667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.34,
+                    -0.9,
+                    0.12
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 8,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 20,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "thigh.L": 0.125,
+                  "shin.L": 0.166667
+                }
+              },
+              {
+                "at": 1.5,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.36,
+                    -0.92,
+                    0.08
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 7,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 22,
+                  "forearm.R": 72.0
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "great-general": {
+      "units": [
+        "GreatGeneral"
+      ],
+      "source": "woodhead-hussar",
+      "cut": {
+        "mode": "rewrap",
+        "tris": 1800,
+        "texture": 256,
+        "depth": 8,
+        "solidify": 0.006
+      },
+      "stage": {
+        "measure": "height",
+        "size": 2.22,
+        "turn": 0,
+        "tilt": 90
+      },
+      "prop": {
+        "mode": "hand",
+        "source": "kthies-banner-spear",
+        "options": {
+          "height": 2.6,
+          "posed": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "top": [
+            0,
+            100,
+            0
+          ],
+          "roll": 180,
+          "ground": 1,
+          "tris": 190,
+          "shaft": 1
+        },
+        "cut": {
+          "mode": "parts",
+          "tris": 190,
+          "texture": 256
+        }
+      },
+      "owner": {
+        "colours": [
+          {
+            "h": [
+              180,
+              215
+            ],
+            "s": [
+              0.3,
+              1.0
+            ],
+            "v": [
+              0.25,
+              1.0
+            ]
+          }
+        ],
+        "within": [
+          {
+            "y": [
+              0.12,
+              1.55
+            ]
+          }
+        ]
+      },
+      "stance": {
+        "joints": {
+          "pelvis": [
+            0,
+            0.95,
+            0.04
+          ],
+          "chest": [
+            0,
+            1.36,
+            0.07
+          ],
+          "neck": [
+            0,
+            1.55,
+            0.05
+          ],
+          "head": [
+            0,
+            1.62,
+            0.04
+          ],
+          "top": [
+            0,
+            1.83,
+            0.04
+          ],
+          "shoulder.L": [
+            0.19,
+            1.465,
+            0.06
+          ],
+          "elbow.L": [
+            0.449,
+            1.272,
+            0.082
+          ],
+          "wrist.L": [
+            0.66,
+            1.121,
+            0.112
+          ],
+          "hand.L": [
+            0.809,
+            1.014,
+            0.134
+          ],
+          "hip.L": [
+            0.099,
+            0.9,
+            0.04
+          ],
+          "knee.L": [
+            0.233,
+            0.51,
+            0.05
+          ],
+          "ankle.L": [
+            0.233,
+            0.095,
+            -0.02
+          ],
+          "toe.L": [
+            0.233,
+            0.02,
+            0.25
+          ],
+          "shoulder.R": [
+            -0.19,
+            1.465,
+            0.06
+          ],
+          "elbow.R": [
+            -0.449,
+            1.276,
+            0.064
+          ],
+          "wrist.R": [
+            -0.66,
+            1.129,
+            0.08
+          ],
+          "hand.R": [
+            -0.809,
+            1.025,
+            0.092
+          ],
+          "hip.R": [
+            -0.099,
+            0.9,
+            0.04
+          ],
+          "knee.R": [
+            -0.207,
+            0.51,
+            0.05
+          ],
+          "ankle.R": [
+            -0.207,
+            0.095,
+            -0.02
+          ],
+          "toe.R": [
+            -0.207,
+            0.02,
+            0.25
+          ]
+        },
+        "aim": {
+          "upper_arm.L": [
+            0.34,
+            -1,
+            0.06
+          ],
+          "forearm.L": [
+            0.187,
+            -1,
+            0.25
+          ],
+          "upper_arm.R": [
+            -0.22,
+            -1,
+            0.22
+          ],
+          "forearm.R": [
+            -0.12,
+            -0.6,
+            1
+          ],
+          "hand.R": [
+            -0.12,
+            -0.15,
+            1.0
+          ]
+        },
+        "twist": {
+          "hand.R": 18.0
+        },
+        "whole": [
+          {
+            "part": 2,
+            "bone": "hand.R"
+          }
+        ],
+        "fingers": {
+          "R": {
+            "palm": [
+              0.65,
+              -0.75,
+              0.14
+            ],
+            "knuckles": 0.5,
+            "radius": 0.045,
+            "curl": 180.0,
+            "together": 0.9,
+            "grip": 0.021
+          },
+          "L": {
+            "palm": [
+              -0.63,
+              -0.77,
+              0.1
+            ],
+            "knuckles": 0.5,
+            "radius": 0.045,
+            "curl": 90.0,
+            "together": 0.9
+          }
+        }
+      },
+      "budget": 2000,
+      "made": "rewrapped and simplified; a lance with a pennant put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
+      "rig": {
+        "prop": {
+          "part": 2,
+          "bone": "hand.R"
+        },
+        "clips": {
+          "idle": {
+            "length": 3,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 1.1,
+                "aim": {
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.17
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.1
+                  ],
+                  "upper_arm.R": [
+                    -0.24,
+                    -1,
+                    0.25
+                  ]
+                },
+                "twist": {
+                  "head": 9
+                },
+                "hips": [
+                  0.025,
+                  -0.006,
+                  0
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 2.1,
+                "aim": {
+                  "spine": [
+                    -0.09,
+                    1,
+                    -0.05
+                  ],
+                  "chest": [
+                    0.03,
+                    1,
+                    -0.1
+                  ]
+                },
+                "twist": {
+                  "head": -7
+                },
+                "hips": [
+                  -0.02,
+                  -0.004,
+                  0.005
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.1,
+              "neck": 0.2,
+              "head": 0.25,
+              "upper_arm.L": 0.15,
+              "forearm.L": 0.25
+            }
+          },
+          "move": {
+            "length": 1,
+            "keys": [
+              {
+                "at": 0,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.L": [
+                    0.35,
+                    -1,
+                    0.02
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    -1,
+                    0.2
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": 6
+                }
+              },
+              {
+                "at": 0.25,
+                "aim": {
+                  "thigh.L": [
+                    0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.L": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.R": [
+                    -0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.L": [
+                    0.34,
+                    -1,
+                    0.34
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "hand.L": null
+                }
+              },
+              {
+                "at": 0.5,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -0.9,
+                    0.38
+                  ],
+                  "shin.R": [
+                    -0.04,
+                    -1,
+                    0.12
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.94,
+                    -0.3
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.85,
+                    -0.45
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.14
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.3,
+                    -1,
+                    0.32
+                  ],
+                  "forearm.L": [
+                    0.22,
+                    -0.8,
+                    0.6
+                  ],
+                  "hand.L": null
+                },
+                "twist": {
+                  "chest": -6
+                }
+              },
+              {
+                "at": 0.75,
+                "aim": {
+                  "thigh.R": [
+                    -0.06,
+                    -1,
+                    -0.02
+                  ],
+                  "shin.R": [
+                    0.0,
+                    -1,
+                    0.0
+                  ],
+                  "thigh.L": [
+                    0.06,
+                    -0.92,
+                    0.26
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.65,
+                    -0.75
+                  ],
+                  "upper_arm.R": [
+                    -0.22,
+                    -1,
+                    0.3
+                  ],
+                  "forearm.R": [
+                    -0.12,
+                    -0.6,
+                    1
+                  ],
+                  "upper_arm.L": [
+                    0.34,
+                    -1,
+                    0.16
+                  ],
+                  "forearm.L": [
+                    0.3,
+                    -1,
+                    0.4
+                  ],
+                  "hand.L": null
+                }
+              }
+            ],
+            "lag": {
+              "chest": 0.02,
+              "neck": 0.04,
+              "head": 0.06,
+              "upper_arm.L": 0.04,
+              "forearm.L": 0.08
+            }
+          },
+          "die": {
+            "length": 1.5,
+            "keys": [
+              {
+                "at": 0,
+                "plant": {
+                  "L": true,
+                  "R": true
+                }
+              },
+              {
+                "at": 0.166667,
+                "ease": "snap",
+                "hips": [
+                  0,
+                  -0.02,
+                  0.07
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.75
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.05
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.08
+                  ],
+                  "upper_arm.L": [
+                    0.8,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.45,
+                    0.85,
+                    -0.3
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.85,
+                    -0.25,
+                    -0.35
+                  ],
+                  "forearm.R": [
+                    -0.7,
+                    0.3,
+                    -0.2
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.25,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.1,
+                    -0.2
+                  ]
+                },
+                "twist": {
+                  "spine": 8
+                },
+                "late": {
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667,
+                  "head": 0.041667
+                }
+              },
+              {
+                "at": 0.25,
+                "hips": [
+                  -0.02,
+                  -0.1,
+                  0.05
+                ],
+                "plant": {
+                  "L": true,
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.1,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.55
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.65
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    -0.3
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    -0.35
+                  ],
+                  "upper_arm.L": [
+                    0.75,
+                    -0.15,
+                    -0.1
+                  ],
+                  "forearm.L": [
+                    0.5,
+                    0.6,
+                    -0.1
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.8,
+                    -0.4,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.6,
+                    0.1,
+                    0.1
+                  ],
+                  "hand.R": null,
+                  "shoulder.L": [
+                    1,
+                    0.15,
+                    0.0
+                  ],
+                  "shoulder.R": [
+                    -1,
+                    0.05,
+                    -0.15
+                  ]
+                },
+                "twist": {
+                  "spine": 10,
+                  "hips": 6
+                }
+              },
+              {
+                "at": 0.458333,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -24
+                },
+                "hips": [
+                  -0.04,
+                  -0.2,
+                  -0.02
+                ],
+                "plant": {
+                  "L": [
+                    0.158,
+                    0.062
+                  ],
+                  "R": true
+                },
+                "aim": {
+                  "hips": [
+                    0.18,
+                    -1,
+                    0
+                  ],
+                  "spine": [
+                    -0.117,
+                    1,
+                    -0.35
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.4
+                  ],
+                  "neck": [
+                    0,
+                    1,
+                    0.35
+                  ],
+                  "head": [
+                    0,
+                    1,
+                    0.7
+                  ],
+                  "upper_arm.L": [
+                    0.65,
+                    -0.05,
+                    0.7
+                  ],
+                  "forearm.L": [
+                    0.4,
+                    0.5,
+                    0.75
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.7,
+                    -0.1,
+                    0.6
+                  ],
+                  "forearm.R": [
+                    -0.5,
+                    0.2,
+                    0.8
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.08,
+                    -0.8,
+                    0.55
+                  ],
+                  "shin.L": [
+                    0.04,
+                    -0.9,
+                    0.3
+                  ],
+                  "thigh.R": [
+                    -0.082,
+                    -0.706,
+                    0.703
+                  ],
+                  "shin.R": [
+                    -0.081,
+                    -0.833,
+                    -0.547
+                  ]
+                },
+                "twist": {
+                  "spine": 12,
+                  "hips": 14
+                }
+              },
+              {
+                "at": 0.666667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -84.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.05,
+                    1,
+                    -0.25
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.12,
+                    -0.75,
+                    0.65
+                  ],
+                  "shin.L": [
+                    0.05,
+                    -1,
+                    -0.4
+                  ],
+                  "thigh.R": [
+                    -0.1,
+                    -0.85,
+                    0.55
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    -0.5
+                  ]
+                },
+                "twist": {
+                  "hips": 12,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 10,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "neck": 0.083333,
+                  "head": 0.166667,
+                  "upper_arm.L": 0.083333,
+                  "upper_arm.R": 0.083333,
+                  "forearm.L": 0.125,
+                  "forearm.R": 0.125,
+                  "thigh.L": 0.083333,
+                  "shin.L": 0.125
+                },
+                "plant": {
+                  "R": true
+                }
+              },
+              {
+                "at": 0.875,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -87
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.24
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.09
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.09
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.12
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.12
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.2
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.17
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.18,
+                    -0.82,
+                    0.5
+                  ],
+                  "shin.L": [
+                    0.06,
+                    -1,
+                    -0.35
+                  ],
+                  "thigh.R": [
+                    -0.12,
+                    -0.95,
+                    0.3
+                  ],
+                  "shin.R": [
+                    -0.06,
+                    -1,
+                    0.1
+                  ]
+                },
+                "twist": {
+                  "hips": 10,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 14,
+                  "forearm.R": 72.0
+                },
+                "late": {
+                  "head": 0.041667,
+                  "forearm.L": 0.041667,
+                  "forearm.R": 0.041667
+                }
+              },
+              {
+                "at": 1.041667,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.34,
+                    -0.9,
+                    0.12
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 8,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 20,
+                  "forearm.R": 72.0
+                },
+                "ease": "hit",
+                "late": {
+                  "thigh.L": 0.125,
+                  "shin.L": 0.166667
+                }
+              },
+              {
+                "at": 1.5,
+                "turn": {
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "about": [
+                    0,
+                    0,
+                    -0.1
+                  ],
+                  "degrees": -89.0
+                },
+                "hips": [
+                  0.03,
+                  -0.3,
+                  0.095
+                ],
+                "aim": {
+                  "spine": [
+                    -0.15,
+                    1,
+                    0.0
+                  ],
+                  "chest": [
+                    0.02,
+                    1,
+                    -0.3
+                  ],
+                  "neck": [
+                    0.08,
+                    1,
+                    -0.15
+                  ],
+                  "head": [
+                    0.06,
+                    1,
+                    -0.2
+                  ],
+                  "upper_arm.L": [
+                    0.85,
+                    -0.05,
+                    0.06
+                  ],
+                  "forearm.L": [
+                    0.55,
+                    0.8,
+                    0.06
+                  ],
+                  "hand.L": null,
+                  "upper_arm.R": [
+                    -0.6,
+                    -0.75,
+                    -0.26
+                  ],
+                  "forearm.R": [
+                    -0.45,
+                    -0.85,
+                    -0.23
+                  ],
+                  "hand.R": null,
+                  "thigh.L": [
+                    0.36,
+                    -0.92,
+                    0.08
+                  ],
+                  "shin.L": [
+                    0.1,
+                    -1,
+                    -0.22
+                  ],
+                  "thigh.R": [
+                    -0.13,
+                    -1,
+                    0.05
+                  ],
+                  "shin.R": [
+                    -0.07,
+                    -1,
+                    -0.22
+                  ]
+                },
+                "twist": {
+                  "hips": 7,
+                  "spine": 12,
+                  "chest": 6,
+                  "head": 22,
+                  "forearm.R": 72.0
+                }
+              }
+            ]
+          }
+        }
       }
     }
   },

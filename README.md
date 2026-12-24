@@ -4,10 +4,14 @@ Realistic units, animals for its specials and its Wonders, for [civ.one](https:/
 on Sketchfab by their authors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Wherever they're used,
 credit the authors as [CREDITS.md](CREDITS.md) does.
 
-The set draws 23 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
+The set draws 28 unit types, mostly the later ones: Diplomat, Paratroopers, Fanatics, Mech. Inf., Cannon, Artillery,
 Howitzer, Armor, Freight, Nuclear, Cruise Missile, Fighter, Helicopter, Stealth Fighter, Galleon, Destroyer, Cruiser,
 AEGIS Cruiser, Battleship, Submarine and Carrier, and the Religion plugin's Missionary (a friar with a walking stick)
-and Great Prophet (a bearded prophet in a long robe). It also draws the animals of five specials: an elephant (Ivory),
+and Great Prophet (a bearded prophet in a long robe), and the Great people add-on's Great Scientist (a scholar in a
+long robe, holding a rolled parchment), Great Engineer (an old man in a long coat, on mechanical legs, holding a
+hammer), Great Merchant (a trader in a fur-trimmed coat and hat, a pack on his back and a money bag in his hand), Great
+Artist (a minstrel in a hood and tunic, holding a lute) and Great General (a hussar of about 1800, holding a lance with
+a pennant). It also draws the animals of five specials: an elephant (Ivory),
 an elk (game in forests), seals, pheasants and a blue whale (Whales). The elephant is made with AI, as its page says.
 Eight more specials are plants, rocks and an oil well: wheat, Canna lilies (Spice), a log pile (the grassland's Shield),
 a crystal cluster (Gems), a banana plant (Fruit), a lump of coal, a date palm (the Oasis's, whose pool the map draws)
@@ -36,7 +40,9 @@ civ.one's 3D map draws each type from one set.
 - **Put together:** the Diplomat wears a top hat, the Paratroopers stand under a parachute, the Fanatics carry a torch
   and the Missionary a hooked walking stick (a museum's scan, CC0), each from a model of its own. The Missionary is the
   Fanatics' friar, with the stick in his fist where their torch is, and without the little cross on his chest, so he
-  serves any religion. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image from a text prompt
+  serves any religion. The Great people each hold something from a model of its own: the Great Scientist a rolled
+  parchment, the Great Engineer a hammer, the Great Merchant a money bag, the Great Artist a lute and the Great General
+  a lance with a pennant. The Paratroopers' soldier I generated in Meshy (CC0, made with AI: an image from a text prompt
   with Google's Nano Banana, then a model from the image); the file is CC BY because of its parachute. The Paratroopers
   are one soldier under a canopy 3.2 m wide: draw them once, not as a squad, or the canopies cut through each other.
   With the canopy they're 5.9 m tall, so they have a scale of their own, 0.045, which draws them 0.26 squares tall,
@@ -68,7 +74,10 @@ civ.one's 3D map draws each type from one set.
   colour goes is each model's `owner` rule in `roster.json`. The rigged Diplomat has none yet.
 - **Poses:** the Fanatics, made standing with their arms held out and their hands open, hold their torch upright at
   their side in a fist, the other arm down, its hand curled and its fingers together. The Diplomat stands as in the
-  first frame of his idle. The Missionary holds his stick upright in his fist, its foot on the ground. The
+  first frame of his idle. The Missionary holds his stick upright in his fist, its foot on the ground, and the Great
+  General his lance so. The Great Scientist, Great Engineer, Great Merchant and Great Artist hold theirs in their right
+  fist, the forearm raised, as the Missionary does (the bag and the lute hanging by their necks), the other arm down.
+  The Great Artist, made mid-stride, stands with his legs straight. The
   Great Prophet, made standing with his arms held out and his hands open, stands with his arms at his sides, his hands
   curled. The Paratroopers' soldier, made standing with his arms held out, stands under his parachute
   with his right hand closed on the pistol grip of the SMG slung across his belly and his left hand up, closed on his
@@ -83,7 +92,8 @@ civ.one's 3D map draws each type from one set.
   other ease a piece from one bone to another (models-realistic-cc0's Knights' caparison uses it; nothing here does).
   Blender weights each point to the bones near it, and the file's points and normals are moved; nothing else in it
   changes but a mark on the mesh (`extras.posed`).
-- **Rigged and animated:** the Fanatics, the Missionary, the Great Prophet and the Paratroopers, besides the Diplomat's own skeleton and clips above.
+- **Rigged and animated:** the Fanatics, the Missionary, the Great Prophet, the five Great people and the
+  Paratroopers, besides the Diplomat's own skeleton and clips above.
   `tools/blender/rig.py` rigs a posed figure with its clips, as models-realistic-cc0's Partisans and riflemen are (a
   held weapon can be brought to the shoulder in both hands, and fire from its muzzle): as its `rig` in `roster.json`
   says, into `models/rigged/<model>.glb`, which the manifest then names (`rigged`). That's where the Diplomat's extra
@@ -103,7 +113,8 @@ civ.one's 3D map draws each type from one set.
 
   The Missionary has the Fanatics' `idle`, `move` and `die`, his stick held as their torch is, and no `fight`, as he
   doesn't fight. The Great Prophet has them too, without the torch: his right arm hangs and swings as his left does,
-  half a stride apart.
+  half a stride apart. The five Great people have the Missionary's, each holding what he carries as the Missionary
+  holds his stick.
 
   The Paratroopers stay under their canopy. In `idle` (3 s) it sways a little either way above him as he looks up at
   it now and then; in `move` (1 s) he and it swing to and fro about his feet. In `fight` (1.5 s, played once) he
@@ -156,7 +167,7 @@ civ.one's 3D map draws each type from one set.
     something fused to it, `drop`: the Missionary's little cross; or keep only the original's pieces in a box, `keep`;
     none here yet), how it's cut (its see-through cards, such as leaves, first cut to their outline, `trim`; part by
     part, or wrapped in one new surface, which can be closed over a split piece's slits, its loose specks dropped
-    (`islands`)), how it's turned and sized, how much of its foot is cut away to stand it flat (`clip`, a share of its
+    (`islands`)), how it's turned (and stood up, `tilt`: the Great General's skin binds him lying on his back) and sized, how much of its foot is cut away to stand it flat (`clip`, a share of its
     height: a building on a hill), how deep a ship floats, the prop put in and how (a piece split off can be turned to
     stand as the figure is posed), where its owner's colour goes, how a figure is posed, how it's rigged and its clips
     (or the clips of its source's own that it keeps, `clips`: its skeleton's, or, with `rigid`, its parts' as nodes:
