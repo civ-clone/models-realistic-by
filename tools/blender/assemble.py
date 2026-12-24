@@ -13,7 +13,7 @@ MODE hand: prop upright in the figure's right hand (its -X side). Options: heigh
   grip is where its foot, so posed, rests 5 mm above the body's lowest point (as the figure stands, so the stance
   mustn't move the legs, which would stand him higher or lower); with shaft=1 (a lance whose pennant reaches out to one
   side) its length is its box's longest side, as its file has it, rather than the way its points spread most, and it's
-  held on the middle of its points in its lowest third (from its foot) rather than the middle of its box.
+  held on the middle of the box of its points in its lowest third (from its foot) rather than of its whole box.
 MODE chute: prop centred above the figure. Options: width (prop's widest horizontal size, m), bottom (height of the
   prop's lowest point, m).
 MODE hat: prop on the head. Options: width (brim width, m), sink (how far down over the head, m).
@@ -237,10 +237,14 @@ if mode == "hand" and opt.get("posed"):
         hand = G.inverted() @ mathutils.Vector(fist["centre"].tolist())
     hand_g = G @ hand
     posed_hand = Rh @ (hand_g - mathutils.Vector(J["wrist.R"].tolist())) + mathutils.Vector(moved["hand.R"].tolist())
+    canon_mid = [(min(v[i] for v in canon) + max(v[i] for v in canon)) / 2 for i in (0, 2)]
+    if opt.get("shaft") == "1":  # held on its shaft: the middle of the box of its points in its lowest third (from its
+        #  foot), not of its whole box, which a pennant reaching out to one side higher up would put off the shaft
+        low3 = [v for v in canon if v.y < lo_y + (hi_y - lo_y) / 3]
+        canon_mid = [(min(v[i] for v in low3) + max(v[i] for v in low3)) / 2 for i in (0, 2)]
     if opt.get("ground") == "1":
         foot_gap = 0.005  # its lowest point just off the ground, so the figure is still stood on its own feet
-        a0 = mathutils.Vector(((min(v.x for v in canon) + max(v.x for v in canon)) / 2, lo_y,
-                               (min(v.z for v in canon) + max(v.z for v in canon)) / 2))
+        a0 = mathutils.Vector((canon_mid[0], lo_y, canon_mid[1]))
         low = min((F @ (cv - a0)).y for cv in canon)  # the lowest point, held by its foot's end and turned
         ground = bmn.z  # the body's own lowest point: the original it was split from may have reached lower
         grip = (posed_hand.y - ground - foot_gap + s * low) / (s * (hi_y - lo_y) * want.y)
@@ -249,11 +253,6 @@ if mode == "hand" and opt.get("posed"):
     else:
         grip = float(opt.get("grip", 0.4))
     anchor = mathutils.Vector((0, lo_y + grip * (hi_y - lo_y), 0))
-    canon_mid = [(min(v[i] for v in canon) + max(v[i] for v in canon)) / 2 for i in (0, 2)]
-    if opt.get("shaft") == "1":  # held on its shaft: the middle of its points in its lowest third (from its foot),
-        #  not of its box, which a pennant reaching out to one side higher up would put off the shaft
-        low3 = [v for v in canon if v.y < lo_y + (hi_y - lo_y) / 3] or sorted(canon, key=lambda v: v.y)[:8]
-        canon_mid = [(min(v[i] for v in low3) + max(v[i] for v in low3)) / 2 for i in (0, 2)]
     anchor.x, anchor.z = canon_mid
     # one matrix, so the transform also turns the prop's normals
     G3 = G.to_3x3(); Gi3 = G3.inverted()

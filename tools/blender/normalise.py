@@ -164,8 +164,9 @@ for key, v in stage.items():
         meshes = [target]
 
     if v.get("clip"):  # cut flat: all below this share of its height cut away, before it's measured
-        if v.get("keep") or v.get("matrix") or "draught" in v or v.get("centre"):
-            raise RuntimeError("Error: clip isn't for a model that keeps its hierarchy, is staged by matrix, or floats")
+        if v.get("keep") or v.get("matrix") or "draught" in v or v.get("centre") or v.get("tilt"):
+            raise RuntimeError("Error: clip isn't for a model that keeps its hierarchy, is staged by matrix, floats or "
+                               "is tilted")
         import bmesh
         zs = [p.z for p in world_points(meshes)]
         z = min(zs) + float(v["clip"]) * (max(zs) - min(zs))

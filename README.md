@@ -114,7 +114,8 @@ civ.one's 3D map draws each type from one set.
   The Missionary has the Fanatics' `idle`, `move` and `die`, his stick held as their torch is, and no `fight`, as he
   doesn't fight. The Great Prophet has them too, without the torch: his right arm hangs and swings as his left does,
   half a stride apart. The five Great people have the Missionary's, each holding what he carries as the Missionary
-  holds his stick.
+  holds his stick (the Great Engineer's hammer, two parts, is held whole by his hand rather than on a joint of its
+  own).
 
   The Paratroopers stay under their canopy. In `idle` (3 s) it sways a little either way above him as he looks up at
   it now and then; in `move` (1 s) he and it swing to and fro about his feet. In `fight` (1.5 s, played once) he
