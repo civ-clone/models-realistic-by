@@ -31,7 +31,7 @@
     to 1;
   - images as JPEG, saying so: the first the baked texture, as big as the roster says, and none bigger;
   - each primitive drawn opaque, with a material that has a colour texture;
-  - where the roster gives a model an `owner` rule, and only there, its owner's colour: materials saying
+  - where the roster gives a model an `owner` rule (or a list of them, one a part), and only there, its owner's colour: materials saying
     `extras.playerColour` (and nothing else in their extras), each with a texture of its own that's a PNG (8-bit,
     grey and alpha or RGBA), no bigger than the baked texture, whose alpha is 0 somewhere, and where it is, its colour
     no darker than a grey of 70 in 255, so the owner's colour isn't drawn dark; and no other PNG;
@@ -165,9 +165,10 @@ EXTRA = {'source', 'drop', 'split', 'cut', 'stage', 'prop', 'owner', 'stance', '
 SPLIT = {'chains', 'drop', 'keep', 'depth', 'mirror'}
 CUT = {'mode', 'tris', 'texture', 'depth', 'solidify', 'close', 'trim', 'islands'}
 STAGE = {'measure', 'size', 'turn', 'tilt', 'mirror', 'draught', 'centre', 'tint', 'pose', 'keep', 'clip'}
-TINT = {'within', 'h', 's', 'v'}
+TINT = {'within', 'h', 's', 'v', 'hue', 'colours'}
 PROP = {'mode', 'source', 'options', 'cut'}
-OWNER = {'part', 'colours', 'within', 'without', 'sides', 'cut', 'share', 'smooth', 'light'}
+OWNER = {'part', 'colours', 'within', 'without', 'sides', 'cut', 'share', 'smooth', 'light', 'also'}
+OWNER_ALSO = {'colours', 'within', 'without', 'sides', 'share'}
 STANCE = {'joints', 'aim', 'twist', 'whole', 'fingers'}
 FINGERS = {'palm', 'knuckles', 'radius', 'curl'}  # a hand's, in a stance's `fingers`
 # A rig, as blender/rig.py reads it, and its clips by role: those that loop, and those that play once.
@@ -382,6 +383,17 @@ def check_owner(where, rule):
         problem(f'{where}: smooth should be a whole number from 0')
     if 'cut' in rule and not isinstance(rule['cut'], bool):
         problem(f'{where}: cut should be true or false')
+    also = rule.get('also', [])
+    if not isinstance(also, list) or not all(isinstance(r, dict) for r in also):
+        problem(f'{where}: also should be a list of rules')
+    else:
+        if also and rule.get('cut'):
+            problem(f'{where}: also picks face by face, so it cannot go with cut')
+        for i, r in enumerate(also):
+            if set(r) - OWNER_ALSO:
+                problem(f'{where}: also {i} says {sorted(set(r) - OWNER_ALSO)}, which blender/owner.py does not read')
+            else:
+                check_owner(f'{where}: also {i}', r)
 
 
 def boxes_ok(boxes):
@@ -393,7 +405,8 @@ def boxes_ok(boxes):
 
 def check_tint(where, tint, stage):
     """A stage's tint says only what blender/normalise.py reads: a list of changes to its texture's colour, each a turn
-    of hue (h, degrees) and a factor of saturation and value (s and v, from 0), within boxes or everywhere."""
+    of hue (h, degrees) or a hue to set (hue), and a factor of saturation and value (s and v, from 0), within boxes or
+    everywhere, and only in its colours, if it has any."""
     if stage.get('keep'):
         problem(f'{where}: a model that keeps its hierarchy keeps its textures too, so it can\'t be tinted')
     if not isinstance(tint, list) or not tint:
@@ -402,10 +415,19 @@ def check_tint(where, tint, stage):
     for n, c in enumerate(tint):
         if not keys_ok(f'{where}[{n}]', c, TINT):
             continue
-        if not set(c) & {'h', 's', 'v'}:
-            problem(f'{where}[{n}]: changes nothing (give h, s or v)')
-        if 'h' in c and not number(c['h']):
-            problem(f'{where}[{n}]: h should be a number of degrees')
+        if not set(c) & {'h', 'hue', 's', 'v'}:
+            problem(f'{where}[{n}]: changes nothing (give h, hue, s or v)')
+        if 'h' in c and 'hue' in c:
+            problem(f'{where}[{n}]: gives both h, a turn of hue, and hue, a hue to set')
+        for k in ('h', 'hue'):
+            if k in c and not number(c[k]):
+                problem(f'{where}[{n}]: {k} should be a number of degrees')
+        colours = c.get('colours', [])
+        if not (isinstance(colours, list) and all(isinstance(x, dict) and set(x) <= {'h', 's', 'v'} for x in colours)
+                and all(('h' not in x or span(x['h'], 0, 360))
+                        and all(k not in x or (span(x[k], 0, 1) and x[k][0] <= x[k][1]) for k in 'sv')
+                        for x in colours)):
+            problem(f'{where}[{n}]: colours should be a list of ranges of h (0 to 360), s and v (0 to 1)')
         if any(k in c and not (number(c[k]) and c[k] >= 0) for k in 'sv'):
             problem(f'{where}[{n}]: s and v should be factors from 0')
         if 'within' in c and not (boxes_ok(c['within']) and c['within']):
@@ -792,7 +814,9 @@ def check_build_entry(where, e, allowed, sources, member=False):
                 problem(f'{where}.prop: posed should be a way [x, y, z], for a prop in the hand of a figure with a '
                         f'stance')
             whole = stance.get('whole') if isinstance(stance.get('whole'), list) else []
-            prop_part = 2 if 'owner' in e else 1  # the body, its owner's colour, then the prop
+            owners = e.get('owner', []) if isinstance(e.get('owner'), list) else [e['owner']] if 'owner' in e else []
+            body_owned = any(isinstance(r, dict) and r.get('part', 0) == 0 for r in owners)
+            prop_part = 2 if body_owned else 1  # the body, its owner's colour (if any), then the prop
             if stance and not any(isinstance(b, dict) and b.get('bone') == 'hand.R' and b.get('part') == prop_part
                                   for b in whole):
                 problem(f'{where}.prop: a posed prop is turned as the right hand is, so the stance should hold it '
@@ -811,7 +835,13 @@ def check_build_entry(where, e, allowed, sources, member=False):
                 isinstance(p.get('cut'), dict) and p['cut'].get('mode') == 'rewrap' and 'close' in p['cut']):
             problem(f'{where}.prop: a mirrored piece wants a cut that rewraps and closes it')
     if 'owner' in e:
-        check_owner(f'{where}.owner', e['owner'])
+        if isinstance(e['owner'], list):
+            if not e['owner']:
+                problem(f'{where}.owner: an empty list gives nothing the owner\'s colour')
+            for n, rule in enumerate(e['owner']):
+                check_owner(f'{where}.owner[{n}]', rule)
+        else:
+            check_owner(f'{where}.owner', e['owner'])
     if 'stance' in e:
         check_stance(f'{where}.stance', e['stance'])
     if 'rig' in e:
@@ -1372,8 +1402,8 @@ def check_rigged(rel, entry, view=None):
         if 'prop' in rig:
             # The prop's part on the prop's joint alone, and no other point on it; the joint a child of its bone.
             prop_j = names.index('prop')
-            held = {(p['attributes']['POSITION'], i) for p in [prims[rig['prop']['part']]]
-                    for f in glb.triangles(gltf, binary, p) for i in f}
+            held = {(prims[rig['prop']['part']]['attributes']['POSITION'], i)
+                    for f in glb.part_triangles(gltf, binary, prims, rig['prop']['part']) for i in f}
             for p in prims:
                 pa = p['attributes']['POSITION']
                 for i, (js, ws) in enumerate(zip(glb.accessor(gltf, binary, p['attributes']['JOINTS_0']),
@@ -1396,7 +1426,7 @@ def check_rigged(rel, entry, view=None):
                 pp = prims[rig['prop']['part']]
                 points = glb.accessor(gltf, binary, pp['attributes']['POSITION'])
                 pts = [[sum(inv_p[r][c] * v for c, v in enumerate([*points[i], 1])) for r in range(3)]
-                       for i in sorted({i for f in glb.triangles(gltf, binary, pp) for i in f})]
+                       for i in sorted({i for f in glb.part_triangles(gltf, binary, prims, rig['prop']['part']) for i in f})]
                 m = nodes[muzzles[0]]['translation']
                 length = math.hypot(*m)
                 reach = max(sum(a * b for a, b in zip(x, m)) for x in pts) / max(length, 1e-9)

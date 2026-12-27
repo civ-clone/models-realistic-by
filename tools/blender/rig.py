@@ -571,7 +571,7 @@ def main():
         if not 0 <= part < len(prims):
             fail(f'prop: there is no part {part}')
         p = prims[part]
-        used = start[p['attributes']['POSITION']] + np.unique(np.array(glb.triangles(gltf, binary, p)))
+        used = start[p['attributes']['POSITION']] + np.unique(np.array(glb.part_triangles(gltf, binary, prims, part)))
         if body[used].any():
             fail(f'prop: part {part} is not held whole in the stance, so it moves with the figure')
         w[used] = 0

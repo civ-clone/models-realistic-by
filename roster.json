@@ -12132,7 +12132,74 @@
         "measure": "height",
         "size": 2.22,
         "turn": 0,
-        "tilt": 90
+        "tilt": 90,
+        "tint": [
+          {
+            "within": [
+              {
+                "y": [
+                  0,
+                  1.58
+                ]
+              }
+            ],
+            "colours": [
+              {
+                "h": [
+                  60,
+                  188
+                ],
+                "s": [
+                  0.12,
+                  1.0
+                ],
+                "v": [
+                  0.45,
+                  1.0
+                ]
+              }
+            ],
+            "hue": 45,
+            "s": 1.8,
+            "v": 0.95
+          },
+          {
+            "within": [
+              {
+                "x": [
+                  -0.19,
+                  0.19
+                ],
+                "y": [
+                  0.88,
+                  1.6
+                ],
+                "z": [
+                  0.06,
+                  0.4
+                ]
+              }
+            ],
+            "colours": [
+              {
+                "h": [
+                  150,
+                  240
+                ],
+                "s": [
+                  0.15,
+                  1.0
+                ],
+                "v": [
+                  0.35,
+                  1.0
+                ]
+              }
+            ],
+            "hue": 45,
+            "s": 1.6
+          }
+        ]
       },
       "prop": {
         "mode": "hand",
@@ -12161,32 +12228,119 @@
           "texture": 256
         }
       },
-      "owner": {
-        "colours": [
-          {
-            "h": [
-              180,
-              215
-            ],
-            "s": [
-              0.3,
-              1.0
-            ],
-            "v": [
-              0.25,
-              1.0
-            ]
-          }
-        ],
-        "within": [
-          {
-            "y": [
-              0.12,
-              1.55
-            ]
-          }
-        ]
-      },
+      "owner": [
+        {
+          "share": 0.34,
+          "without": [
+            {
+              "x": [
+                -0.19,
+                0.19
+              ],
+              "y": [
+                0.88,
+                1.6
+              ],
+              "z": [
+                0.06,
+                0.4
+              ]
+            }
+          ],
+          "colours": [
+            {
+              "h": [
+                180,
+                215
+              ],
+              "s": [
+                0.3,
+                1.0
+              ],
+              "v": [
+                0.25,
+                1.0
+              ]
+            }
+          ],
+          "within": [
+            {
+              "y": [
+                0.12,
+                1.55
+              ]
+            }
+          ],
+          "also": [
+            {
+              "colours": [
+                {
+                  "h": [
+                    60,
+                    170
+                  ],
+                  "s": [
+                    0.25,
+                    1.0
+                  ],
+                  "v": [
+                    0.15,
+                    1.0
+                  ]
+                }
+              ],
+              "within": [
+                {
+                  "y": [
+                    1.6,
+                    2.2
+                  ]
+                },
+                {
+                  "x": [
+                    0.05,
+                    0.5
+                  ],
+                  "y": [
+                    0.75,
+                    1.6
+                  ]
+                },
+                {
+                  "x": [
+                    -0.2,
+                    0.05
+                  ],
+                  "y": [
+                    0.75,
+                    1.6
+                  ],
+                  "z": [
+                    -0.6,
+                    -0.03
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "cut": true,
+          "colours": [
+            {
+              "h": [
+                330,
+                12
+              ],
+              "s": [
+                0.22,
+                1.0
+              ]
+            }
+          ]
+        }
+      ],
       "stance": {
         "joints": {
           "pelvis": [
@@ -12358,7 +12512,7 @@
         }
       },
       "budget": 2000,
-      "made": "rewrapped and simplified; a lance with a pennant hanging along it put in his right hand; the owner's colour on his uniform; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
+      "made": "rewrapped and simplified; a lance with a pennant hanging along it put in his right hand; gold where his uniform was light green, and on the front of his jacket; the owner's colour on his uniform, his shako, his pelisse and the pennant; posed, his hands curled, the right a fist round the lance, its foot on the ground, the left at his side",
       "rig": {
         "prop": {
           "part": 2,
