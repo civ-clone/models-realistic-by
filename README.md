@@ -116,8 +116,9 @@ civ.one's 3D map draws each type from one set.
 
   The Missionary has the Fanatics' `idle`, `move` and `die`, his stick held as their torch is, and no `fight`, as he
   doesn't fight. The Great Prophet has them too, without the torch: his right arm hangs and swings as his left does,
-  half a stride apart. The Inquisitor has them with his torch held up; the skirt of his coat hangs from his hips, only
-  partly following his legs. The five Great people have the Missionary's, each holding what he carries as the Missionary
+  half a stride apart. The Inquisitor has them with his torch held up, and falls with his head bent forward, so that he lies
+  flat rather than on the brim of his hat; the skirt of his coat hangs from his hips, only partly following his legs.
+  The five Great people have the Missionary's, each holding what he carries as the Missionary
   holds his stick (the Great Engineer's hammer, two parts, is held whole by his hand rather than on a joint of its
   own).
 
