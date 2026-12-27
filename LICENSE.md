@@ -35,6 +35,9 @@ The elephant is made with AI, as its Sketchfab page says (it doesn't say with wh
 link https://animalanimator.com and https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/, as
 CREDITS.md and the elephant's file do.
 
+The Inquisitor's Witch Hunter is made with AI too: its Sketchfab page doesn't say so, but its file's material is named as
+Tripo names them. Its author gives it under CC BY 4.0.
+
 You may use, change and share them, for any purpose, if you credit each author as CREDITS.md does, with a link to the
 licence, and say that they were changed. A credit you can copy for the whole set:
 

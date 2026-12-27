@@ -123,7 +123,7 @@ UNITS = {
     'AlpineTrooper', 'Archer', 'Cavalry', 'CruiseMissile', 'Crusader', 'Destroyer', 'Dragoon', 'Elephant', 'Engineer',
     'Explorer', 'Fanatic', 'Freight', 'Galleon', 'Helicopter', 'Howitzer', 'Marine', 'MissileCruiser', 'Paratrooper',
     'Partisan', 'Pikeman', 'Spy', 'StealthBomber', 'StealthFighter',
-    'Missionary', 'GreatProphet',
+    'Missionary', 'GreatProphet', 'Inquisitor',
     'GreatScientist', 'GreatEngineer', 'GreatMerchant', 'GreatArtist', 'GreatGeneral',
 }
 # The specials civ.one's 3D map draws (web-renderer's models-builtin/specials.ts), by the engine's names for them. A

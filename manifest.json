@@ -558,6 +558,15 @@
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
    }
+  },
+  {
+   "work": "Witch Hunter in Long Coat and Wide Hat",
+   "author": "Pigcraft",
+   "url": "https://sketchfab.com/3d-models/witch-hunter-in-long-coat-and-wide-hat-7688bbfe0b2e4375a5175c145404abf1",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+   }
   }
  ],
  "scale": 0.093333,
@@ -1787,6 +1796,36 @@
      "die": "die"
     }
    }
+  },
+  "inquisitor": {
+   "file": "models/inquisitor.glb",
+   "sha256": "2378fcce06d36e28064374389b6b2ad64ebafe6b4b36cdbe7d3ca5253d5f60cd",
+   "extent": {
+    "across": [
+     -0.401,
+     0.401
+    ],
+    "along": [
+     -0.348,
+     0.348
+    ],
+    "height": 1.97
+   },
+   "triangles": 1987,
+   "from": [
+    "https://sketchfab.com/3d-models/witch-hunter-in-long-coat-and-wide-hat-7688bbfe0b2e4375a5175c145404abf1",
+    "https://sketchfab.com/3d-models/lit-torch-free-download-3abbd8a21c1d402495c49b94e6c6a37c"
+   ],
+   "made": "rewrapped and simplified; his dark face given the colour of skin; the torch, simplified, put in his right hand; the owner's colour on the coat; posed, his right arm raised, its hand a fist round the torch held upright, the left at his side",
+   "rigged": {
+    "file": "models/rigged/inquisitor.glb",
+    "sha256": "6c6ff944c03e107de48981b2af57194e4822b61cdf288c540321dedf70a7f36b",
+    "clips": {
+     "idle": "idle",
+     "move": "move",
+     "die": "die"
+    }
+   }
   }
  },
  "names": {
@@ -1818,7 +1857,8 @@
    "GreatEngineer": "great-engineer",
    "GreatMerchant": "great-merchant",
    "GreatArtist": "great-artist",
-   "GreatGeneral": "great-general"
+   "GreatGeneral": "great-general",
+   "Inquisitor": "inquisitor"
   },
   "special": {
    "Ivory": "elephant",
