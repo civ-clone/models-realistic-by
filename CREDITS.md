@@ -63,5 +63,6 @@ Models by the authors listed at https://github.com/civ-clone/models-realistic-by
 - "Lute" by andreapena (https://sketchfab.com/3d-models/lute-35e718ca75094c82aa9e9d491ff77fdf), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Hussar - rigged for UE4/5 - free download" by Andy Woodhead (https://sketchfab.com/3d-models/hussar-rigged-for-ue45-free-download-aa5a353357974d2dbd4b18d34ec9a7bc), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - "Tall Banner Spear" by KThies (https://sketchfab.com/3d-models/tall-banner-spear-3c9ef11360184f3286848446f90c2e42), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- "Witch Hunter in Long Coat and Wide Hat" by Pigcraft (https://sketchfab.com/3d-models/witch-hunter-in-long-coat-and-wide-hat-7688bbfe0b2e4375a5175c145404abf1), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Each model's own credit is also in its file's `asset.extras`.

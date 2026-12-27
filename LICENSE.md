@@ -16,13 +16,16 @@ I made these changes, which are under the same licence:
 - **Placing:** each is turned to face `+z`, sized in metres, and stood on the ground or floated at its waterline (the
   ships and the blue whale). The Diplomat stands as his idle animation's first frame has him. The Great General, whose
   skin binds him lying on his back, is stood up.
-- **Assembly:** the Diplomat's top hat, the Paratroopers' parachute, the Fanatics' torch, the Missionary's walking
-  stick, and the Great people's parchment, hammer, money bag, lute and lance are each put with the model they go with.
+- **Assembly:** the Diplomat's top hat, the Paratroopers' parachute, the Fanatics' and the Inquisitor's
+  torch, the Missionary's walking stick, and the Great people's parchment, hammer, money bag, lute and lance are each put with the model they go with.
+- **Recoloured:** the Inquisitor's face, dark in its model, is given the colour of skin; the Great General's light green
+  uniform and the front of his jacket are gold; the canna is brighter.
 - **The owner's colour:** on each unit in the manifest, the faces that take their owner's colour, as `roster.json`
   says, are a primitive of their own, with a PNG of their own whose alpha is 0 where the colour goes.
 - **Poses:** the Fanatics and the Missionary are posed holding their torch or stick upright, the Great people holding
   what they carry, and the Great Prophet with his arms at his sides, not with their arms held out or at their sides as
-  they were made (the Great Artist stands, where he was made mid-stride).
+  they were made (the Great Artist stands, where he was made mid-stride). The Inquisitor's right arm is raised, holding
+  his torch.
 - **Format:** each is a glTF binary with JPEG textures (and that PNG), carrying its credits in `asset.copyright` and
   `asset.extras`.
 
@@ -34,6 +37,9 @@ is CC BY because of its parachute.
 The elephant is made with AI, as its Sketchfab page says (it doesn't say with what), and its author asks that a credit
 link https://animalanimator.com and https://animalanimator.com/the-ultimate-african-elephant-for-animal-animators/, as
 CREDITS.md and the elephant's file do.
+
+The Inquisitor's Witch Hunter is made with AI too: its Sketchfab page doesn't say so, but its file's material is named as
+Tripo names them. Its author gives it under CC BY 4.0.
 
 You may use, change and share them, for any purpose, if you credit each author as CREDITS.md does, with a link to the
 licence, and say that they were changed. A credit you can copy for the whole set:
