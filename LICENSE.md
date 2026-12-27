@@ -18,7 +18,8 @@ I made these changes, which are under the same licence:
   skin binds him lying on his back, is stood up.
 - **Assembly:** the Diplomat's top hat, the Paratroopers' parachute, the Fanatics' and the Inquisitor's
   torch, the Missionary's walking stick, and the Great people's parchment, hammer, money bag, lute and lance are each put with the model they go with.
-- **Recoloured:** the Inquisitor's face, dark in its model, is given the colour of skin.
+- **Recoloured:** the Inquisitor's face, dark in its model, is given the colour of skin; the Great General's light green
+  uniform and the front of his jacket are gold; the canna is brighter.
 - **The owner's colour:** on each unit in the manifest, the faces that take their owner's colour, as `roster.json`
   says, are a primitive of their own, with a PNG of their own whose alpha is 0 where the colour goes.
 - **Poses:** the Fanatics and the Missionary are posed holding their torch or stick upright, the Great people holding
