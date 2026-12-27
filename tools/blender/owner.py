@@ -12,6 +12,10 @@ primitives in the scene's order, default 0):
   in none of the `without` ones.
 - `sides`: by which way it faces: only faces facing sideways, whose normal rises or falls no more than this (its
   upright part, from 0 to 1), as a hull's sides do and its deck doesn't.
+- `also`: more rules of `colours`, `within`, `without`, `sides` and `share`, whose faces are picked as well, for
+  colours that take the owner's colour only in some places, such as a green hat on a figure whose blue uniform has
+  green trim. Each stands alone: the main rule's `within`, `without`, `sides` and `share` don't apply to it (its own
+  `share` is 0.5 unless it says). Only face by face, not with `cut`.
 
 By default it picks whole faces: those where at least `share` (default 0.5) of the points sampled over each are in
 the colours, whose middles are where the rule says; then, `smooth` times (default 2), any face whose neighbours all
@@ -27,7 +31,9 @@ rgb × mix(owner, white, alpha), so the owner's colour goes where the rule says,
 model, its texture and its JPEG are left as they are.
 
 It fails, writing nothing, where the rule picks no face or every face of the part (whose JPEG is kept for the
-rest), or the file already has an owner's colour.
+rest), or the part is already in the owner's colour. A model with owner's colour on more than one part, such as a
+figure's uniform and the pennant on his lance, runs it once a part, the parts counted as the file stands each time:
+the owner's colour of a part goes straight after it, so the parts after it move up one.
 """
 import json
 import math
@@ -43,7 +49,8 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import glb  # noqa: E402
 
-RULE = {'part', 'colours', 'within', 'without', 'sides', 'cut', 'share', 'smooth', 'light'}
+RULE = {'part', 'colours', 'within', 'without', 'sides', 'cut', 'share', 'smooth', 'light', 'also'}
+ALSO = {'colours', 'within', 'without', 'sides', 'share'}
 SAMPLES = ((1 / 3, 1 / 3, 1 / 3), (2 / 3, 1 / 6, 1 / 6), (1 / 6, 2 / 3, 1 / 6), (1 / 6, 1 / 6, 2 / 3),
            (0.4, 0.4, 0.2), (0.4, 0.2, 0.4), (0.2, 0.4, 0.4))
 
@@ -128,10 +135,16 @@ def main():
     path, rule = a[0], json.load(open(a[1], encoding='utf-8'))
     if set(rule) - RULE:
         fail(f'the rule says {sorted(set(rule) - RULE)}, which this does not read')
+    also = rule.get('also', [])
+    if not isinstance(also, list) or not all(isinstance(r, dict) for r in also):
+        fail('also should be a list of rules')
+    for r in also:
+        if set(r) - ALSO:
+            fail(f'a rule in also says {sorted(set(r) - ALSO)}, which this does not read')
+    if also and rule.get('cut'):
+        fail('also picks face by face, so it cannot go with cut')
     gltf, binary = glb.read(path)
     n_views = len(gltf['bufferViews'])
-    if any(m.get('extras', {}).get('playerColour') for m in gltf.get('materials', [])):
-        fail(f'{path} already has an owner\'s colour')
 
     parts = [(mi, pi, world) for mi, world in glb.placed_meshes(gltf) for pi in range(len(gltf['meshes'][mi]['primitives']))]
     part = rule.get('part', 0)
@@ -148,6 +161,11 @@ def main():
     if sum(p.get('indices') == prim['indices'] for m in gltf['meshes'] for p in m['primitives']) > 1:
         fail('the part\'s indices are shared with another primitive')
     material = gltf['materials'][prim['material']]
+    if material.get('extras', {}).get('playerColour'):
+        fail(f'part {part} is already in the owner\'s colour')
+    if any(gltf['materials'][p['material']].get('extras', {}).get('playerColour') and p['indices'] != prim['indices']
+           and p['attributes'] == prim['attributes'] for p in gltf['meshes'][mi]['primitives'][pi + 1:pi + 2]):
+        fail(f'part {part} already has an owner\'s colour')
     tex = gltf['textures'][material['pbrMetallicRoughness']['baseColorTexture']['index']]
     image = gltf['images'][tex['source']]
     view = gltf['bufferViews'][image['bufferView']]
@@ -200,9 +218,14 @@ def main():
     P = np.array(pos)
     normal = np.cross(P[tri[:, 1]] - P[tri[:, 0]], P[tri[:, 2]] - P[tri[:, 0]])
     length = np.linalg.norm(normal, axis=1)
-    sideways = (length > 0) & (np.abs(normal[:, 1]) <= rule.get('sides', 1) * np.maximum(length, 1e-30))
 
-    def placed(points):
+    def facing(rule):
+        """Whether each face faces as the rule wants."""
+        return (length > 0) & (np.abs(normal[:, 1]) <= rule.get('sides', 1) * np.maximum(length, 1e-30))
+
+    sideways = facing(rule)
+
+    def placed(points, rule=rule):
         """Whether each point is where the rule wants: in a `within` box, if any, and in no `without` one."""
         ok = np.ones(len(points), dtype=bool)
         if rule.get('within'):
@@ -233,11 +256,19 @@ def main():
     else:
         # Face by face: a face is picked where enough of its texture is in the rule's colours and its middle where
         #  the rule says, and then all of it is in the owner's colour.
-        hits = np.zeros(len(faces))
-        for bary in SAMPLES:
-            q = bary[0] * uv[tri[:, 0]] + bary[1] * uv[tri[:, 1]] + bary[2] * uv[tri[:, 2]]
-            hits += key[np.clip((q[:, 1] * h).astype(int), 0, h - 1), np.clip((q[:, 0] * w).astype(int), 0, w - 1)]
-        picked = (hits / len(SAMPLES) >= rule.get('share', 0.5)) & placed(P[tri].mean(axis=1)) & sideways
+        def faces_of(rule):
+            keyed_here = keyed(rgb, rule['colours']) if rule.get('colours') else np.ones((h, w), dtype=bool)
+            hits = np.zeros(len(faces))
+            for bary in SAMPLES:
+                q = bary[0] * uv[tri[:, 0]] + bary[1] * uv[tri[:, 1]] + bary[2] * uv[tri[:, 2]]
+                hits += keyed_here[np.clip((q[:, 1] * h).astype(int), 0, h - 1),
+                                   np.clip((q[:, 0] * w).astype(int), 0, w - 1)]
+            return ((hits / len(SAMPLES) >= rule.get('share', 0.5)) & placed(P[tri].mean(axis=1), rule)
+                    & facing(rule))
+
+        picked = faces_of(rule)
+        for r in also:
+            picked |= faces_of(r)
 
         # Specks: faces whose neighbours (across an edge, where the points meet, seams or not) all differ.
         weld = {}

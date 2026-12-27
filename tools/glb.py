@@ -154,6 +154,25 @@ def triangles(gltf, binary, prim):
     return [tuple(idx[i:i + 3]) for i in range(0, len(idx), 3)]
 
 
+def owner_twin(gltf, prims, k):
+    """The index of part k's owner's colour, where it has one: the primitive straight after it, on the same points,
+    drawn with a material that says extras.playerColour, as blender/owner.py puts it; or None."""
+    def owner(p):
+        if p.get('material') is None:
+            return False
+        return bool(item(gltf, 'materials', p['material']).get('extras', {}).get('playerColour'))
+    if k + 1 < len(prims) and not owner(prims[k]) and owner(prims[k + 1]) \
+            and prims[k + 1]['attributes'].get('POSITION') == prims[k]['attributes'].get('POSITION'):
+        return k + 1
+    return None
+
+
+def part_triangles(gltf, binary, prims, k):
+    """Part k's triangles, with those of its owner's colour, which share its points (see owner_twin)."""
+    twin = owner_twin(gltf, prims, k)
+    return triangles(gltf, binary, prims[k]) + (triangles(gltf, binary, prims[twin]) if twin is not None else [])
+
+
 def measure(gltf, binary):
     tris, lo, hi = 0, [math.inf] * 3, [-math.inf] * 3
     for mesh_index, world in placed_meshes(gltf):

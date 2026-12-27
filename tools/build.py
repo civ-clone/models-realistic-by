@@ -186,12 +186,14 @@ class Blender:
         else:
             os.makedirs(os.path.dirname(out), exist_ok=True)
             shutil.copyfile(staged, out)
-        if 'owner' in entry:
-            rule = os.path.join(self.work, 'owner', slug + '.json')
-            os.makedirs(os.path.dirname(rule), exist_ok=True)
-            with open(rule, 'w', encoding='utf-8') as f:
-                json.dump(entry['owner'], f)
-            self.run('owner.py', out, rule)
+        if 'owner' in entry:  # a rule, or a list of them, one a part, in turn
+            rules = entry['owner'] if isinstance(entry['owner'], list) else [entry['owner']]
+            for n, owner in enumerate(rules):
+                rule = os.path.join(self.work, 'owner', slug + (f'-{n}' if n else '') + '.json')
+                os.makedirs(os.path.dirname(rule), exist_ok=True)
+                with open(rule, 'w', encoding='utf-8') as f:
+                    json.dump(owner, f)
+                self.run('owner.py', out, rule)
         if 'stance' in entry:
             check.problems.clear()
             check.check_stance(f'{name}.stance', entry['stance'])

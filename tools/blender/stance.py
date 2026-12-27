@@ -248,7 +248,7 @@ def main():
     for b in rule.get('whole', []):
         if 'part' in b and 0 <= b['part'] < len(prims):
             apart.update(back[start[prims[b['part']]['attributes']['POSITION']] +
-                              np.unique(np.array(glb.triangles(gltf, binary, prims[b['part']])))].tolist())
+                              np.unique(np.array(glb.part_triangles(gltf, binary, prims, b['part'])))].tolist())
     w, weighted = weights(welded, wf, skeleton, moving, sorted(apart))
     held = np.zeros(len(welded), dtype=bool)
     loose = np.zeros(len(pos), dtype=bool)  # points of parts held whole (props)
@@ -259,9 +259,10 @@ def main():
                 fail(f'whole: there is no part {b["part"]!r}; the mesh has {len(prims)}, numbered from 0')
             p = prims[b['part']]
             pa = p['attributes']['POSITION']
-            if sum(q['attributes']['POSITION'] == pa for q in prims) > 1:
+            # its owner's colour, if it has some, shares its points and is held with it
+            if sum(q['attributes']['POSITION'] == pa for q in prims) > 1 + (glb.owner_twin(gltf, prims, b['part']) is not None):
                 fail(f'whole: part {b["part"]} shares its points with another part, so it is not a piece of its own')
-            used = start[pa] + np.unique(np.array(glb.triangles(gltf, binary, p)))
+            used = start[pa] + np.unique(np.array(glb.part_triangles(gltf, binary, prims, b['part'])))
             loose[used] = True
             inside = np.zeros(len(welded), dtype=bool)
             inside[back[used]] = True

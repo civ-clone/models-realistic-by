@@ -56,8 +56,9 @@ civ.one's 3D map draws each type from one set.
 - **`models/rigged/diplomat.glb`:** not in the manifest. The Diplomat with its own 72-bone skeleton and its author's 25
   animations (idle, walking, running, talking, sitting, turning, a jump, blinks and mouth shapes), the hat on its head
   bone. Play an animation: at rest it lies flat.
-- **The owner's colour:** each unit's model takes its owner's colour on one part, as models-0ad and models-cimpletoon
-  do (the animals and the Wonders are drawn as they are):
+- **The owner's colour:** each unit's model takes its owner's colour on one part (the Great General on two: his
+  uniform and the pennant on his lance), as models-0ad and models-cimpletoon do (the animals and the Wonders are drawn
+  as they are):
   - **people:** their jacket or robe (and the Diplomat's tie), and the Paratroopers' parachute;
   - **guns:** the Cannon's carriage and wheels, and the Artillery's and Howitzer's paint;
   - **vehicles:** the Armor's upper hull and turret, the Mech. Inf.'s hull and the Freight's canvas cover;
@@ -206,8 +207,10 @@ Name models to build only those. Blender runs with its factory settings and with
 reads the originals only as data. Without `--originals`, `build.py` only writes each model's `asset.copyright` and
 `asset.extras`, the manifest and the credits.
 
-The owner's colour goes on next to last, and the pose last. `owner.py` won't colour a file that has it already, and
-`stance.py` poses a figure from where it stands, so a changed `owner` rule or `stance` takes effect only when its
+The owner's colour goes on next to last, and the pose last. A roster's `owner` is a rule, or a list of them, one a
+part, run in turn: each part's owner's colour goes straight after it, so the parts after it move up one. A rule's
+`also` adds colours in places of their own (green only on the General's head). `owner.py` won't colour a part that
+has it already, and a stage's `tint` may change only some `colours`, and set a `hue` rather than turn it. `stance.py` poses a figure from where it stands, so a changed `owner` rule or `stance` takes effect only when its
 model is built again from its original. `check.py` checks each rule's form, not that the file follows it.
 
 The originals:

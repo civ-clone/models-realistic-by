@@ -9,9 +9,10 @@ towards its front: 90 stands up a figure whose skin binds it lying on its back, 
 optional mirror (true: its left and right swapped, across x, before it's turned, so a turn turns the mirrored figure;
 for a figure made the wrong way round; not with keep), draught (metres: its origin at the waterline, this far above
 its lowest point, as a ship floats), centre (true: its origin at its middle, as a fish swims, rather than on the
-ground), tint (a list of changes to its texture's colour, each a turn of hue `h` in degrees and factors `s` and `v` of
-saturation and value, made to the texels of the faces whose middles are in one of its `within` boxes, in metres in the
-file's axes as it's staged, or to all of them; not with keep), keep (bool), pose ([action name, frame]), out (file
+ground), tint (a list of changes to its texture's colour, each a turn of hue `h` in degrees, or a hue `hue` to set,
+and factors `s` and `v` of saturation and value, made to the texels of the faces whose middles are in one of its
+`within` boxes, in metres in the file's axes as it's staged, or to all of them, and only to those in its `colours`, if
+it has any, ranges of hue, saturation and value as an owner rule's are; not with keep), keep (bool), pose ([action name, frame]), out (file
 name, default <key>.glb), clip (a share of its height, over 0 and under 1: all of it below that height above its
 lowest point, as it's turned, cut away before it's measured, so a building on a hill or slab stands cut flat at its
 walls' foot; not with keep, matrix, draught or centre), and matrix (4x4, in Blender's axes): the staging to use as it
@@ -28,10 +29,32 @@ os.makedirs(outdir, exist_ok=True)
 stage = json.load(open(stage_path))
 
 
+def coloured(rgb, colours):
+    """Which texels are in one of the colours, each a range of hue (degrees, wrapping round where the first is the
+    bigger; a grey has none), saturation and value (0 to 1), any left out being any, as blender/owner.py reads them."""
+    v = rgb.max(axis=-1); span = v - rgb.min(axis=-1)
+    s = np.where(v > 0, span / np.maximum(v, 1e-9), 0)
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    safe = np.maximum(span, 1e-9)
+    h = np.where(v == r, ((g - b) / safe) % 6, np.where(v == g, (b - r) / safe + 2, (r - g) / safe + 4)) * 60
+    out = np.zeros(rgb.shape[:-1], dtype=bool)
+    for c in colours:
+        ok = np.ones(rgb.shape[:-1], dtype=bool)
+        if c.get("h") is not None:
+            lo, hi = c["h"]
+            ok &= (span > 0) & (((h >= lo) | (h <= hi)) if lo > hi else ((h >= lo) & (h <= hi)))
+        for k, x in (("s", s), ("v", v)):
+            if c.get(k) is not None:
+                ok &= (x >= c[k][0]) & (x <= c[k][1])
+        out |= ok
+    return out
+
+
 def tint(mesh, changes):
     """Changes the colour of the texture mesh draws with (its first image), as the stage's tint says, before it's
     exported: each change to the texels of the faces whose middles are in one of its boxes (in the file's axes: x
-    across, y up, z along), carried a few texels past their edges into the bake's margin, or to all of them."""
+    across, y up, z along), carried a few texels past their edges into the bake's margin, or to all of them; and of
+    those, with `colours`, only the texels in one of them. Its hue turns by `h`, or is set to `hue`."""
     images = [n.image for m in mesh.data.materials if m and m.use_nodes for n in m.node_tree.nodes
               if n.type == "TEX_IMAGE" and n.image]
     if not images:
@@ -84,13 +107,17 @@ def tint(mesh, changes):
                 mask |= grow & ~everywhere
         else:
             mask = np.ones((h, w), dtype=bool)
+        if c.get("colours"):
+            mask &= coloured(px[..., :3], c["colours"])
+            if not mask.any():
+                raise RuntimeError(f"Error: a tint's colours are in none of its texels: {c['colours']}")
         rgb = px[..., :3][mask]
         v = rgb.max(axis=1); lo = rgb.min(axis=1); span = v - lo
         s = np.where(v > 0, span / np.maximum(v, 1e-9), 0)
         r, g, b = rgb[:, 0], rgb[:, 1], rgb[:, 2]
         safe = np.maximum(span, 1e-9)
         hue = np.where(v == r, ((g - b) / safe) % 6, np.where(v == g, (b - r) / safe + 2, (r - g) / safe + 4)) * 60
-        hue = (hue + c.get("h", 0)) % 360
+        hue = np.full_like(hue, c["hue"] % 360) if "hue" in c else (hue + c.get("h", 0)) % 360
         s = np.clip(s * c.get("s", 1), 0, 1); v = np.clip(v * c.get("v", 1), 0, 1)
         k = lambda n: (n + hue / 60) % 6  # noqa: E731
         f = lambda n: v - v * s * np.clip(np.minimum(k(n), 4 - k(n)), 0, 1)  # noqa: E731
