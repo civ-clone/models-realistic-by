@@ -840,6 +840,9 @@ def check_build_entry(where, e, allowed, sources, member=False):
                 problem(f'{where}.owner: an empty list gives nothing the owner\'s colour')
             for n, rule in enumerate(e['owner']):
                 check_owner(f'{where}.owner[{n}]', rule)
+            parts = [r.get('part', 0) for r in e['owner'] if isinstance(r, dict)]
+            if len(parts) != len(set(map(str, parts))):
+                problem(f'{where}.owner: two rules for one part (give a part one rule, with also for more colours)')
         else:
             check_owner(f'{where}.owner', e['owner'])
     if 'stance' in e:

@@ -53,7 +53,8 @@ def coloured(rgb, colours):
 def tint(mesh, changes):
     """Changes the colour of the texture mesh draws with (its first image), as the stage's tint says, before it's
     exported: each change to the texels of the faces whose middles are in one of its boxes (in the file's axes: x
-    across, y up, z along), carried a few texels past their edges into the bake's margin, or to all of them."""
+    across, y up, z along), carried a few texels past their edges into the bake's margin, or to all of them; and of
+    those, with `colours`, only the texels in one of them. Its hue turns by `h`, or is set to `hue`."""
     images = [n.image for m in mesh.data.materials if m and m.use_nodes for n in m.node_tree.nodes
               if n.type == "TEX_IMAGE" and n.image]
     if not images:

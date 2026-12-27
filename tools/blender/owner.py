@@ -14,7 +14,8 @@ primitives in the scene's order, default 0):
   upright part, from 0 to 1), as a hull's sides do and its deck doesn't.
 - `also`: more rules of `colours`, `within`, `without`, `sides` and `share`, whose faces are picked as well, for
   colours that take the owner's colour only in some places, such as a green hat on a figure whose blue uniform has
-  green trim. Only face by face, not with `cut`.
+  green trim. Each stands alone: the main rule's `within`, `without`, `sides` and `share` don't apply to it (its own
+  `share` is 0.5 unless it says). Only face by face, not with `cut`.
 
 By default it picks whole faces: those where at least `share` (default 0.5) of the points sampled over each are in
 the colours, whose middles are where the rule says; then, `smooth` times (default 2), any face whose neighbours all

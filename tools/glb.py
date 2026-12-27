@@ -158,7 +158,9 @@ def owner_twin(gltf, prims, k):
     """The index of part k's owner's colour, where it has one: the primitive straight after it, on the same points,
     drawn with a material that says extras.playerColour, as blender/owner.py puts it; or None."""
     def owner(p):
-        return bool(item(gltf, 'materials', p.get('material')).get('extras', {}).get('playerColour'))
+        if p.get('material') is None:
+            return False
+        return bool(item(gltf, 'materials', p['material']).get('extras', {}).get('playerColour'))
     if k + 1 < len(prims) and not owner(prims[k]) and owner(prims[k + 1]) \
             and prims[k + 1]['attributes'].get('POSITION') == prims[k]['attributes'].get('POSITION'):
         return k + 1
